@@ -61,6 +61,7 @@ const impetusCraftingOverrides = {
     pure_bloodstone: { ingots: () => [{ item: "spectrum:pure_bloodstone", count: 6 }] },
     pure_malachite: { ingots: () => [{ item: "spectrum:pure_malachite", count: 6 }] },
     oblivion_alloy: {
+        cthonicGoldCount: 0,
         ingots: () => [
             { item: "malum:soul_stained_steel_ingot", count: 6 },
             { item: "malum:hallowed_gold_ingot", count: 6 }
@@ -106,7 +107,7 @@ ServerEvents.recipes(event => {
         const extraInputs = [
             { count: crafting.gunpowderCount, tag: "c:gunpowders" },
             { count: crafting.cthonicGoldCount, item: "malum:cthonic_gold" }
-        ].concat(crafting.ingots(material))
+        ].filter(entry => entry.count > 0).concat(crafting.ingots(material))
 
         spiritInfusion(event, {
             input: { count: 1, item: "malum:alchemical_impetus" },
