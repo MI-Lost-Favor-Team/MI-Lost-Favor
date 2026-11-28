@@ -69,6 +69,9 @@
         "owo-lib": {
             "export": false
         },
+        "just-enough-structures": {
+            "export": false
+        },
         "probejs": {
             "export": false
         }
