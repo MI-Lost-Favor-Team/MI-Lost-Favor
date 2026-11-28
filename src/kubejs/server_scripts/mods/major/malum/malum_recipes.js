@@ -22,6 +22,7 @@ const spiritInfusion = (event, args) => {
     })
     if (args.removeRecipe) { event.remove({ output: args.result.id }) }
     if (args.removeRecipeType) { event.remove({ output: args.result.id, type: args.removeRecipeType }) }
+    if (args.removeId) { event.remove({ id: args.removeId }) }
 }
 
 ServerEvents.recipes(event => {
@@ -88,7 +89,7 @@ ServerEvents.recipes(event => {
             { type: "malum:earthen", count: 2 },
             { type: "malum:aqueous", count: 2 }
         ],
-        removeRecipeType: "malum:spirit_infusion"
+        removeId: "malum:spirit_infusion/alchemical_calx"
     })
 
     spiritInfusion(event, {
@@ -141,7 +142,7 @@ ServerEvents.recipes(event => {
         spirits: [
             { type: "malum:arcane", count: 1 }
         ],
-        removeRecipeType: "malum:spirit_infusion"
+        removeId: "malum:spirit_infusion/hex_ash"
     })
 
     spiritInfusion(event, {
@@ -194,7 +195,7 @@ ServerEvents.recipes(event => {
             { type: "malum:sacred", count: 1 },
             { type: "malum:arcane", count: 1 }
         ],
-        removeRecipeType: "malum:spirit_infusion"
+        removeId: "malum:spirit_infusion/tainted_rock"
     })
 
     spiritInfusion(event, {
@@ -205,7 +206,7 @@ ServerEvents.recipes(event => {
             { type: "malum:wicked", count: 1 },
             { type: "malum:arcane", count: 1 }
         ],
-        removeRecipeType: "malum:spirit_infusion"
+        removeId: "malum:spirit_infusion/twisted_rock"
     })
 
     miMachineRecipe(event, {
