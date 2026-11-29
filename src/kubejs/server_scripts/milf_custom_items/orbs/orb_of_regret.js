@@ -1,6 +1,6 @@
 ItemEvents.firstRightClicked("milf:orb_of_regret", event => {
 
-    let {enchantments, enchantmentsCount, randomEnchantment} = getAllEnchantments(event.player.getOffHandItem())
+    let {enchantments, enchantmentsCount, randomEnchantment} = getAllEnchantments(getOrbTarget(event.player))
 
     if(!applyOrb(event,
         () => { return enchantmentsCount >= 4 },

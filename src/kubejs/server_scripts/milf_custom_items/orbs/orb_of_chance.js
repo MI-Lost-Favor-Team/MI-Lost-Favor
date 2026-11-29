@@ -1,6 +1,6 @@
 ItemEvents.firstRightClicked("milf:orb_of_chance", event => {
     
-    let {enchantments, totalLVL, randomEnchantment} = getAllEnchantmentsWithCondition(event.player.getOffHandItem(), (enchantment, level) => {return level >= 3 && level < (enchantment.value().getMaxLevel() + 2)})
+    let {enchantments, totalLVL, randomEnchantment} = getAllEnchantmentsWithCondition(getOrbTarget(event.player), (enchantment, level) => {return level >= 3 && level < (enchantment.value().getMaxLevel() + 2)})
 
     if(!applyOrb(event,
         () => { return totalLVL >= 10 },
