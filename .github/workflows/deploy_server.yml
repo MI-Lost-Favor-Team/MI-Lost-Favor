@@ -14,6 +14,10 @@ on:
         description: Skip the backup before updating
         type: boolean
         default: false
+      force:
+        description: Reinstall even if this version is already on the server
+        type: boolean
+        default: false
   workflow_call:
     inputs:
       tag:
@@ -73,8 +77,10 @@ jobs:
           URL: ${{ steps.release.outputs.url }}
           SIZE: ${{ steps.release.outputs.size }}
           SKIP_BACKUP: ${{ inputs.skip_backup }}
+          FORCE: ${{ inputs.force }}
           SERVER_NEWS_WEBHOOK_URL: ${{ secrets.SERVER_NEWS_WEBHOOK_URL }}
         run: |
           EXTRA=()
-          [[ "$SKIP_BACKUP" == "true" ]] && EXTRA=(--skip-backup)
+          [[ "$SKIP_BACKUP" == "true" ]] && EXTRA+=(--skip-backup)
+          [[ "$FORCE" == "true" ]] && EXTRA+=(--force)
           python3 scripts/build/deploy_server.py --version "$VERSION" --url "$URL" --size "$SIZE" "${EXTRA[@]}"

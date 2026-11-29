@@ -9,6 +9,7 @@ import urllib.request
 
 USER_AGENT = "MI-Lost-Favor-CI (https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor, 1.0)"
 ARCHIVE = "serverpack.zip"
+VERSION_FILE = ".pack-version"
 REPLACED_DIRS = ["kubejs"]
 PRESERVED_FILES = ["server.properties"]
 KEEP_MODS = ["SimpleDiscordLink"]
@@ -165,6 +166,12 @@ def exists(path):
     return name in list_dir(f"/{parent}")
 
 
+def installed_version():
+    if not exists(VERSION_FILE):
+        return None
+    return (api("GET", "/files/contents", {"file": f"/{VERSION_FILE}"}) or "").strip() or None
+
+
 def kept(directory, name):
     if directory == "mods":
         return any(name.startswith(prefix) for prefix in KEEP_MODS)
@@ -200,6 +207,10 @@ def install():
         api("POST", "/files/write", {"file": f"/{path}"}, raw=content.encode("utf-8"))
 
 
+def save_version(version):
+    api("POST", "/files/write", {"file": f"/{VERSION_FILE}"}, raw=version.encode("utf-8"))
+
+
 def announce_update(version):
     webhook = os.environ.get("SERVER_NEWS_WEBHOOK_URL", "").strip()
     if not webhook:
@@ -227,6 +238,7 @@ def check():
         print("Sent a test message to the server chat")
     else:
         print("Server is not running, skipped the test message")
+    print(f"Installed version: {installed_version() or 'unknown'}")
     root = list_dir("/")
     print(f"Root: {', '.join(sorted(root))}")
     for directory in ("mods", "config"):
@@ -251,6 +263,7 @@ parser.add_argument("--version")
 parser.add_argument("--url", help="server pack download URL")
 parser.add_argument("--size", type=int, help="server pack size in bytes")
 parser.add_argument("--skip-backup", action="store_true")
+parser.add_argument("--force", action="store_true", help="reinstall even if this version is already on the server")
 args = parser.parse_args()
 
 if args.check:
@@ -259,6 +272,12 @@ if args.check:
 if not (args.version and args.url and args.size):
     fail("--version, --url and --size are required")
 
+current_version = installed_version()
+if current_version == args.version and not args.force:
+    print(f"Version {args.version} is already installed, nothing to do (use --force to reinstall)")
+    sys.exit(0)
+print(f"Installed version: {current_version or 'unknown'}, deploying {args.version}")
+
 if not args.skip_backup:
     free_backup_slot()
 download_archive(args.url, args.size)
@@ -266,6 +285,7 @@ stop_server(args.version)
 if not args.skip_backup:
     backup(args.version)
 install()
+save_version(args.version)
 print("Starting the server")
 api("POST", "/power", body={"signal": "start"})
 if not wait_for("the server to start", lambda: state() == "running", timeout=900, interval=15):
