@@ -10298,6 +10298,53 @@
             ]
         },
         {
+            "pakku_id": "7x4ThBxbeV30vX0n",
+            "pakku_links": [
+                "hbvZWMX5Q5ETpB6C",
+                "oZZOTTbfmyHhLonW",
+                "1jMyxIfWpvqEuhmD",
+                "9WRTrOlqNVjzZNJU"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "milf-core"
+            },
+            "name": {
+                "curseforge": "MI:LF Core"
+            },
+            "id": {
+                "curseforge": "1837184"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "milfcore-0.1.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9868/645/milfcore-0.1.0.jar",
+                    "id": "9868645",
+                    "parent_id": "1837184",
+                    "hashes": {
+                        "sha1": "66e38117de8ea5b840a64233d470eece3f24b90e",
+                        "md5": "5a01dd5888b3ccc4d0a74f0c49dca761"
+                    },
+                    "required_dependencies": [
+                        "580555",
+                        "1082085",
+                        "401955",
+                        "1579725"
+                    ],
+                    "size": 68255,
+                    "date_published": "2026-11-28T13:04:28.633Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "aE2lOIbJqbhuF4kI",
             "type": "MOD",
             "slug": {
