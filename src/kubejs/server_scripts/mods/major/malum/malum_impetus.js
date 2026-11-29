@@ -136,6 +136,11 @@ ServerEvents.recipes(event => {
             cookingTime: nodeSmelting.blastingTime,
             experience: nodeSmelting.experience
         })
+        miMachineRecipe(event, {
+            energy: 2, time: nodeSmelting.smeltingTime, machine: "modern_industrialization:mi_furnace",
+            inputItems: [[{ item: `modern_industrialization:${material}_node` }, 1]],
+            outputItems: [[{ item: `modern_industrialization:${material}_nugget` }, nodeSmelting.outputCount]]
+        })
 
         const repair = Object.assign({}, defaultImpetusRepair, impetusRepairOverrides[material])
         event.custom({
