@@ -18,6 +18,9 @@ item_interact_block.forEach(element => {
     let restriction = AStages.addRestrictionForItem(`astages/${element.id}`, element.stage, element.item)
     if (element.allowHold) restriction.allowPickup().allowInventoryStorage()
     restriction
+        .showInRecipeViewer()
+        .showName()
+        .showTooltip()
         .pickupDelay(60)
         .disableBlockInteraction()
         .useMessage(() => Text.of(
