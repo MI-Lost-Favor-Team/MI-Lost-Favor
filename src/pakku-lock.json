@@ -4822,45 +4822,6 @@
             ]
         },
         {
-            "pakku_id": "1AaxnVNK2dKqulMP",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "eidolon-emi-compat"
-            },
-            "name": {
-                "curseforge": "Eidolon EMI Compat"
-            },
-            "id": {
-                "curseforge": "1428562"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "emi_eidolon_compat-1.8.2.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7527/325/emi_eidolon_compat-1.8.2.jar",
-                    "id": "7527325",
-                    "parent_id": "1428562",
-                    "hashes": {
-                        "sha1": "fa48cae7e18b17ed578606b46c467636a60cab70",
-                        "md5": "752a21b61f7fb1d9e85ccfa1c52d583f"
-                    },
-                    "required_dependencies": [
-                        "1194921",
-                        "580555"
-                    ],
-                    "size": 6714,
-                    "date_published": "2026-01-25T22:33:27.800Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "FnDQM5LN0sM4kdIT",
             "type": "MOD",
             "slug": {
