@@ -97,7 +97,7 @@ function removeRandomEnchantment(event, /**@type { import("net.minecraft.world.i
 function applyOrb(/**@type { import("dev.latvian.mods.kubejs.item.ItemClickedKubeEvent").$ItemClickedKubeEvent$$Original}*/ event, /**@type { (item: import("net.minecraft.world.item.ItemStack").$ItemStack$$Original) => boolean }*/ condition, /**@type { (item: import("net.minecraft.world.item.ItemStack").$ItemStack$$Original) => boolean }*/ effect){
     if (event.hand == "OFF_HAND") return false
     if (event.level.isClientSide()) return false
-    let item = event.player.getOffHandItem()
+    let item = getOrbTarget(event.player)
     if (item.id == "minecraft:air") {
         sendImmersiveMessage(Text.translatable("milf.orbcraft.error.offhand"), event.player, DEFAULT_WARN_NOTIFICATION_STYLE, event.server)
         return false
@@ -156,4 +156,7 @@ function getExponentialSuccessChance(enchantmentsSize, baseSize, baseChance, dec
 function orbChangesMessage(event){
     //sendImmersiveMessage(Text.translatable("milf.orbcraft.changes"), event.player, DEFAULT_CENTER_MESSAGE_STYLE(1.5), event.server)
     event.player.tell(Text.translatable("milf.orbcraft.changes"))
+}
+function getOrbTarget(player){
+    return player.inventory.offhand.get(0)
 }
