@@ -232,6 +232,8 @@ ServerEvents.generateData("before_mods", event => {
 
 ServerEvents.recipes(event => {
 
+    event.remove({ id: 'ars_additions:locate_structure/arcane_library' })
+
     locate_structure_rituals.forEach(ritual => {
         let tag = `ars_additions:${ritual.name}`
 
