@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.ember_powered_cutting_machine.desc>"
   ],
   "icon": "mi_tweaks:ember_powered_cutting_machine",
-  "x": 1,
-  "y": 16.5,
+  "x": -1,
+  "y": 19.5,
   "deps": {
     "all": [
       "bronze_age/ember_grit"

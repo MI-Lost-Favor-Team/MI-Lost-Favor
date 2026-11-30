@@ -2344,8 +2344,8 @@ ServerEvents.recipes(event => {
         ],
         key: {
             "B": { "item": "embers:archaic_brick" },
-            "C": { "item": "minecraft:copper_ingot" },
-            "b": { "item": "embers:caminite_bricks" }
+            "C": { "item": "modern_industrialization:copper_double_ingot" },
+            "b": { "item": "embers:caminite_brick" }
 
         },
         outputItems: [[{ id: "embers:copper_cell" }, 1]],
@@ -2361,7 +2361,7 @@ ServerEvents.recipes(event => {
         key: {
             "B": { "item": "embers:archaic_brick" },
             "C": { "item": "embers:ancient_motive_core" },
-            "b": { "item": "embers:caminite_bricks" }
+            "b": { "item": "embers:caminite_brick" }
 
         },
         outputItems: [[{ id: "embers:melter" }, 1]],
@@ -2372,12 +2372,13 @@ ServerEvents.recipes(event => {
         pattern: [
             "bBb",
             "BDB",
-            "b b",
+            "c c",
         ],
         key: {
             "B": { "item": "embers:archaic_brick" },
             "D": { "item": "modern_industrialization:iron_double_ingot" },
-            "b": { "item": "embers:caminite_bricks" }
+            "b": { "item": "embers:caminite_bricks" },
+            "c": { "item": "embers:caminite_brick" }
 
         },
         outputItems: [[{ id: "embers:stamper" }, 1]],
@@ -2387,13 +2388,14 @@ ServerEvents.recipes(event => {
     milfShaped(event, {
         pattern: [
             "B B",
-            "bpb",
-            "bbb",
+            "cpc",
+            "cbc",
         ],
         key: {
             "B": { "item": "embers:archaic_brick" },
             "p": { "item": "modern_industrialization:lead_plate" },
-            "b": { "item": "embers:caminite_bricks" }
+            "b": { "item": "embers:caminite_bricks" },
+            "c": { "item": "embers:caminite_brick" }
 
         },
         outputItems: [[{ id: "embers:stamp_base" }, 1]],
@@ -2671,11 +2673,11 @@ ServerEvents.recipes(event => {
     milfShaped(event, {
         pattern: [
             "pFp",
-            "PeP",
-            "RER",
+            "ReR",
+            "PEP",
         ],
         key: {
-            "R": { "item": "embers:caminite_bricks" },
+            "R": { "item": "embers:caminite_brick" },
             "E": { "item": "embers:fluid_extractor" },
             "P": { "item": "embers:fluid_pipe" },
             "e": { "item": "embers:ember_dial" },
@@ -2689,9 +2691,9 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
-            "ppp",
-            "IBI",
-            "RBR",
+            "   ",
+            "IpI",
+            "BRB",
         ],
         key: {
             "R": { "item": "embers:caminite_bricks" },
@@ -2708,10 +2710,11 @@ ServerEvents.recipes(event => {
         pattern: [
             "p p",
             "BpB",
-            "RBR",
+            "bRb",
         ],
         key: {
             "R": { "item": "embers:caminite_bricks" },
+            "b": { "item": "embers:caminite_brick" },
             "B": { "item": "embers:archaic_brick" },
             "p": { "item": "modern_industrialization:dawnstone_plate" }
 
@@ -2889,11 +2892,58 @@ ServerEvents.recipes(event => {
         ],
         key: {
             "C": { "item": "embers:fluid_vessel" },
-            "B": { "item": "embers:caminite_bricks" },
+            "B": { "item": "embers:caminite_brick" },
             "c": { "item": "modern_industrialization:iron_double_ingot" },
             "p": { "item": "architects_palette:cerebral_plate" },
         },
         outputItems: [[{ id: "embers:reservoir" }, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "pBp",
+            "BbB",
+            "pBp",
+        ],
+        key: {
+            "B": { "item": "embers:caminite_brick" },
+            "b": { "item": "embers:caminite_bricks" },
+            "p": { "item": "architects_palette:cerebral_plate" },
+        },
+        outputItems: [[{ id: "embers:caminite_ring" }, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "pBp",
+            "GbG",
+            "pBp",
+        ],
+        key: {
+            "B": { "item": "embers:caminite_brick" },
+            "b": { "item": "embers:caminite_bricks" },
+            "G": { "item": "minecraft:glass" },
+            "p": { "item": "architects_palette:cerebral_plate" },
+        },
+        outputItems: [[{ id: "embers:caminite_gauge" }, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "pBp",
+            "GbG",
+            "pBp",
+        ],
+        key: {
+            "B": { "item": "embers:caminite_brick" },
+            "b": { "item": "embers:caminite_bricks" },
+            "G": { "item": "embers:fluid_pipe" },
+            "p": { "item": "architects_palette:cerebral_plate" },
+        },
+        outputItems: [[{ id: "embers:caminite_valve" }, 1]],
         removeRecipe: true
     })
 
@@ -3004,11 +3054,11 @@ ServerEvents.recipes(event => {
             "RPR",
         ],
         key: {
-            "R": { "item": "modern_industrialization:dawnstone_rod" },
-            "c": { "item": "modern_industrialization:steel_plate" },
-            "I": { "item": "modern_industrialization:steel_double_ingot" },
-            "C": { "item": "embers:wildfire_core" },
-            "P": { "item": "modern_industrialization:steel_large_plate" },
+            "R": { "item": "modern_industrialization:invar_rod" },
+            "c": { "item": "modern_industrialization:iron_plate" },
+            "I": { "item": "embers:archaic_brick" },
+            "C": { "item": "embers:ember_crystal_cluster" },
+            "P": { "item": "embers:archaic_brick" },
 
         },
         outputItems: [[{ id: "embers:copper_charger" }, 1]],
@@ -3022,10 +3072,10 @@ ServerEvents.recipes(event => {
             " GR",
         ],
         key: {
-            "C": { "item": "embers:wildfire_core" },
-            "G": { "item": "milf:steel_infused_glass" },
+            "C": { "item": "embers:ember_crystal" },
+            "G": { "item": "milf:bronze_glass" },
             "R": { "item": "modern_industrialization:dawnstone_rod" },
-            "P": { "item": "modern_industrialization:steel_plate" },
+            "P": { "item": "modern_industrialization:iron_plate" },
 
         },
         outputItems: [[{ id: "embers:ember_bulb" }, 1]],
@@ -3039,10 +3089,10 @@ ServerEvents.recipes(event => {
             " P ",
         ],
         key: {
-            "C": { "item": "embers:wildfire_core" },
-            "G": { "item": "milf:steel_infused_glass" },
+            "C": { "item": "embers:ember_crystal" },
+            "G": { "item": "milf:bronze_glass" },
             "R": { "item": "modern_industrialization:dawnstone_rod" },
-            "P": { "item": "modern_industrialization:steel_plate" },
+            "P": { "item": "modern_industrialization:iron_plate" },
 
         },
         outputItems: [[{ id: "embers:ember_jar" }, 1]],
@@ -3056,10 +3106,10 @@ ServerEvents.recipes(event => {
             "GPG",
         ],
         key: {
-            "C": { "item": "embers:wildfire_core" },
-            "G": { "item": "milf:steel_infused_glass" },
+            "C": { "item": "embers:ember_crystal" },
+            "G": { "item": "milf:bronze_glass" },
             "R": { "item": "modern_industrialization:dawnstone_rod" },
-            "P": { "item": "modern_industrialization:steel_plate" },
+            "P": { "item": "modern_industrialization:iron_plate" },
 
         },
         outputItems: [[{ id: "embers:ember_cartridge" }, 1]],

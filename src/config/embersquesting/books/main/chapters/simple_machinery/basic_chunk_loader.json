@@ -4,14 +4,16 @@
     "<lang key=milf.quest.automation_n_stuff.basic_chunk_loader.desc>"
   ],
   "icon": "chunkloaders:basic_chunk_loader",
-  "x": 22,
-  "y": 25,
+  "x": 2,
+  "y": 7,
   "deps": {
     "all": [
-      "magic_step_i/attuned_stone_charged",
-      "automation_n_stuff/assembler"
+      "simple_machinery/chunk_loader"
     ]
   },
+  "aliases": [
+    "automation_n_stuff/basic_chunk_loader"
+  ],
   "tasks": [
     {
       "item": "chunkloaders:basic_chunk_loader",

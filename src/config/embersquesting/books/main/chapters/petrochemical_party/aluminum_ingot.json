@@ -15,6 +15,14 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:iron_chest",
+      "count": 2,
+      "components": "{\"sophisticatedstorage:wood_type\":\"dark_oak\"}",
+      "type": "item"
+    }
+  ],
   "shape": "diamond",
   "size": 3.0
 }

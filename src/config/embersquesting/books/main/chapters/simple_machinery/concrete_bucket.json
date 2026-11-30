@@ -10,9 +10,9 @@
   },
   "tasks": [
     {
+      "optional": true,
       "item": "immersiveengineering:concrete_bucket",
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
       "type": "checkmark"

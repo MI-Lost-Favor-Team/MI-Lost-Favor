@@ -16,6 +16,14 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:diamond_chest",
+      "count": 4,
+      "components": "{\"sophisticatedstorage:wood_type\":\"warped\"}",
+      "type": "item"
+    }
+  ],
   "shape": "heart",
   "size": 2.0
 }

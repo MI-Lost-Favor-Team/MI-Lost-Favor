@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 15.5,
+  "y": 20,
+  "deps": {
+    "all": [
+      "petrochemical_party/quest_8"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "modern_industrialization:transistor",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

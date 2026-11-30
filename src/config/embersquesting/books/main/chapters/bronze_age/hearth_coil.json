@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.hearth_coil.desc>"
   ],
   "icon": "embers:hearth_coil",
-  "x": -1,
-  "y": 18,
+  "x": 0.5,
+  "y": 21.5,
   "deps": {
     "all": [
       "bronze_age/ember_powered_mi_furnace"

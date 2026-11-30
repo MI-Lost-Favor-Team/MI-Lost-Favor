@@ -61,6 +61,13 @@ ServerEvents.recipes(event => {
         inputItems: [[{ item: "modern_industrialization:iron_plate" }, 4]],
         outputItems: [[{ item: "ytech:iron_saw_blade" }, 1]]
     })
+
+    miMachineRecipe(event, {
+        energy: 2, time: 600, machine: "modern_industrialization:cutting_machine",
+        inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
+        inputItems: [[{ item: "immersiveengineering:storage_steel" }, 1]],
+        outputItems: [[{ item: "modern_industrialization:forge_hammer" }, 1]]
+    })
    
 })
 

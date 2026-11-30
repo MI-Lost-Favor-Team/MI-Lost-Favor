@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.sigil_of_supremacy.desc>"
   ],
   "icon": "apotheosis:sigil_of_supremacy",
-  "x": 8.5,
-  "y": 24,
+  "x": 8,
+  "y": 17,
   "deps": {
     "all": [
       "bronze_age/gem_dust"

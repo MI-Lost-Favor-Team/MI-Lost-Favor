@@ -12,7 +12,6 @@
   },
   "tasks": [
     {
-      "match_components": "fuzzy",
       "item": "immersiveengineering:blueprint",
       "components": "{\"immersiveengineering:blueprint\":\"MI Steam Components\",\"minecraft:item_name\":'{\"color\":\"#F3AC3A\",\"text\":\"MI Steam Components\"}'}",
       "type": "item"
@@ -22,6 +21,11 @@
     {
       "item": "milf:bronze_machine_bit",
       "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "chunkloaders:single_chunk_loader",
+      "count": 2,
       "type": "item"
     }
   ],

@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.grandhammer.desc>"
   ],
   "icon": "embers:grandhammer{\"minecraft:custom_data\":{didUse:0b,poweredOn:1b}}",
-  "x": 5.5,
-  "y": 20,
+  "x": -1.5,
+  "y": 14.5,
   "deps": {
     "all": [
       "bronze_age/q690ee58c49d40485"

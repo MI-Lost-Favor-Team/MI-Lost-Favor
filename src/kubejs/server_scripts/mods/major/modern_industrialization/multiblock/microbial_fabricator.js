@@ -80,7 +80,9 @@ ServerEvents.recipes(event => {
             [{ fluid: "milf:alien_goo" }, 125, 0.24],
             [{ fluid: "milf:alien_goo" }, 125, 0.11],
         ],
-        outputItems: [[{ item: "modern_industrialization:bioresistant_alloy_ingot" }, 1, 0.82]]
+        outputItems: [
+            [{ item: "modern_industrialization:bioresistant_alloy_ingot" }, 1, 0.93]
+        ]
     })
 
     miMachineRecipe(event, {
@@ -101,15 +103,15 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 16, time: 100, machine: "modern_industrialization:microbial_fabricator_basic",
         inputItems: [
-            [{ item: "ae2:ender_dust" }, 1, 0.18],
+            [{ item: "ae2:ender_dust" }, 1, 0.08],
             [{ item: "abyssal_decor:block_of_pearl" }, 1],
-            [{ item: "ae2:ender_dust" }, 1, 0.13],
+            [{ item: "ae2:ender_dust" }, 1, 0.05],
         ],
         inputFluids: [
             [{ fluid: "milf:alien_goo" }, 250, 0.94],
             [{ fluid: "milf:alien_goo" }, 250, 0.83],
         ],
-        outputItems: [[{ item: "minecraft:ender_pearl" }, 1, 0.86]],
+        outputItems: [[{ item: "minecraft:ender_pearl" }, 1, 0.93]],
         removeRecipe: true
     })
 
@@ -155,11 +157,11 @@ ServerEvents.recipes(event => {
             [{ item: "oritech:biomass_block" }, 1, 0.84],
         ],
         inputFluids: [
-            [{ fluid: "oritech:still_biofuel" }, 75, 0.23],
-            [{ fluid: "oritech:still_biofuel" }, 75, 0.36],
+            [{ fluid: "oritech:still_biofuel" }, 500, 0.93],
+            [{ fluid: "oritech:still_biofuel" }, 500, 0.76],
         ],
         outputFluids: [
-            [{ fluid: "milf:alien_goo" }, 200],
+            [{ fluid: "milf:alien_goo" }, 1000],
         ],
     })
 
@@ -167,12 +169,26 @@ ServerEvents.recipes(event => {
         energy: 61, time: 200, machine: "modern_industrialization:microbial_fabricator_bioresistant",
         inputItems: [
             [{ item: "modern_industrialization:adamant_dust" }, 1],
-            [{ item: "ae2:ender_dust" }, 3],
+            [{ item: "ae2:ender_dust" }, 2],
             [{ item: "oritech:fluxite" }, 2],
         ],
         inputFluids: [
             [{ fluid: "milf:alien_goo" }, 125, 0.95],
             [{ fluid: "milf:alien_goo" }, 125, 0.65],
+        ],
+        outputItems: [[{ item: "oritech:enderic_compound" }, 1]],
+    })
+
+    miMachineRecipe(event, {
+        energy: 66, time: 200, machine: "modern_industrialization:microbial_fabricator_bioresistant",
+        inputItems: [
+            [{ item: "modern_industrialization:adamant_dust" }, 1],
+            [{ item: "ae2:sky_dust" }, 8],
+            [{ item: "oritech:fluxite" }, 6],
+        ],
+        inputFluids: [
+            [{ fluid: "milf:alien_goo" }, 500, 0.97],
+            [{ fluid: "milf:alien_goo" }, 500, 0.99],
         ],
         outputItems: [[{ item: "oritech:enderic_compound" }, 1]],
     })

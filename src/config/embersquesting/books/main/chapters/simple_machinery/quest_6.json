@@ -1,0 +1,34 @@
+{
+  "title": "",
+  "x": 11.5,
+  "y": 15.5,
+  "deps": {
+    "all": [
+      "simple_machinery/hammer"
+    ]
+  },
+  "tasks": [
+    {
+      "obtainable": true,
+      "optional": true,
+      "item": "immersiveengineering:auto_workbench",
+      "type": "item"
+    },
+    {
+      "block": "immersiveengineering:auto_workbench",
+      "type": "observe"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "milf:auto_workbench_placer",
+      "type": "item"
+    },
+    {
+      "item": "immersiveengineering:workbench",
+      "count": 3,
+      "type": "item"
+    }
+  ],
+  "shape": "octagon"
+}

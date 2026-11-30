@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.gate_pearl.desc>"
   ],
   "icon": "gateways:gate_pearl{\"gateways:gateway\":\"gateways:basic/villager\"}",
-  "x": 12,
-  "y": 22.5,
+  "x": 8,
+  "y": 25,
   "deps": {
     "all": [
       "bronze_age/trading_post"

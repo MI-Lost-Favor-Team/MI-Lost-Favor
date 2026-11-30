@@ -145,6 +145,13 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "milf:reservoir_rock",
+      "count": 32,
+      "type": "item"
+    }
+  ],
   "shape": "diamond",
   "lines_in": "hover"
 }

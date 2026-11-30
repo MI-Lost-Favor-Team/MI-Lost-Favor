@@ -17,6 +17,13 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "chunkloaders:single_chunk_loader",
+      "count": 3,
+      "type": "item"
+    }
+  ],
   "effect": "shader(embersquesting:laser)",
   "shape": "octagon",
   "size": 3.0

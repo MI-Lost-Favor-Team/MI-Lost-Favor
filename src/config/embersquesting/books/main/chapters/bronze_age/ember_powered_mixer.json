@@ -5,7 +5,7 @@
   ],
   "icon": "mi_tweaks:ember_powered_mixer",
   "x": 2.5,
-  "y": 20,
+  "y": 18,
   "deps": {
     "all": [
       "bronze_age/ember_grit"
