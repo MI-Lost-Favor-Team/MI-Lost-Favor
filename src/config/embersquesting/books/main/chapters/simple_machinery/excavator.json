@@ -1,8 +1,8 @@
 {
   "title": "<lang key=block.immersiveengineering.excavator>",
   "icon": "immersiveengineering:excavator",
-  "x": 2.5,
-  "y": 16.5,
+  "x": 5.5,
+  "y": 17.5,
   "deps": {
     "all": [
       "simple_machinery/coresample"

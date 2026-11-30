@@ -1080,6 +1080,22 @@ ServerEvents.recipes(event => {
         compatOff: true
     })
 
+    milfShaped(event, {
+        pattern: [
+            "PMP",
+            "PCP",
+            "WMW"
+        ],
+        key: {
+            C: { item: "immersiveengineering:component_electronic_adv" },
+            M: { item: "milf:basic_navigation_module" },
+            W: { item: "modern_industrialization:aluminum_wire" },
+            P: { item: "modern_industrialization:silicon_plate" },
+
+        },
+        outputItems: [[{ id: `milf:ore_data_card` }, 1]],
+    })
+
     yTechShaped(event, {
         pattern: [
             " D ",

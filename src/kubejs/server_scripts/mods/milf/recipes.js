@@ -831,7 +831,7 @@ ServerEvents.recipes(event => {
     //     })
     // })
 
-    milfShaped(event, {
+    yTechShaped(event, {
         pattern: [
             "SSB",
             "LNL",
@@ -844,7 +844,8 @@ ServerEvents.recipes(event => {
             "N": { "tag": "ytech:bone_needles" }
 
         },
-        outputItems: [[{ id: "milf:waterskin" }, 1]]
+        outputItems: [[{ id: "milf:waterskin" }, 1]],
+        compatOff:true
     })
 
 
