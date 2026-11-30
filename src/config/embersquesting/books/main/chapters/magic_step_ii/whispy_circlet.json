@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.whispy_circlet.desc>"
   ],
   "icon": "spectrum:whispy_circlet",
-  "x": 20.48,
-  "y": 21.51,
+  "x": 26.8,
+  "y": 16.52,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

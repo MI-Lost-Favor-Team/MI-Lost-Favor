@@ -1,0 +1,27 @@
+{
+  "title": "<lang key=block.spectrum.twill>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.twill.desc>"
+  ],
+  "icon": "spectrum:twill",
+  "x": 3.2,
+  "y": 21.55,
+  "deps": {
+    "all": [
+      "magic_step_ii/color_picker",
+      "magic_step_ii/four_leaf_clover"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spectrum:twill",
+      "type": "item"
+    },
+    {
+      "block": "spectrum:twill",
+      "type": "observe"
+    }
+  ],
+  "complete": "any",
+  "shape": "diamond"
+}

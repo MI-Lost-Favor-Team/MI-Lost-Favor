@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=block.spectrum.tinting_station>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.tinting_station.desc>"
+  ],
+  "icon": "spectrum:tinting_station",
+  "x": 5.4,
+  "y": 26.3,
+  "deps": {
+    "all": [
+      "magic_step_ii/color_picker"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spectrum:tinting_station",
+      "type": "item"
+    },
+    {
+      "block": "spectrum:tinting_station",
+      "type": "observe"
+    }
+  ],
+  "complete": "any",
+  "shape": "diamond"
+}

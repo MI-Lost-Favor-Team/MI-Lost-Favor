@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.jeopardant.desc>"
   ],
   "icon": "spectrum:jeopardant",
-  "x": 21.05,
-  "y": 20.52,
+  "x": 28.05,
+  "y": 16.52,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

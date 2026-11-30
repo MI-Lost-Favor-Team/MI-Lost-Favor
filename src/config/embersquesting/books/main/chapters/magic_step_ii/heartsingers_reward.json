@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.heartsingers_reward.desc>"
   ],
   "icon": "spectrum:heartsingers_reward",
-  "x": 22.76,
-  "y": 21.51,
+  "x": 22.42,
+  "y": 17.6,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket"

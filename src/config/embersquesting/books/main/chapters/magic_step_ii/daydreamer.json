@@ -1,0 +1,29 @@
+{
+  "title": "<lang key=block.spectrum.daydreamer>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.daydreamer.desc>"
+  ],
+  "icon": "spectrum:daydreamer",
+  "x": 55.1,
+  "y": 17.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/vantaclast",
+      "magic_step_ii/moonstone_core"
+    ]
+  },
+  "lines_in": "hover",
+  "tasks": [
+    {
+      "item": "spectrum:daydreamer",
+      "type": "item"
+    },
+    {
+      "block": "spectrum:daydreamer",
+      "type": "observe"
+    }
+  ],
+  "complete": "any",
+  "shape": "diamond",
+  "size": 1.25
+}

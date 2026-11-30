@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.seven_league_boots.desc>"
   ],
   "icon": "spectrum:seven_league_boots",
-  "x": 22.76,
-  "y": 19.53,
+  "x": 24.92,
+  "y": 15.44,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

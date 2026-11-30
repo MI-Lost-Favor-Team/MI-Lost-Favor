@@ -166,6 +166,10 @@ ServerEvents.tags('item', event => {
         'spectrum:onyx_powder_block', 
         'spectrum:moonstone_powder_block'
     ])
+
+    event.add('milf:symbolic_basalt', global.dyeColors.map(({ name }) => `spectrum:${name}_symbolic_basalt`))
+    event.add('milf:symbolic_calcite', global.dyeColors.map(({ name }) => `spectrum:${name}_symbolic_calcite`))
+
 })
 
 ServerEvents.tags('block', event => {

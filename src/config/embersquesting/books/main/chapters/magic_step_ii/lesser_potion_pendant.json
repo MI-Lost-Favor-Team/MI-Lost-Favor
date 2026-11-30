@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:lesser_potion_pendant",
-  "x": 22.19,
-  "y": 18.54,
+  "x": 24.92,
+  "y": 17.6,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

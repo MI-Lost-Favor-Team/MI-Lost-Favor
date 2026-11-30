@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.ashen_circlet.desc>"
   ],
   "icon": "spectrum:ashen_circlet",
-  "x": 22.19,
-  "y": 20.52,
+  "x": 23.05,
+  "y": 16.52,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

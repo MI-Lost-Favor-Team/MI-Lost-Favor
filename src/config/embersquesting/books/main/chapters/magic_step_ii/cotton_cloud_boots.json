@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.cotton_cloud_boots.desc>"
   ],
   "icon": "spectrum:cotton_cloud_boots",
-  "x": 21.05,
-  "y": 18.54,
+  "x": 26.17,
+  "y": 15.44,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

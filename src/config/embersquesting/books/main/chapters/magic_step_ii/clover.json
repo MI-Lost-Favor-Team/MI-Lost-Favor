@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.clover.desc>"
   ],
   "icon": "spectrum:clover",
-  "x": 5.33,
-  "y": 19.18,
+  "x": 6.9,
+  "y": 19.6,
   "deps": {
     "all": [
       "magic_step_ii/pedestal_onyx"
