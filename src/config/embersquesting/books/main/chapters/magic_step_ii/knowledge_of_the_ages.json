@@ -1,0 +1,22 @@
+{
+  "title": "<lang key=enchantment.apothic_enchanting.knowledge_of_the_ages>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.knowledge_of_the_ages.desc>"
+  ],
+  "icon": "minecraft:enchanted_book{\"minecraft:stored_enchantments\":{levels:{\"apothic_enchanting:knowledge_of_the_ages\":1}}}",
+  "x": 54.96875,
+  "y": 23.65625,
+  "deps": {
+    "all": [
+      "magic_step_ii/raw_malachite"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "strict",
+      "item": "minecraft:enchanted_book",
+      "components": "{\"minecraft:stored_enchantments\":{levels:{\"apothic_enchanting:knowledge_of_the_ages\":1}}}",
+      "type": "item"
+    }
+  ]
+}
