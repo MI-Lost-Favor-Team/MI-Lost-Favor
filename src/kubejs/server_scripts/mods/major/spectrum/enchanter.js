@@ -57,10 +57,20 @@ ServerEvents.recipes(event => {
             level_cap: 3,
             xp_scaling: [400, 800],
             item_scaling: [8, 16],
-            pigment_color: "spectrum:white_pigment",
+            pigment_color: "spectrum:purple_pigment",
             item_1: "spectrum:knowledge_gem",
             item_2: "spectrum:pure_malachite",
-            advancement: "spectrum:unlocks/colored_saplings/white_sapling"
+            advancement: "spectrum:lategame/collect_malachite"
+        },
+        {
+            name: "apothic_spawners:capturing",
+            level_cap: 3,
+            xp_scaling: [800, 1600],
+            item_scaling: [16, 32],
+            pigment_color: "spectrum:black_pigment",
+            item_1: "spectrum:pure_echo",
+            item_2: "minecraft:turtle_egg",
+            advancement: "spectrum:unlocks/blocks/crystallarieum"
         },
     ]
 
