@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 16.5,
+  "y": 19,
+  "deps": {
+    "all": [
+      "petrochemical_party/silicon_dust"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "modern_industrialization:silicon_ingot",
+      "type": "item"
+    }
+  ],
+  "shape": "diamond"
+}

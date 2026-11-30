@@ -1,7 +1,7 @@
 {
   "title": "",
   "icon": "mi_tweaks:large_electric_furnace",
-  "x": 19,
+  "x": 19.5,
   "y": 24.5,
   "deps": {
     "all": [

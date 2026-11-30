@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.ember_jar.desc>"
   ],
   "icon": "embers:ember_jar{\"minecraft:custom_data\":{ForgeCaps:{\"embers:ember\":0.0d,\"embers:ember_capacity\":2000.0d}}}",
-  "x": 7,
-  "y": 17.5,
+  "x": 3.5,
+  "y": 14,
   "deps": {
     "all": [
       "bronze_age/copper_charger"

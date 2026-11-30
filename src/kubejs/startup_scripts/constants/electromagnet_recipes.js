@@ -7,4 +7,9 @@ global.electromagnetRecipes = {
         outputId: "modern_industrialization:cupronickel_wire_magnetic",
         energy: 26907
     },
+
+    "milf:magnet_part": {
+        outputId: "milf:polarized_magnet_part",
+        energy: 22854
+    },
 }

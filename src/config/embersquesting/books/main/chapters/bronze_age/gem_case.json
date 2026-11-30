@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.gem_case.desc>"
   ],
   "icon": "apotheosis:gem_case",
-  "x": 4,
-  "y": 25,
+  "x": 4.5,
+  "y": 18,
   "deps": {
     "all": [
       "bronze_age/gem_cutting_table",

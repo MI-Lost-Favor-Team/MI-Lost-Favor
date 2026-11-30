@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apotheosis:gem_fused_slate",
-  "x": 7,
-  "y": 25,
+  "x": 6.5,
+  "y": 18,
   "deps": {
     "all": [
       "bronze_age/gem_dust"

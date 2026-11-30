@@ -103,7 +103,24 @@ ServerEvents.recipes(event => {
             [{ fluid: "modern_industrialization:sulfuric_acid" }, 100],
         ],
         outputItems: [[{ item: "modern_industrialization:silicon_steel_ingot" }, 10]],
+        outputFluids: [
+            [{ fluid: "modern_industrialization:hydrogen" }, 70],
+        ],
         removeRecipe: true
+    })
+
+    miMachineRecipe(event, {
+        energy: 31, time: 109, machine: "modern_industrialization:blast_furnace",
+        inputItems: [
+            [{ item: "modern_industrialization:sulfur_dust" }, 4],
+        ],
+        inputFluids: [
+            [{ fluid: "modern_industrialization:hydrogen" }, 100],
+            [{ fluid: "minecraft:water" }, 1000],
+        ],
+        outputFluids: [
+            [{ fluid: "modern_industrialization:sulfuric_acid" }, 100],
+        ]
     })
 
     miMachineRecipe(event, {

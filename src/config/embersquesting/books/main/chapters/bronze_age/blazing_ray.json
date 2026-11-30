@@ -4,8 +4,7 @@
     "<lang key=milf.quest.bronze_age.blazing_ray.desc>"
   ],
   "icon": "embers:blazing_ray",
-  "x": 5,
-  "y": 16.5,
+  "y": 13,
   "deps": {
     "all": [
       "bronze_age/q690ee58c49d40485"

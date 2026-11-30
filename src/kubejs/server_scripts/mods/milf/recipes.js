@@ -28,7 +28,7 @@ function milfClayCrucibleKilnRecipe(event, args) {
     }
     if (!args.compatOff) {
         miMachineRecipe(event, {
-            energy: 4, time: 333, machine: "modern_industrialization:blast_furnace",
+            energy: 2, time: 333, machine: "modern_industrialization:blast_furnace",
             inputItems: args.inputItems,
             outputFluids: args.outputFluids,
         })
@@ -831,7 +831,7 @@ ServerEvents.recipes(event => {
     //     })
     // })
 
-    milfShaped(event, {
+    yTechShaped(event, {
         pattern: [
             "SSB",
             "LNL",
@@ -844,7 +844,8 @@ ServerEvents.recipes(event => {
             "N": { "tag": "ytech:bone_needles" }
 
         },
-        outputItems: [[{ id: "milf:waterskin" }, 1]]
+        outputItems: [[{ id: "milf:waterskin" }, 1]],
+        compatOff:true
     })
 
 

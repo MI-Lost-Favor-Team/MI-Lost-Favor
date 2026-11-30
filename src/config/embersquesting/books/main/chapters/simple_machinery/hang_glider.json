@@ -4,7 +4,8 @@
     "<lang key=milf.quest.simple_machinery.hang_glider.desc>"
   ],
   "icon": "hangglider:hang_glider",
-  "x": 13.5,
+  "x": 11,
+  "y": 2,
   "deps": {
     "all": [
       "petrochemical_party/aluminum_ingot"

@@ -4,8 +4,8 @@
     "<lang key=milf.quest.simple_machinery.blueprint.desc>"
   ],
   "icon": "immersiveengineering:blueprint{\"immersiveengineering:blueprint\":\"Useful Tools\"}",
-  "x": 10.5,
-  "y": 14.5,
+  "x": 8.5,
+  "y": 15.5,
   "deps": {
     "all": [
       "simple_machinery/metal_press"
@@ -13,7 +13,6 @@
   },
   "tasks": [
     {
-      "match_components": "fuzzy",
       "item": "immersiveengineering:blueprint",
       "components": "{\"immersiveengineering:blueprint\":\"Useful Tools\"}",
       "type": "item"

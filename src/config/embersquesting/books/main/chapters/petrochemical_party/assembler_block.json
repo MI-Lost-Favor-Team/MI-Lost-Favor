@@ -18,5 +18,12 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "oritech:machine_core_2",
+      "count": 6,
+      "type": "item"
+    }
+  ],
   "shape": "heart"
 }

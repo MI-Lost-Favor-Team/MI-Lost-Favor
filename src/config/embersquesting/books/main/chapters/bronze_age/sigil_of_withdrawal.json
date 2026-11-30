@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apotheosis:sigil_of_withdrawal",
-  "x": 6.5,
-  "y": 24.5,
+  "x": 6,
+  "y": 17.5,
   "deps": {
     "all": [
       "bronze_age/gem_fused_slate"

@@ -73,6 +73,8 @@ ClientEvents.generateAssets("before_mods", event => {
 
         "mi_tweaks:not_so_multi_and_not_really_a_block_packer_1009_workbench_edition",
 
+        "mi_tweaks:basic_machine_assembler",
+        "mi_tweaks:advanced_machine_assembler",
 
         "oritech:assembler",
 

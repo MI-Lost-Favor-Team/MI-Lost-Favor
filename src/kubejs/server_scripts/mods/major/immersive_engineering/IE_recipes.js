@@ -152,6 +152,22 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
+            "PBH",
+            "FBF",
+            "FFF"
+        ],
+        key: {
+            F: { item: "immersiveengineering:hemp_fabric" },
+            P: { item: "minecraft:paper" },
+            B: { item: "minecraft:glass_bottle" },
+            H: { item: "immersiveengineering:hammer" },
+        },
+        outputItems: [[{ id: "immersiveengineering:survey_tools" }, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
             "WQW",
             "rCr",
             "SRS"

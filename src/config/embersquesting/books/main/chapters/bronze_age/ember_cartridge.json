@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.ember_cartridge.desc>"
   ],
   "icon": "embers:ember_cartridge{\"minecraft:custom_data\":{ForgeCaps:{\"embers:ember\":0.0d,\"embers:ember_capacity\":6000.0d}}}",
-  "x": 7,
-  "y": 18.5,
+  "x": 3.5,
+  "y": 15,
   "deps": {
     "all": [
       "bronze_age/copper_charger"

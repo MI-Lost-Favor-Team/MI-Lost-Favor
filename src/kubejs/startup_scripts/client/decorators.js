@@ -6,6 +6,9 @@ if(Platform.isClientEnvironment()){
     let STONE_NOSE_DECORATOR_SCALE = 0.5
     let STONE_NOSE_DECORATOR_TEXTURE = $ResourceLocation.fromNamespaceAndPath("milf", "textures/decorators/stone_nose_decorator.png")
 
+    let ORE_DATA_CARD_DECORATOR_SCALE = 0.5
+    let ORE_DATA_CARD_DECORATOR_TEXTURE = $ResourceLocation.fromNamespaceAndPath("milf", "textures/decorators/ore_data_card_decorator.png")
+
     let $IItemDecorator = Java.loadClass("net.neoforged.neoforge.client.IItemDecorator")
 
     NativeEvents.onEvent("net.neoforged.neoforge.client.event.RegisterItemDecorationsEvent", event => {
@@ -41,6 +44,38 @@ if(Platform.isClientEnvironment()){
             }))
 
         })
+
+        event.register(Item.of("milf:ore_data_card"), new JavaAdapter($IItemDecorator, {
+            render(guiGraphics, font, itemStack, x, y) {
+
+                let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
+                if (!dataComponent) return false
+
+                let data = dataComponent.copyTag()
+
+                let pose = guiGraphics.pose()
+
+                pose.pushPose()
+
+                pose.translate(1.5, 1.5, 250)
+
+                guiGraphics.blit(ORE_DATA_CARD_DECORATOR_TEXTURE, x, y, 0, 0, 16, 16, 16, 16)
+
+                pose.translate(7, -1, 250)
+
+                pose.translate(x, y + (16 - 16 * ORE_DATA_CARD_DECORATOR_SCALE), -100)
+                pose.scale(ORE_DATA_CARD_DECORATOR_SCALE, ORE_DATA_CARD_DECORATOR_SCALE, 1)
+
+                let oreId = data.getString("oreId")
+                let itemToRender = Item.of(oreId)
+
+                guiGraphics.renderFakeItem(itemToRender, 0, 0)
+                pose.popPose()
+                return false
+
+            }
+
+        }))
 
         event.register(Item.of("milf:stone_nose"), new JavaAdapter($IItemDecorator, {
             render(guiGraphics, font, itemStack, x, y) {

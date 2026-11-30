@@ -1273,7 +1273,7 @@ ServerEvents.recipes(event => {
         ],
         key: {
             B: { item: "sophisticatedbackpacks:iron_backpack" },
-            b: { item: "modern_industrialization:adamant_bolt" },
+            b: { item: "modern_industrialization:tumbaga_bolt" },
             P: { item: "modern_industrialization:aluminum_large_plate" },
             C: { item: "immersiveengineering:component_electronic_adv" },
         },

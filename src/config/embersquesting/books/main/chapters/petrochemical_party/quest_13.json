@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 14.5,
+  "y": 0.5,
+  "deps": {
+    "all": [
+      "simple_machinery/component_electronic_adv"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "oritech:item_filter_block",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}
