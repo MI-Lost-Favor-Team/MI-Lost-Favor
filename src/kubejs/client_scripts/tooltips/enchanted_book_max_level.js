@@ -14,8 +14,10 @@ ItemEvents.modifyTooltips(event => {
 
 ItemEvents.dynamicTooltips("milf:enchanted_book_max_lvl_tooltip", event => {
     const { item } = event
+    const enchantments = item.getEnchantments()
+    if (enchantments.size() !== 1) return
 
-    item.getEnchantments().entrySet().forEach(entry => {
+    enchantments.entrySet().forEach(entry => {
         const maxLevel = getRealMaxLevel(entry.getKey())
         event.add(Text.translate('milf.tooltip.enchanted_book.max_level').append(Text.of(` <positive>${maxLevel}</positive>`)))
     })
