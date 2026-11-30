@@ -223,7 +223,8 @@ ServerEvents.tags('item', event => {
             'mythsandlegends:scorched_skin', 'neovitae:cinder_heart_fragment', 'neovitae:lava_crystal',
             'neovitae:reagent_lava', 'neovitae:sigil_lava', 'not_enough_glyphs:thread_fire_focus',
             'reliquified_ars_nouveau:flaming_bracer', 'risus:fire_scythe', 'simplyswords:brimstone_claymore',
-            'simplyswords:molten_edge', 'spectrum:incandescent_essence', 'spectrum:molten_rod',
+            'simplyswords:molten_edge', 'spectrum:incandescent_essence', 'spectrum:molten_rod', 'spectrum:primordial_brazier',
+            'spectrum:primordial_campfire',
             'thaumaturge:staff_rod_blaze', 'thaumaturge:wand_rod_blaze', 'milf:iron_bloom', 'milf:everburning_roots_heart',
             'milf:everburning_roots_veins', 'milf:fire_pit', 'embers:ancient_motive_core'
         ],
@@ -296,7 +297,7 @@ ServerEvents.tags('item', event => {
             'relics:jellyfish_necklace', 'reliquified_ars_nouveau:quantum_bubble', 'simplybows:bubble_bow',
             'spectrum:aqua_regia', 'spectrum:bedrock_fishing_rod', 'spectrum:bucket_of_koi', 'spectrum:faded_koi',
             'spectrum:koi', 'spectrum:mermaids_gem', 'spectrum:mermaids_jam', 'spectrum:mermaids_popcorn',
-            'spectrum:pure_prismarine', 'spectrum:silver_scale', 'starbunclemania:sea_bunny',
+            'spectrum:pure_prismarine', 'spectrum:prism_scale', 'starbunclemania:sea_bunny',
             'starcatcher:amethyst_hook', 'starcatcher:aquamarine_pike', 'starcatcher:azure_crystalback_minnow',
             'starcatcher:bigeye_tuna', 'starcatcher:black_eel', 'starcatcher:blue_ice_pike',
             'starcatcher:bright_amethyst_snapper', 'starcatcher:cherry_bait', 'starcatcher:chorus_crab',

@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.ink_assortment.desc>"
   ],
   "icon": "spectrum:ink_assortment",
-  "x": 1.5,
-  "y": 25.58,
+  "x": 1.4,
+  "y": 21.55,
   "deps": {
     "all": [
       "magic_step_ii/ink_flask",

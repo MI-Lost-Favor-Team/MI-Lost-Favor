@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:totem_pendant",
-  "x": 21.62,
-  "y": 21.51,
+  "x": 23.67,
+  "y": 17.6,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket",

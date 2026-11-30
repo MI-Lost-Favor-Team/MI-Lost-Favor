@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=block.spectrum.vantaclast>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.vantaclast.desc>"
+  ],
+  "icon": "spectrum:vantaclast",
+  "x": 28.0,
+  "y": 19.9,
+  "deps": {
+    "all": [
+      "magic_step_ii/twill",
+      "magic_step_ii/midnight_chip"
+    ]
+  },
+  "lines_in": "hover",
+  "tasks": [
+    {
+      "item": "spectrum:vantaclast",
+      "type": "item"
+    },
+    {
+      "block": "spectrum:vantaclast",
+      "type": "observe"
+    }
+  ],
+  "complete": "any",
+  "shape": "diamond"
+}

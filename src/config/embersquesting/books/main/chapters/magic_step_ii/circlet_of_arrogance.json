@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:circlet_of_arrogance",
-  "x": 21.05,
-  "y": 22.49,
+  "x": 24.3,
+  "y": 16.52,
   "deps": {
     "all": [
       "magic_step_ii/blood_orchid_petal",

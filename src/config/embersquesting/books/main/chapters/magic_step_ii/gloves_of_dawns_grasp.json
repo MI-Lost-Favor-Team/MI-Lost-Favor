@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:gloves_of_dawns_grasp",
-  "x": 19.91,
-  "y": 18.54,
+  "x": 27.42,
+  "y": 15.44,
   "deps": {
     "all": [
       "magic_step_ii/liquid_crystal_bucket"

@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.ink_flask.desc>"
   ],
   "icon": "spectrum:ink_flask",
-  "x": 3.01,
-  "y": 24.79,
+  "x": 5.0,
+  "y": 24.5,
   "deps": {
     "all": [
       "magic_step_ii/color_picker"

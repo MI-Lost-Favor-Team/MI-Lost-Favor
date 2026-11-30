@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.color_picker.desc>"
   ],
   "icon": "spectrum:color_picker",
-  "x": 4.51,
-  "y": 24.01,
+  "x": 6.9,
+  "y": 23.5,
   "deps": {
     "all": [
       "magic_step_ii/pedestal_onyx"
