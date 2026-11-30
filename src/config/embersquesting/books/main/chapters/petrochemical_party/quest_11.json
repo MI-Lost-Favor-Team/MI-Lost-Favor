@@ -1,0 +1,18 @@
+{
+  "title": "",
+  "x": 16.5,
+  "y": 21,
+  "deps": {
+    "all": [
+      "petrochemical_party/quest_8"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "milf:ore_data_card",
+      "type": "item"
+    }
+  ],
+  "shape": "heart",
+  "size": 2.0
+}

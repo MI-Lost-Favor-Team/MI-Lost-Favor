@@ -184,7 +184,7 @@ const samplesData = [
 
     { 
         sampleLang: { "en_us": `Gold ${en_usOreSample}`, "ru_ru": `Золотой ${ru_ruOreSample}` }, 
-        bedrockSampleLang: { "en_us": `${en_usBedrock} Iron ${en_usOreSample}` },
+        bedrockSampleLang: { "en_us": `${en_usBedrock} Gold ${en_usOreSample}` },
         itemName: "gold", directory: "minecraft", 
         oreData: {
             deepslate: "minecraft:deepslate_gold_ore",

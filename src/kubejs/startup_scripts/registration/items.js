@@ -75,15 +75,15 @@ createNewItem('fish_net', { stackSize: 15, lang: { "ru_ru": "Рыболовна�
 createNewItem('ferrosilicon_dust', { lang: { "ru_ru": "Ферросилициевый порошок" } })
 
 
-createNewItem('bronze_glass', { stackSize: 8, lang: { "en_us": "Bronze glass", "ru_ru": "Бронзовое стекло" } })
-createNewItem('steel_infused_glass', { stackSize: 8, lang: { "en_us": "Steel infused glass", "ru_ru": "Стальное стекло" } })
-createNewItem('tempered_glass', { stackSize: 8, lang: { "en_us": "Tempered glass", "ru_ru": "Закаленное стекло" } })
+createNewItem('bronze_glass', { stackSize: 8, lang: { "ru_ru": "Бронзовое стекло" } })
+createNewItem('steel_infused_glass', { stackSize: 8, lang: { "ru_ru": "Стальное стекло" } })
+createNewItem('tempered_glass', { stackSize: 8, lang: {"ru_ru": "Закаленное стекло" } })
 
-createNewItem('bronze_machine_bit', {tag: "milf:ba_bits", stackSize: 32, lang: { "en_us": "Bronze machine bit", "ru_ru": "Бронзовый фрагмент механизма" } })
-createNewItem('steel_machine_bit', { tag: "milf:ba_bits", stackSize: 32, lang: { "en_us": "Steel machine bit", "ru_ru": "Стальной фрагмент механизма" } })
+createNewItem('bronze_machine_bit', {tag: "milf:ba_bits", stackSize: 32, lang: { "ru_ru": "Бронзовый фрагмент механизма" } })
+createNewItem('steel_machine_bit', { tag: "milf:ba_bits", stackSize: 32, lang: { "ru_ru": "Стальной фрагмент механизма" } })
 createNewItem('basic_machine_bit', {  stackSize: 32, lang: { "en_us": "Basic machine bit", "ru_ru": "Базовый фрагмент механизма" } })
-createNewItem('small_copper_fluid_container', { texturePath: 'milf:item/copper_fluid_container', lang: { "en_us": "Small copper fluid container", "ru_ru": "Небольшой медный контейнер для жидкости" } })
-createNewItem('small_steel_fluid_container', { texturePath: 'milf:item/steel_fluid_container', lang: { "en_us": "Small steel fluid container", "ru_ru": "Небольшой стальной контейнер для жидкости" } })
+createNewItem('small_copper_fluid_container', { texturePath: 'milf:item/copper_fluid_container', lang: { "ru_ru": "Небольшой медный контейнер для жидкости" } })
+createNewItem('small_steel_fluid_container', { texturePath: 'milf:item/steel_fluid_container', lang: { "ru_ru": "Небольшой стальной контейнер для жидкости" } })
 
 createNewItem('bronze_mechanical_component', { lang: { "ru_ru": "Бронзовая механическая деталь" } })
 
@@ -92,6 +92,7 @@ createNewItem('invar_large_plate')
 
 createNewItem('basic_motor', { lang: { "ru_ru": "Простой мотор" } })
 createNewItem('basic_pump', { lang: { "ru_ru": "Простой насос" } })
+createNewItem('ore_data_card')
 
 createNewItem('space_hive', { lang: { "ru_ru": "Космический улей" } })
 createNewItem('kerogen', { lang: { "ru_ru": "Кероген" } })

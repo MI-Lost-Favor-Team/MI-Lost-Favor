@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "extended_industrialization:steam_chainsaw",
-  "x": 11,
-  "y": 14,
+  "x": 7.5,
+  "y": 16.5,
   "deps": {
     "all": [
       "simple_machinery/blueprint"

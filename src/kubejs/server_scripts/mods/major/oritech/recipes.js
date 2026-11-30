@@ -423,6 +423,40 @@ ServerEvents.recipes(event => {
         removeRecipe: true,
     })
 
+    milfShaped(event, {
+        pattern: [
+            "bSb",
+            "PTP",
+            "bPb"
+        ],
+        key: {
+            T: { item: "oritech:machine_core_2" },
+            P: { item: "modern_industrialization:electrum_wire" },
+            b: { item: "modern_industrialization:steel_curved_plate" },
+            S: { item: "modern_industrialization:silicon_large_plate" }
+
+
+        },
+        outputItems: [[{ id: "oritech:machine_core_3" }, 1]],
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "RRR",
+            "DCD",
+            "WWW"
+        ],
+        key: {
+            R: { item: "modern_industrialization:rubber_sheet" },
+            W: { item: "modern_industrialization:electrum_wire" },
+            D: { item: "modern_industrialization:copper_double_ingot" },
+            C: { item: "immersiveengineering:component_electronic_adv" }
+
+
+        },
+        outputItems: [[{ id: "oritech:item_filter_block" }, 5]],
+    })
+
     //#endregion
 
     //#region ieShapedFluid
@@ -450,6 +484,8 @@ ServerEvents.recipes(event => {
 
     //#region mi:machine_assembler
 
+    //#region basic
+
     miMachineRecipe(event, {
         energy: 12, time: 200, machine: "modern_industrialization:basic_machine_assembler",
         inputItems: [
@@ -472,7 +508,7 @@ ServerEvents.recipes(event => {
             [{ "item": "oritech:metal_beam_block" }, 6],
             [{ "item": "milf:basic_pump" }, 4],
             [{ "item": "oritech:machine_extender" }, 1],
-            [{ "item": "milf:tempered_glass" }, 12],
+            [{ "item": "milf:tempered_glass" }, 9],
             [{ "item": "modern_industrialization:steel_large_plate" }, 6],
             [{ "item": "modern_industrialization:tumbaga_large_plate" }, 2],
             [{ "item": "embers:fluid_pipe" }, 12]
@@ -535,7 +571,7 @@ ServerEvents.recipes(event => {
             [{ "item": "oritech:machine_extender" }, 1],
             [{ "item": "modern_industrialization:steel_rod" }, 2],
             [{ "item": "immersiveengineering:wirecoil_steel" }, 6],
-            [{ "item": "oritech:machine_core_3" }, 6]
+            [{ "item": "oritech:machine_core_3" }, 3]
         ],
         outputItems: [[{ "item": "oritech:foundry_block" }, 1]],
         removeRecipe: "minecraft:crafting_shaped",
@@ -596,8 +632,8 @@ ServerEvents.recipes(event => {
             [{ "item": "modern_industrialization:motor" }, 6],
             [{ "item": "immersiveengineering:component_electronic_adv" }, 2],
             [{ "item": "modern_industrialization:tumbaga_curved_plate" }, 4],
-            [{ "item": "modern_industrialization:tumbaga_gear" }, 4],
-            [{ "item": "modern_industrialization:silicon_steel_rod" }, 4],
+            [{ "item": "modern_industrialization:steel_gear" }, 4],
+            [{ "item": "modern_industrialization:steel_rod" }, 4],
             [{ "item": "oritech:machine_core_5" }, 1]
         ],
         outputItems: [[{ "item": "oritech:assembler_block" }, 1]],
@@ -609,10 +645,10 @@ ServerEvents.recipes(event => {
         energy: 12, time: 200, machine: "modern_industrialization:basic_machine_assembler",
         inputItems: [
             [{ "item": "milf:basic_motor" }, 2],
-            [{ "item": "immersiveengineering:component_electronic_adv" }, 2],
+            [{ "item": "milf:basic_navigation_module" }, 2],
             [{ "item": "modern_industrialization:tumbaga_plate" }, 6],
             [{ "item": "modern_industrialization:steel_rod" }, 4],
-            [{ "item": "modern_industrialization:aluminum_plate" }, 4],
+            [{ "item": "modern_industrialization:adamant_plate" }, 4],
             [{ "item": "oritech:machine_core_3" }, 1]
         ],
         outputItems: [[{ "item": "oritech:drone_port_block" }, 2]],
@@ -639,13 +675,13 @@ ServerEvents.recipes(event => {
         inputItems: [
             [{ "item": "milf:basic_motor" }, 2],
             [{ "item": "modern_industrialization:tumbaga_curved_plate" }, 4],
+            [{ "item": "immersiveengineering:component_electronic_adv" }, 1],
             [{ "item": "modern_industrialization:steel_large_plate" }, 2],
-            [{ "item": "milf:tempered_glass" }, 4],
+            [{ "item": "milf:tempered_glass" }, 3],
             [{ "item": "modern_industrialization:aluminum_wire" }, 2],
             [{ "item": "oritech:machine_core_3" }, 1],
-            [{ "item": "immersiveengineering:component_electronic_adv" }, 1]
         ],
-        outputItems: [[{ "item": "oritech:big_solar_panel_block" }, 1]],
+        outputItems: [[{ "item": "oritech:big_solar_panel_block" }, 3]],
         removeRecipe: "minecraft:crafting_shaped",
         compatOff: true
     })
@@ -701,13 +737,13 @@ ServerEvents.recipes(event => {
         energy: 12, time: 200, machine: "modern_industrialization:basic_machine_assembler",
         inputItems: [
             [{ "item": "oritech:carbon_fibre_strands" }, 3],
-            [{ "item": "immersiveengineering:component_electronic_adv" }, 1],
             [{ "item": "modern_industrialization:steel_large_plate" }, 2],
             [{ "item": "modern_industrialization:rubber_sheet" }, 16],
+            [{ "item": "immersiveengineering:component_electronic_adv" }, 1],
             [{ "item": "immersiveengineering:wirecoil_electrum" }, 8],
             [{ "item": "immersiveengineering:coil_mv" }, 2],
         ],
-        outputItems: [[{ "item": "oritech:power_pole_block" }, 1]],
+        outputItems: [[{ "item": "oritech:power_pole_block" }, 6]],
         removeRecipe: "minecraft:crafting_shaped",
         compatOff: true
     })
@@ -726,6 +762,66 @@ ServerEvents.recipes(event => {
         removeRecipe: "minecraft:crafting_shaped",
         compatOff: true
     })
+
+    //#endregion
+
+    //#region advanced
+
+    miMachineRecipe(event, {
+        energy: 50, time: 200, machine: "modern_industrialization:advanced_machine_assembler",
+        inputItems: [
+            [{ "item": "minecraft:glass_bottle" }, 6],
+            [{ "item": "modern_industrialization:motor" }, 1],
+            [{ "item": "oritech:flux_gate" }, 1],
+            [{ "item": "modern_industrialization:tumbaga_curved_plate" }, 6],
+            [{ "item": "modern_industrialization:rubber_sheet" }, 12],
+            [{ "item": "modern_industrialization:silicon_steel_rod" }, 2],
+            [{ "item": "modern_industrialization:silicon_steel_gear" }, 1]
+        ],
+        outputItems: [[{ "item": "oritech:centrifuge_block" }, 1]],
+    })
+
+    miMachineRecipe(event, {
+        energy: 51, time: 200, machine: "modern_industrialization:advanced_machine_assembler",
+        inputItems: [
+            [{ "item": "oritech:metal_beam_block" }, 3],
+            [{ "item": "modern_industrialization:pump" }, 2],
+            [{ "item": "oritech:flux_gate" }, 1],
+            [{ "item": "milf:tempered_glass" }, 9],
+            [{ "item": "modern_industrialization:silicon_steel_large_plate" }, 2],
+            [{ "item": "modern_industrialization:tumbaga_large_plate" }, 2],
+            [{ "tag": "modern_industrialization:fluid_pipes" }, 6]
+        ],
+        outputItems: [[{ "item": "oritech:refinery_block" }, 1]],
+    })
+
+    miMachineRecipe(event, {
+        energy: 52, time: 200, machine: "modern_industrialization:advanced_machine_assembler",
+        inputItems: [
+            [{ "item": "modern_industrialization:motor" }, 1],
+            [{ "item": "milf:basic_machine_bit" }, 4],
+            [{ "item": "oritech:flux_gate" }, 1],
+            [{ "item": "modern_industrialization:silicon_steel_rod" }, 1],
+            [{ "item": "modern_industrialization:cupronickel_wire" }, 8],
+            [{ "item": "oritech:machine_core_5" }, 1]
+        ],
+        outputItems: [[{ "item": "oritech:foundry_block" }, 1]],
+    })
+
+    miMachineRecipe(event, {
+        energy: 53, time: 200, machine: "modern_industrialization:basic_machine_assembler",
+        inputItems: [
+            [{ "item": "modern_industrialization:large_motor" }, 1],
+            [{ "item": "oritech:flux_gate" }, 1],
+            [{ "item": "modern_industrialization:tumbaga_curved_plate" }, 4],
+            [{ "item": "modern_industrialization:silicon_steel_gear" }, 1],
+            [{ "item": "modern_industrialization:silicon_steel_rod" }, 2],
+            [{ "item": "oritech:machine_core_5" }, 1]
+        ],
+        outputItems: [[{ "item": "oritech:assembler_block" }, 1]]
+    })
+
+    //#endregion
 
 
 
@@ -802,6 +898,30 @@ ServerEvents.recipes(event => {
     //#endregion
 
     //#region assembler
+
+    oritechAssemblerRecipe(event, {
+        time: 200,
+        inputItems: [
+            [{ item: "immersiveengineering:component_iron" }, 1],
+            [{ item: "modern_industrialization:steel_gear" }, 1],
+            [{ item: "modern_industrialization:steel_large_plate" }, 1],
+            [{ item: "modern_industrialization:rubber_sheet" }, 1]
+        ],
+        outputItems: [[{ item: "immersiveengineering:component_steel" }, 2]],
+        compatEnergy: 52
+    })
+
+    oritechAssemblerRecipe(event, {
+        time: 200,
+        inputItems: [
+            [{ item: "modern_industrialization:electrum_wire" }, 1],
+            [{ item: "modern_industrialization:invar_rod" }, 1],
+            [{ item: "modern_industrialization:steel_curved_plate" }, 1],
+            [{ tag: "c:glass_blocks" }, 1]
+        ],
+        outputItems: [[{ item: "immersiveengineering:electron_tube" }, 2]],
+        compatEnergy: 108
+    })
 
     oritechAssemblerRecipe(event, {
         time: 200,
@@ -1094,30 +1214,40 @@ ServerEvents.recipes(event => {
         removeRecipe:true
     })
 
-
-    // iePressRecipe(event, {
-    //     inputItems: [[{ "item": "milf:basic_machine_bit" }, 4]],
-    //     outputItems: [[{ id: "modern_industrialization:basic_machine_hull" }, 1]],
-    //     mold: { item: "immersiveengineering:mold_packing_4" },
-    //     energy: 3200,
-    //     removeRecipe: true
-    // })
-
-
     //#endregion
 
     //#region Enderic Laser
 
 
-    // oritechLaserRecipe(event, {
-    //     time: 1,
-    //     inputItems: [
-    //         [{ item: "spectrum:echo_cluster" }]
-    //     ],
-    //     outputItems: [
-    //         [{ item: "spectrum:pure_echo" }, 4]
-    //     ],
-    // })
+    oritechLaserRecipe(event, {
+        time: 1,
+        inputItems: [
+            [{ item: "minecraft:amethyst_cluster" }]
+        ],
+        outputItems: [
+            [{ item: "oritech:fluxite" }, 1]
+        ],
+    })
+
+    oritechLaserRecipe(event, {
+        time: 1,
+        inputItems: [
+            [{ item: "spectrum:moonstone_cluster" }]
+        ],
+        outputItems: [
+            [{ item: "ae2:sky_dust" }, 1]
+        ],
+    })
+
+    oritechLaserRecipe(event, {
+        time: 1,
+        inputItems: [
+            [{ item: "spectrum:citrine_cluster" }]
+        ],
+        outputItems: [
+            [{ item: "spectrum:shimmerstone_gem" }, 1]
+        ],
+    })
 
     //#endregion
 
@@ -1147,7 +1277,8 @@ KubeJSTweaks.beforeRecipes(event => {
         "oritech:assembler/magnet",
         "oritech:plastic_blockblockinv",
         "oritech:biomass_blockblockinv",
-        "oritech:particle/enderic_compound"
+        "oritech:particle/enderic_compound",
+        "oritech:laser/plutoniumdust"
     ]
 
     disableByRecipeID.forEach(id => {

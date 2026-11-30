@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 17.5,
+  "y": 20,
+  "deps": {
+    "all": [
+      "petrochemical_party/quest_8"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "modern_industrialization:diode",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

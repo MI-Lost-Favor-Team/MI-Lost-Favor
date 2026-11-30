@@ -1,9 +1,11 @@
 MIMachineEvents.addMultiblockSlots("steam_quarry", event => {
     event.itemInputs.addSlot(38, 53)
+    event.itemInputs.addSlot(56, 71)
 })
 
 MIMachineEvents.addMultiblockSlots("electric_quarry", event => {
     event.itemInputs.addSlot(38, 53)
+    event.itemInputs.addSlot(56, 71)
 })
 
 MIMachineEvents.addMultiblockSlots("electric_blast_furnace_cupronickel_coil", event => {

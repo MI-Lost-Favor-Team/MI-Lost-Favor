@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apotheosis:gem_cutting_table",
-  "x": 6.5,
-  "y": 26.5,
+  "x": 6,
+  "y": 19.5,
   "deps": {
     "all": [
       "bronze_age/gem_dust"

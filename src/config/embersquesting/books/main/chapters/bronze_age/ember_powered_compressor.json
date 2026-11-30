@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.ember_powered_compressor.desc>"
   ],
   "icon": "mi_tweaks:ember_powered_compressor",
-  "x": 2.5,
-  "y": 16,
+  "x": -1.5,
+  "y": 18,
   "deps": {
     "all": [
       "bronze_age/ember_grit"

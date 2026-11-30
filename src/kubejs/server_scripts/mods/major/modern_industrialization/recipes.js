@@ -389,6 +389,16 @@ ServerEvents.recipes(event => {
         count:2
     })
 
+    miForgeNoHammerRecipe(event, {
+        inputItems: [
+            [{ item: "modern_industrialization:silver_ingot" }],
+        ],
+        outputItems: [
+            [{ id: "modern_industrialization:silver_double_ingot" }],
+        ],
+        count: 2
+    })
+
     miForgeHammerRecipe(event, {
         inputItems: [
             [{ item: "modern_industrialization:lead_double_ingot" }],
@@ -950,7 +960,7 @@ ServerEvents.recipes(event => {
             G: { item: "milf:steel_infused_glass" },
             P: { item: "modern_industrialization:tumbaga_plate" },
             W: { item: "modern_industrialization:cupronickel_wire" },
-            M: { item: "oritech:magnetic_coil" },
+            M: { item: "milf:punched_card" },
 
         },
         outputItems: [[{ id: `milf:basic_navigation_module` }, 5]],
@@ -1035,6 +1045,55 @@ ServerEvents.recipes(event => {
         },
         outputItems: [[{ id: `extended_industrialization:electric_chainsaw` }, 1]],
         removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            " S ",
+            "SwS",
+            "sIs"
+        ],
+        key: {
+            w: { item: "modern_industrialization:electrum_wire" },
+            s: { item: "modern_industrialization:steel_plate" },
+            I: { item: "immersiveengineering:insulating_glass" },
+            S: { item: "modern_industrialization:silicon_plate" },
+
+        },
+        outputItems: [[{ id: `modern_industrialization:diode` }, 1]],
+        compatOff: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            " Ss",
+            "swS",
+            "ws "
+        ],
+        key: {
+            w: { item: "modern_industrialization:electrum_fine_wire" },
+            s: { item: "modern_industrialization:steel_plate" },
+            S: { item: "modern_industrialization:silicon_plate" },
+
+        },
+        outputItems: [[{ id: `modern_industrialization:transistor` }, 1]],
+        compatOff: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "PMP",
+            "PCP",
+            "WMW"
+        ],
+        key: {
+            C: { item: "immersiveengineering:component_electronic_adv" },
+            M: { item: "milf:basic_navigation_module" },
+            W: { item: "modern_industrialization:aluminum_wire" },
+            P: { item: "modern_industrialization:silicon_plate" },
+
+        },
+        outputItems: [[{ id: `milf:ore_data_card` }, 1]],
     })
 
     yTechShaped(event, {
@@ -1329,15 +1388,15 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
-            "BPB",
+            "SPS",
             "RpR",
-            "BCB"
+            "SCS"
         ],
         key: {
             C: { item: "embers:copper_charger" },
-            B: { item: "embers:sealed_planks" },
+            S: { item: "embers:ashen_stone" },
             R: { item: "modern_industrialization:dawnstone_gear" },
-            p: { item: "modern_industrialization:lead_double_ingot" },
+            p: { item: "embers:sealed_planks" },
             P: { item: "minecraft:piston" },
         },
         outputItems: [[{ id: "mi_tweaks:ember_powered_compressor" }, 1]],
@@ -1352,9 +1411,9 @@ ServerEvents.recipes(event => {
         ],
         key: {
             C: { item: "embers:copper_charger" },
-            B: { item: "embers:sealed_planks" },
-            R: { item: "modern_industrialization:dawnstone_gear" },
-            p: { item: "ytech:iron_saw_blade" },
+            B: { item: "embers:ashen_stone" },
+            R: { item: "ytech:iron_saw_blade" },
+            p: { item: "embers:sealed_planks" },
             r: { item: "modern_industrialization:dawnstone_rod" },
         },
         outputItems: [[{ id: "mi_tweaks:ember_powered_cutting_machine" }, 1]],
@@ -1363,15 +1422,17 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
-            "B B",
-            "rpr",
+            "BrB",
+            "bpb",
             "BCB"
         ],
         key: {
             C: { item: "embers:copper_charger" },
-            B: { item: "embers:sealed_planks" },
-            p: { item: "embers:ember_crystal" },
+            B: { item: "embers:ashen_stone" },
+            p: { item: "embers:sealed_planks" },
             r: { item: "modern_industrialization:dawnstone_gear" },
+            b: { item: "ytech:iron_saw_blade" },
+
         },
         outputItems: [[{ id: "mi_tweaks:ember_powered_macerator" }, 1]],
         removeRecipe: true
@@ -1379,15 +1440,16 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
-            "B B",
-            "rpr",
-            "BCB"
+            "SpS",
+            "rBr",
+            "SCS"
         ],
         key: {
             C: { item: "embers:copper_charger" },
             B: { item: "embers:sealed_planks" },
             r: { item: "embers:ember_crystal" },
             p: { item: "embers:ember_crystal_cluster" },
+            S: { item: "embers:ashen_stone" },
         },
         outputItems: [[{ id: "mi_tweaks:ember_powered_mi_furnace" }, 1]],
         removeRecipe: true
@@ -1395,13 +1457,14 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
-            "B B",
-            "grg",
+            "BrB",
+            "gpg",
             "BCB"
         ],
         key: {
             C: { item: "embers:copper_charger" },
-            B: { item: "embers:sealed_planks" },
+            B: { item: "embers:ashen_stone" },
+            p: { item: "embers:sealed_planks" },
             g: { item: "milf:bronze_glass" },
             r: { item: "modern_industrialization:copper_rotor" },
         },

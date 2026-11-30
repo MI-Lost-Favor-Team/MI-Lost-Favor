@@ -14,5 +14,11 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "oritech:assembler_block",
+      "type": "item"
+    }
+  ],
   "shape": "diamond"
 }

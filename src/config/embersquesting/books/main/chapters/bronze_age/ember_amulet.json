@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.ember_amulet.desc>"
   ],
   "icon": "embers:ember_amulet",
-  "x": 5.5,
-  "y": 16,
+  "x": 0.5,
+  "y": 12.5,
   "deps": {
     "all": [
       "bronze_age/q690ee58c49d40485"
