@@ -36,27 +36,6 @@ ServerEvents.recipes(event => {
 
         })
 
-        // customShrineRecipe(event, {
-        //     time: 60,
-        //     experience: 8,
-        //     fluid: "spectrum:liquid_crystal",
-        //     ingredients: [
-        //         { "item": "milf:pet_rock", count: 1 },
-        //         { "item": rawOre, count: 1 },
-        //         { "item": rawOre, count: 1 },
-        //         { "item": rawOre, count: 2 },
-        //         { "item": rawOre, count: 3 },
-        //         { "item": rawOre, count: 5 },
-        //         { "item": rawOre, count: 8 },
-        //     ],
-        //     result: {
-        //         id: "milf:stone_nose",
-        //         count: 1,
-        //         components: { "minecraft:custom_data": { "oreId": entry.oreData.displayItem } }
-        //     }
-        // })
-
-
     })
 
     yTechShaped(event, {

@@ -6,7 +6,26 @@ ServerEvents.recipes(event => {
             outputItems: [[{ item: oreEntry.oreData.raw}, 1]]
         })
 
-        if (oreEntry.oreTier == 0){            
+        if (oreEntry.oreTier == 0){      
+            
+            miMachineRecipe(event, {
+                energy: 4, time: 1200, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:copper_drill_head" }, 2],
+                    [{ item: "milf:basic_navigation_module" }, 5],
+                    [{ item: "milf:ore_data_card" }],
+                ],
+
+                outputItems: [
+                    [{
+                        id: "milf:ore_data_card",
+                        count: 1,
+                        components: { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }
+                    }],
+                ],
+                custom_condition: `${oreEntry.bedrockSampleId}`
+
+            })
 
             miMachineRecipe(event, {
                 energy: 4, time: 300, machine: "modern_industrialization:quarry",
@@ -34,6 +53,20 @@ ServerEvents.recipes(event => {
                     [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.5],
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1]])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
+            })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 260 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:copper_drill" }, 1, 0.2],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.5],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1]]))
             })
 
             miMachineRecipe(event, {
@@ -66,6 +99,21 @@ ServerEvents.recipes(event => {
             })
 
             miMachineRecipe(event, {
+                energy: 3, time: 200 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:bronze_drill" }, 1, 0.18],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.65],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 1.8]))
+            })
+
+            miMachineRecipe(event, {
                 energy: 4, time: 120, machine: "modern_industrialization:quarry",
                 inputItems: [
                     [{ item: "modern_industrialization:gold_drill" }, 1, 0.32],
@@ -95,6 +143,21 @@ ServerEvents.recipes(event => {
                 custom_condition: `${oreEntry.bedrockSampleId}`
             })
 
+            miMachineRecipe(event, {
+                energy: 4, time: 100 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:gold_drill" }, 1, 0.24],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.94],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 2.8]))
+            })
+
             Object.entries(oreEntry.oreData.boringOutputs).forEach(([outputId, weight]) => {
                 embersExcavationRecipe(event, {
                     required_block: {
@@ -113,6 +176,26 @@ ServerEvents.recipes(event => {
         }
 
         if (oreEntry.oreTier == 1) {
+
+            miMachineRecipe(event, {
+                energy: 4, time: 1200, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:bronze_drill_head" }, 2],
+                    [{ item: "milf:basic_navigation_module" }, 5],
+                    [{ item: "milf:ore_data_card" }],
+                ],
+
+                outputItems: [
+                    [{
+                        id: "milf:ore_data_card",
+                        count: 1,
+                        components: { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }
+                    }],
+                ],
+                custom_condition: `${oreEntry.bedrockSampleId}`
+
+            })
+
             miMachineRecipe(event, {
                 energy: 4, time: 360, machine: "modern_industrialization:quarry",
                 inputItems: [
@@ -138,6 +221,21 @@ ServerEvents.recipes(event => {
                     [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.6],
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 1.4])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
+            })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 300 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:bronze_drill" }, 1, 0.18],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.6],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 1.4]))
             })
 
             miMachineRecipe(event, {
@@ -168,9 +266,42 @@ ServerEvents.recipes(event => {
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
             })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 200 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:steel_drill" }, 1, 0.1],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.7],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3]))
+            })
         }
 
         if (oreEntry.oreTier == 2) {
+
+            miMachineRecipe(event, {
+                energy: 4, time: 1200, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:steel_drill_head" }, 2],
+                    [{ item: "milf:basic_navigation_module" }, 5],
+                    [{ item: "milf:ore_data_card" }],
+                ],
+
+                outputItems: [
+                    [{
+                        id: "milf:ore_data_card",
+                        count: 1,
+                        components: { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }
+                    }],
+                ],
+                custom_condition: `${oreEntry.bedrockSampleId}`
+
+            })
 
             miMachineRecipe(event, {
                 energy: 4, time: 800, machine: "modern_industrialization:quarry",
@@ -199,6 +330,21 @@ ServerEvents.recipes(event => {
                     [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.46],
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1]])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
+            })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 650 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:steel_drill" }, 1, 0.23],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.46],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1]]))
             })
 
 
@@ -230,9 +376,43 @@ ServerEvents.recipes(event => {
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3.2])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
             })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 400 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:aluminum_drill" }, 1, 0.14],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.9],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3.2]))
+            })
         }
 
         if (oreEntry.oreTier == 3) {
+
+            miMachineRecipe(event, {
+                energy: 4, time: 1200, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:aluminum_drill_head" }, 2],
+                    [{ item: "milf:basic_navigation_module" }, 5],
+                    [{ item: "milf:ore_data_card" }],
+                ],
+
+                outputItems: [
+                    [{
+                        id: "milf:ore_data_card",
+                        count: 1,
+                        components: { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }
+                    }],
+                ],
+                custom_condition: `${oreEntry.bedrockSampleId}`
+
+            })
 
             miMachineRecipe(event, {
                 energy: 4, time: 1000, machine: "modern_industrialization:quarry",
@@ -263,6 +443,21 @@ ServerEvents.recipes(event => {
             })
 
             miMachineRecipe(event, {
+                energy: 4, time: 800 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:aluminum_drill" }, 1, 0.31],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.85],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 2]))
+            })
+
+            miMachineRecipe(event, {
                 energy: 4, time: 500, machine: "modern_industrialization:quarry",
                 inputItems: [
                     [{ item: "modern_industrialization:stainless_steel_drill" }, 1, 0.2]
@@ -288,6 +483,20 @@ ServerEvents.recipes(event => {
                     [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.94],
                 ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3.6])),
                 custom_condition: `${oreEntry.bedrockSampleId}`
+            })
+
+            miMachineRecipe(event, {
+                energy: 4, time: 300 * 1.7, machine: "modern_industrialization:quarry",
+                inputItems: [
+                    [{ item: "modern_industrialization:stainless_steel_drill" }, 1, 0.11],
+                    [{ item: "milf:basic_navigation_module" }, 2],
+                    [neoComponents("milf:ore_data_card", { "minecraft:custom_data": { "oreId": oreEntry.oreData.displayItem } }), 1, 0],
+                ],
+                outputItems: [
+                    [{ item: "milf:basic_navigation_module" }, 1],
+                    [{ item: "milf:basic_navigation_module" }, 1, 0.95],
+                    [{ item: oreEntry.oreData?.deepslate || oreEntry.oreData.normal }, 1, 0.94],
+                ].concat(oreEntry.oreData.auxiliaryOutputs.map(entry => [{ item: entry[0] }, 1, entry[1] * 3.6]))
             })
 
         }

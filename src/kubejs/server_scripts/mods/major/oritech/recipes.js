@@ -1239,6 +1239,16 @@ ServerEvents.recipes(event => {
         ],
     })
 
+    oritechLaserRecipe(event, {
+        time: 1,
+        inputItems: [
+            [{ item: "spectrum:citrine_cluster" }]
+        ],
+        outputItems: [
+            [{ item: "spectrum:shimmerstone_gem" }, 1]
+        ],
+    })
+
     //#endregion
 
 })
