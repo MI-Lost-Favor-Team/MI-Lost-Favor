@@ -141,9 +141,6 @@ ServerEvents.recipes(event => {
 
     pedestalFromRecipe(event, {
         id: "apothic_enchanting:hellshelf",
-        replace: [
-            { from: "#c:bookshelves", to: "apothic_enchanting:seashelf" }
-        ],
         tier: "advanced",
         time: 200,
         citrine: 8,
