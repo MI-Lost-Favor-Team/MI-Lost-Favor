@@ -5,7 +5,7 @@
   ],
   "icon": "labels:label",
   "x": 17,
-  "y": 3.5,
+  "y": 2.5,
   "deps": {
     "all": [
       "first_steps/crafting_table"

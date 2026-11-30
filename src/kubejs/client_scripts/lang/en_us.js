@@ -314,13 +314,6 @@ The only solution is to make them less sound.`)
 
     event.add('milf.text.dim.cant_visit', `${MilfEffects.GLITCH("Some kind of magic is stopping you")}`)
 
-    event.add('milf.flags.claimed', "Chunk claimed")
-    event.add('milf.flags.unclaimed', "Chunk unclaimed")
-    event.add('milf.flags.occupied', "Chunk already claimed by: ")
-    event.add('milf.flags.use_flag', "Chunks can only be claimed with a Chunk Flag")
-    event.add('milf.flags.preview.free', "Free land")
-    event.add('milf.flags.preview.own', "Your land")
-    event.add('milf.flags.preview.foreign', "Claimed by: ")
 
     event.add("jade.theme.jade.dark_original", "Dark (original)")
 
