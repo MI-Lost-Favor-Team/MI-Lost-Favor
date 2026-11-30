@@ -79,6 +79,26 @@
         },
         "id": "devices:silver_coin"
       }
+    },
+    {
+      "type": "goblintraders:basic",
+      "experience": 100,
+      "max_trades": 2,
+      "offer_item": {
+        "count": 1,
+        "id": "enigmaticlegacyplus:enchantment_transposer"
+      },
+      "payment_item": {
+        "count": {
+          "max": 24,
+          "min": 4
+        },
+        "id": "devices:orichalcum_coin"
+      },
+      "secondary_payment_item": {
+        "count": 1,
+        "id": "minecraft:book"
+      }
     }
   ]
 }
