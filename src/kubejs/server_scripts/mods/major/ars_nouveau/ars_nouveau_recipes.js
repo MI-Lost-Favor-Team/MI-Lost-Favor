@@ -450,10 +450,10 @@ ServerEvents.recipes(event => {
         ],
         key: {
             q: 'minecraft:book',
-            w: "ytech:bronze_pickaxe",
-            e: "ytech:bronze_axe",
-            r: "ytech:bronze_sword",
-            t: "ytech:bronze_shovel",
+            w: "minecraft:iron_pickaxe",
+            e: "minecraft:iron_axe",
+            r: "minecraft:iron_sword",
+            t: "minecraft:iron_shovel",
         },
         result: {
             "id": "ars_nouveau:novice_spell_book",
