@@ -1,14 +1,20 @@
 {
   "title": "",
   "icon": "oritech:machine_ultimate_addon",
-  "x": 24.5,
-  "y": 8.5,
+  "x": 25.5,
+  "y": 7.5,
   "deps": {
     "all": [
-      "petrochemical_party/assembler_block"
+      "petrochemical_party/electronic_circuit"
     ]
   },
   "tasks": [
+    {
+      "item": "oritech:machine_ultimate_addon",
+      "type": "item"
+    }
+  ],
+  "rewards": [
     {
       "item": "oritech:machine_ultimate_addon",
       "type": "item"

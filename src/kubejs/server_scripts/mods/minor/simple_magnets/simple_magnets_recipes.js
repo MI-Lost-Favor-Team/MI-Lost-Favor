@@ -16,23 +16,20 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
-        energy: 8, time: 200, machine: "modern_industrialization:cutting_machine",
+        energy: 4, time: 200, machine: "modern_industrialization:cutting_machine",
         inputItems: [[{ item: "modern_industrialization:iron_double_ingot" }]],
         outputItems: [[{ item: "milf:magnet_part" }]],
         inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
     })
 
     miMachineRecipe(event, {
-        energy: 8, time: 200, machine: "modern_industrialization:assembler",
+        energy: 4, time: 200, machine: "modern_industrialization:packer",
         inputItems: [
             [{ item: "milf:polarized_magnet_part" }, 2],
             [{ item: "spectrum:red_pigment" }, 4],
             [{ item: "spectrum:blue_pigment" }, 4]
         ],
         outputItems: [[{ item: "simplemagnets:basicmagnet" }]],
-        inputFluids: [
-            [{ fluid: "modern_industrialization:soldering_alloy"}, 1132]
-        ]
     })
 
     customEnchanterCraft(event, {

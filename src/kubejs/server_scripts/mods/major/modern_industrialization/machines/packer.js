@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
         removeRecipe:true
     })
 
-    miMachineRecipe(event, {energy:8, time:300, machine:"modern_industrialization:packer",
+    miMachineRecipe(event, {energy:10, time:300, machine:"modern_industrialization:packer",
         outputItems:[
             [{item:"modern_industrialization:silicon_ingot"}]
         ],
@@ -236,6 +236,18 @@ ServerEvents.recipes(event => {
 
         ],
         outputItems: [[{ item: "modern_industrialization:bronze_drill" }, 4]],
+        removeRecipe: true
+    })
+
+    miMachineRecipe(event, {
+        energy: 3, time: 160, machine: "modern_industrialization:packer",
+        inputItems: [
+            [{ item: "milf:chunk_loader_placer" }, 1],
+            [{ item: "minecraft:paper" }, 63],
+            [{ item: "minecraft:paper" }, 65]
+
+        ],
+        outputItems: [[{ item: "chunkloaders:basic_chunk_loader" }, 1]],
         removeRecipe: true
     })
 

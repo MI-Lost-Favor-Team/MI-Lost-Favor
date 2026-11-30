@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "modern_industrialization:silicon_dust",
-  "x": 15.5,
-  "y": 17.5,
+  "x": 16.5,
+  "y": 18,
   "deps": {
     "all": [
       "petrochemical_party/electric_blast_furnace"
@@ -14,5 +14,5 @@
       "type": "item"
     }
   ],
-  "shape": "heart"
+  "shape": "diamond"
 }

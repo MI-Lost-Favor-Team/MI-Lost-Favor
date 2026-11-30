@@ -131,7 +131,7 @@ ServerEvents.recipes(event => {
         outputItems: [[{ "item": "modern_industrialization:analog_circuit" }, 1]],
         category: MILF_BLUEPRINTS.craftingComponents,
         removeRecipeType: "minecraft:crafting_shaped",
-        compat1009: true,    
+        compat1009: true,
     })
 
     //#endregion
@@ -190,6 +190,19 @@ ServerEvents.recipes(event => {
         category: MILF_BLUEPRINTS.usefulTools,
         removeRecipe: true
     })
+
+    ieBlueprintRecipe(event, {
+        inputItems: [
+            [{ "item": "immersiveengineering:component_iron" }, 1],
+            [{ "item": "modern_industrialization:rubber_sheet" }, 3],
+            [{ "item": "modern_industrialization:iron_plate" }, 2],
+            [{ "item": "modern_industrialization:tin_wire" }, 4],
+        ],
+        outputItems: [[{ "item": "extended_industrialization:machine_config_card" }]],
+        category: MILF_BLUEPRINTS.usefulTools,
+        removeRecipe: true
+    })
+
 
     //#endregion
 
@@ -275,7 +288,7 @@ ServerEvents.recipes(event => {
     ieBlueprintRecipe(event, {
         inputItems: [
             [{ "item": "modern_industrialization:silicon_steel_curved_plate" }, 2],
-            [{ "item": "embers:fluid_pipe" }, 3],
+            [{ "tag": "modern_industrialization:fluid_pipes" }, 2],
             [{ "item": "modern_industrialization:motor" }, 1],
             [{ "item": "modern_industrialization:tin_rotor" }, 2],
         ],
@@ -308,7 +321,8 @@ ServerEvents.recipes(event => {
         ],
         outputItems: [[{ "item": "modern_industrialization:invar_rotary_blade" }]],
         category: MILF_BLUEPRINTS.miBasicComponents,
-        removeRecipe: true
+        removeRecipe: true,
+        compatOff: true
     })
 
     //#endregion

@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.trading_post.desc>"
   ],
   "icon": "tradingpost:trading_post",
-  "x": 12,
-  "y": 24,
+  "x": 9.5,
+  "y": 23.5,
   "deps": {
     "all": [
       "bronze_age/steel_ring"

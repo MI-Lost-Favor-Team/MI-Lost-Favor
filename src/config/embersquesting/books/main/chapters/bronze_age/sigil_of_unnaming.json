@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apotheosis:sigil_of_unnaming",
-  "x": 6.5,
-  "y": 25.5,
+  "x": 6,
+  "y": 18.5,
   "deps": {
     "all": [
       "bronze_age/gem_fused_slate"

@@ -4,8 +4,7 @@
     "<lang key=milf.quest.bronze_age.atmospheric_bellows.desc>"
   ],
   "icon": "embers:atmospheric_bellows",
-  "x": -1.5,
-  "y": 17.5,
+  "y": 22,
   "deps": {
     "all": [
       "bronze_age/hearth_coil"

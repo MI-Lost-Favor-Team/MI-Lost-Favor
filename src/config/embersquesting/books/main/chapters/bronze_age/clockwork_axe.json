@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.clockwork_axe.desc>"
   ],
   "icon": "embers:clockwork_axe{\"minecraft:custom_data\":{didUse:0b,poweredOn:0b}}",
-  "x": 5,
-  "y": 19.5,
+  "x": -1,
+  "y": 14,
   "deps": {
     "all": [
       "bronze_age/q690ee58c49d40485"

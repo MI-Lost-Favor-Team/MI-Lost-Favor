@@ -1,7 +1,7 @@
 {
   "title": "",
   "icon": "extended_industrialization:electric_farmer",
-  "x": 23,
+  "x": 22.5,
   "y": 24.5,
   "deps": {
     "all": [

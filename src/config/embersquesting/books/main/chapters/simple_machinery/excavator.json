@@ -1,12 +1,11 @@
 {
   "title": "<lang key=block.immersiveengineering.excavator>",
   "icon": "immersiveengineering:excavator",
-  "x": 11.5,
-  "y": 15.5,
+  "x": 2.5,
+  "y": 16.5,
   "deps": {
     "all": [
-      "simple_machinery/coresample",
-      "simple_machinery/hammer"
+      "simple_machinery/coresample"
     ]
   },
   "tasks": [
@@ -15,50 +14,50 @@
       "type": "observe"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:excavator",
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:steel_scaffolding_standard",
       "count": 26,
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:storage_steel",
       "count": 9,
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:heavy_engineering",
       "count": 4,
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:rs_engineering",
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:light_engineering",
       "count": 9,
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:radiator",
       "count": 3,
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
+      "optional": true,
       "item": "immersiveengineering:sheetmetal_steel",
       "count": 16,
-      "type": "item",
-      "optional": true
+      "type": "item"
     }
   ],
   "rewards": [

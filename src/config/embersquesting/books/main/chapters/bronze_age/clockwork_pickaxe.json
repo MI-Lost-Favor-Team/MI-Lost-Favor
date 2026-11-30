@@ -4,8 +4,8 @@
     "<lang key=milf.quest.bronze_age.clockwork_pickaxe.desc>"
   ],
   "icon": "embers:clockwork_pickaxe{\"minecraft:custom_data\":{didUse:0b,poweredOn:0b}}",
-  "x": 6,
-  "y": 19.5,
+  "x": -1,
+  "y": 15,
   "deps": {
     "all": [
       "bronze_age/q690ee58c49d40485"

@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 16.5,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "petrochemical_party/electromagnet"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplemagnets:basicmagnet",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

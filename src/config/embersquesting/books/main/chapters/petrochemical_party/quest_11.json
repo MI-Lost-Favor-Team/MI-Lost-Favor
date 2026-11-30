@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "x": 16.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "petrochemical_party/quest_8"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "oritech:machine_core_3",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

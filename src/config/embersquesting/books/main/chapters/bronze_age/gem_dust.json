@@ -4,11 +4,11 @@
     "<lang key=milf.quest.bronze_age.gem_dust.desc>"
   ],
   "icon": "apotheosis:gem_dust",
-  "x": 9,
-  "y": 25,
+  "x": 7.5,
+  "y": 18,
   "deps": {
     "all": [
-      "bronze_age/steel_ring"
+      "bronze_age/steel_ingot"
     ]
   },
   "tasks": [

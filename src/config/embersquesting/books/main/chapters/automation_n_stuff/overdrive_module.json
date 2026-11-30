@@ -2,7 +2,7 @@
   "title": "",
   "icon": "modern_industrialization:overdrive_module",
   "x": 20,
-  "y": 25,
+  "y": 23,
   "deps": {
     "all": [
       "petrochemical_party/aluminum_ingot",

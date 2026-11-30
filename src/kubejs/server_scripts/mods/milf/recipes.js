@@ -28,7 +28,7 @@ function milfClayCrucibleKilnRecipe(event, args) {
     }
     if (!args.compatOff) {
         miMachineRecipe(event, {
-            energy: 4, time: 333, machine: "modern_industrialization:blast_furnace",
+            energy: 2, time: 333, machine: "modern_industrialization:blast_furnace",
             inputItems: args.inputItems,
             outputFluids: args.outputFluids,
         })

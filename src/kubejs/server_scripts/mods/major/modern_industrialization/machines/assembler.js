@@ -49,6 +49,34 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 8, time: 200, machine: "modern_industrialization:assembler",
         inputItems: [
+            [{ item: "immersiveengineering:component_electronic" }, 1],
+            [{ item: "modern_industrialization:aluminum_wire" }, 2],
+            [{ item: "immersiveengineering:electron_tube" }, 2],
+            [{ item: "modern_industrialization:transistor" }, 2],
+            [{ item: "modern_industrialization:diode" }, 1],
+
+        ],
+        outputItems: [
+            [{ item: "immersiveengineering:component_electronic_adv" }]
+        ],
+    })
+
+
+    miMachineRecipe(event, {
+        energy: 8, time: 200, machine: "modern_industrialization:assembler",
+        inputItems: [
+            [{ item: "milf:invar_large_plate" }, 1],
+            [{ item: "immersiveengineering:sawblade" }, 1],
+            [{ item: "modern_industrialization:diamond_tiny_dust" }, 53],
+        ],
+        outputItems: [
+            [{ item: "modern_industrialization:invar_rotary_blade" }]
+        ],
+    })
+
+    miMachineRecipe(event, {
+        energy: 8, time: 200, machine: "modern_industrialization:assembler",
+        inputItems: [
             [{ item: "modern_industrialization:aluminum_drill" }, 1],
             [{ item: "modern_industrialization:stainless_steel_drill_head" }, 1],
             [{ item: "modern_industrialization:electronic_circuit" }, 1],
@@ -94,33 +122,6 @@ ServerEvents.recipes(event => {
         outputItems: [
             [{ item: "milf:cd" }]
         ],
-        removeRecipe: true
-    })
-
-    miMachineRecipe(event, {
-        energy: 8, time: 200, machine: "modern_industrialization:assembler",
-        inputItems: [
-            [{ item: "modern_industrialization:electronic_circuit_board" }, 1],
-            [{ item: "oritech:plastic_sheet" }, 1],
-            [{ item: "milf:tempered_glass" }, 1],
-            [{ item: "modern_industrialization:electrum_fine_wire" }, 5],
-
-        ],
-        outputItems: [
-            [{ item: "extended_industrialization:machine_config_card" }]
-        ],
-        removeRecipe: true
-    })
-
-    miMachineRecipe(event, {
-        energy: 8, time: 200, machine: "modern_industrialization:assembler",
-        inputItems: [
-            [{ item: "enchanted:attuned_stone_charged" }, 1],
-            [{ item: "immersiveengineering:resonanz_engineering" }, 1],
-            [{ item: "modern_industrialization:electronic_circuit" }, 2],
-            [{ item: "modern_industrialization:silicon_steel_large_plate" }, 4]
-        ],
-        outputItems: [[{ item: "chunkloaders:basic_chunk_loader" }, 1]],
         removeRecipe: true
     })
 
@@ -199,8 +200,8 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 22, time: 200, machine: "modern_industrialization:assembler",
         inputItems: [
-            [{ "item": "modern_industrialization:electric_macerator" }, 2],
-            [{ "item": "extended_industrialization:large_steam_macerator" }, 1],
+            [{ "item": "modern_industrialization:electric_macerator" }, 4],
+            [{ "item": "extended_industrialization:steel_plated_bricks" }, 1],
             [{ "item": "modern_industrialization:large_motor" }, 3],
             [{ "item": "modern_industrialization:silicon_steel_curved_plate" }, 6]
         ],

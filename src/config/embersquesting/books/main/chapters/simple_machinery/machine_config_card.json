@@ -1,13 +1,16 @@
 {
   "title": "",
   "icon": "extended_industrialization:machine_config_card",
-  "x": 20,
-  "y": 23,
+  "x": 7,
+  "y": 15.5,
   "deps": {
     "all": [
-      "automation_n_stuff/assembler"
+      "simple_machinery/blueprint"
     ]
   },
+  "aliases": [
+    "automation_n_stuff/machine_config_card"
+  ],
   "tasks": [
     {
       "item": "extended_industrialization:machine_config_card",
