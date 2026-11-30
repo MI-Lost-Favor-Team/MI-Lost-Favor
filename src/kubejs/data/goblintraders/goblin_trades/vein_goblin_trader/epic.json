@@ -252,8 +252,8 @@
         "id": "enigmaticlegacyplus:enchantment_transposer"
       },
       "payment_item": {
-        "count": 4,
-        "id": "devices:mithril_coin"
+        "count": { "min": 2, "max": 16 },
+        "id": "devices:orichalcum_coin"
       },
       "secondary_payment_item": {
         "count": 1,
