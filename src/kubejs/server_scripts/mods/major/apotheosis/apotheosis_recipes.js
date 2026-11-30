@@ -324,7 +324,7 @@ ServerEvents.recipes(event => {
         output: 'apotheosis:augmenting_table',
         syphon: 100000,
         ticks: 400,
-        upgradeLevel: 6
+        upgradeLevel: 5
     });
 
 })
