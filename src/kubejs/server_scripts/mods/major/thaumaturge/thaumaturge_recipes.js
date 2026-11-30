@@ -166,8 +166,8 @@ ServerEvents.recipes(event => {
             'ATP'
         ],
         key: {
-            A: 'ytech:bronze_axe',
-            P: 'ytech:bronze_pickaxe',
+            A: 'minecraft:iron_axe',
+            P: 'minecraft:iron_pickaxe',
             S: 'thaumaturge:thaumometer',
             T: 'thaumaturge:table_wood'
         },
