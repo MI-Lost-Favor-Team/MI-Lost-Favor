@@ -69,4 +69,22 @@ ServerEvents.recipes(event => {
         output: "enigmaticlegacyplus:wormhole_potion",
         amount: 2,
     })
+
+    customEnchanterCraft(event, {
+        time: 600,
+        experience: 1000,
+        ingredients: [
+                { "item": "minecraft:book" },
+                { "item": "spectrum:midnight_chip" },
+                { "item": "spectrum:light_gray_pigment" },
+                { "item": "spectrum:neolith" },
+                { "item": "spectrum:stratine_fragments" },
+                { "item": "spectrum:midnight_chip" },
+                { "item": "spectrum:light_gray_pigment" },
+                { "item": "spectrum:neolith" },
+                { "item": "spectrum:stratine_fragments" }
+            ],
+        result: { "id": "enigmaticlegacyplus:enchantment_transposer", "count": 1 },
+        advancement: "spectrum:midgame/build_enchanting_structure"
+    });
 })
