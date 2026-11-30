@@ -1,0 +1,17 @@
+{
+  "title": "Enchantment Transposer",
+  "x": 5,
+  "y": 29.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/neolith"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "enigmaticlegacyplus:enchantment_transposer",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}
