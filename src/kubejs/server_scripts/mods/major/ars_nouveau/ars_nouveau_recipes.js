@@ -414,7 +414,7 @@ ServerEvents.recipes(event => {
             { "tag": "hexerei:flower_biproduct" },
             { "tag": "hexerei:flower_biproduct" },
             { "tag": "hexerei:flower_biproduct" },
-            { "item": "paganbless:runic_charge" },
+            { "item": "paganbless:essence_of_the_forest" },
             { "tag": "hexerei:flower_biproduct" },
             { "tag": "hexerei:flower_biproduct" },
             { "tag": "hexerei:flower_biproduct" },
@@ -425,7 +425,7 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {energy:4, time:100, machine:"modern_industrialization:mixer",
         inputItems:[
             [{item:"eidolon_repraised:parchment"}],
-            [{item:"paganbless:runic_charge"}],
+            [{item:"paganbless:essence_of_the_forest"}],
             [{tag:"hexerei:flower_biproduct"}, 6],
         ],
         inputFluids:[
