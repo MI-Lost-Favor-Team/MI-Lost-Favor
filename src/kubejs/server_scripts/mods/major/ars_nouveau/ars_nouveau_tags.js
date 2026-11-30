@@ -234,6 +234,7 @@ ServerEvents.tags('item', event => {
         'ars_elemental:glyph_rage',
         'ars_elemental:glyph_water_jet',
         'not_enough_glyphs:glyph_trail',
+        'ars_elemental:glyph_carian_phalanx',
     ])
     event.add("ars_nouveau:threads", [
         'ars_nouveau:thread_depths', 
