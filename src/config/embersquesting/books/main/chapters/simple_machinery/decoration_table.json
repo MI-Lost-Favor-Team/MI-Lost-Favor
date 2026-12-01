@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "sophisticatedstorage:decoration_table",
-  "x": 8.5,
-  "y": 23,
+  "x": 8,
+  "y": 22.5,
   "deps": {
     "all": [
       "simple_machinery/storage_tool"
