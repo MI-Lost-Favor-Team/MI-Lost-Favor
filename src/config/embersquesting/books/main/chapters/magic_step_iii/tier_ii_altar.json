@@ -1,7 +1,63 @@
 {
   "title": "<lang key=milf.quest.magic_step_iii.tier_ii_altar.title>",
   "description": [
-    "<lang key=milf.quest.magic_step_iii.tier_ii_altar.desc>"
+    "<lang key=milf.quest.magic_step_iii.tier_ii_altar.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "         ",
+          "   RRR   ",
+          "  R   R  ",
+          " R     R ",
+          " R     R ",
+          " R     R ",
+          "  R   R  ",
+          "   RRR   ",
+          "         "
+        ],
+        [
+          "    P    ",
+          "         ",
+          "         ",
+          "   RRR   ",
+          "P  R R  P",
+          "   RRR   ",
+          "         ",
+          "         ",
+          "    P    "
+        ],
+        [
+          "    P    ",
+          "         ",
+          "         ",
+          "         ",
+          "P   A   P",
+          "         ",
+          "         ",
+          "         ",
+          "    P    "
+        ],
+        [
+          "    G    ",
+          "         ",
+          "         ",
+          "         ",
+          "G       G",
+          "         ",
+          "         ",
+          "         ",
+          "    G    "
+        ]
+      ],
+      "key": {
+        "A": "neovitae:ara_vitae",
+        "R": "#neovitae:altar/runes",
+        "P": "minecraft:stone_bricks",
+        "G": "neovitae:blood_stained_glass"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "neovitae:blood_stained_glass",
   "x": 42.5,
@@ -19,7 +75,7 @@
     },
     {
       "tag": "neovitae:altar/runes_t1",
-      "count": 20,
+      "count": 16,
       "type": "item",
       "title": "Any Tier 1 Runes"
     }

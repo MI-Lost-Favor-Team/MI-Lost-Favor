@@ -1,9 +1,112 @@
 {
   "title": "<lang key=milf.quest.magic_step_iii.tier_iii_altar.title>",
   "description": [
-    "<lang key=milf.quest.magic_step_iii.tier_iii_altar.desc>"
+    "<lang key=milf.quest.magic_step_iii.tier_iii_altar.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "             ",
+          "    RRRRR    ",
+          "   R     R   ",
+          "  R       R  ",
+          " R         R ",
+          " R         R ",
+          " R         R ",
+          " R         R ",
+          " R         R ",
+          "  R       R  ",
+          "   R     R   ",
+          "    RRRRR    ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "             ",
+          "     RRR     ",
+          "    R   R    ",
+          "   R     R   ",
+          "   R     R   ",
+          "   R     R   ",
+          "    R   R    ",
+          "     RRR     ",
+          "             ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "      P      ",
+          "             ",
+          "             ",
+          "     RRR     ",
+          "  P  R R  P  ",
+          "     RRR     ",
+          "             ",
+          "             ",
+          "      P      ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "      P      ",
+          "             ",
+          "             ",
+          "             ",
+          "  P   A   P  ",
+          "             ",
+          "             ",
+          "             ",
+          "      P      ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "      G      ",
+          "             ",
+          "             ",
+          "             ",
+          "  G       G  ",
+          "             ",
+          "             ",
+          "             ",
+          "      G      ",
+          "             ",
+          "             "
+        ],
+        [
+          "B           B",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "B           B"
+        ]
+      ],
+      "key": {
+        "A": "neovitae:ara_vitae",
+        "R": "#neovitae:altar/runes",
+        "P": "minecraft:stone_bricks",
+        "G": "neovitae:blood_stained_glass",
+        "B": "neovitae:bloodstone_brick"
+      },
+      "type": "scene"
+    }
   ],
-  "icon": "neovitae:bloodstone",
+  "icon": "neovitae:bloodstone_brick",
   "x": 45.5,
   "y": 16.5,
   "deps": {
@@ -19,7 +122,7 @@
       "title": "Any Tier 2 Runes"
     },
     {
-      "item": "neovitae:bloodstone",
+      "item": "neovitae:bloodstone_brick",
       "count": 4,
       "type": "item"
     }
