@@ -1,9 +1,38 @@
+function vitaeAraVitaeRecipe(event, args) {
+    let recipe = {
+        type: "neovitae:ara_vitae_recipe",
+        input: args.input,
+        output: Object.assign({}, args.output[0], { count: args.output[1] || 1 }),
+        bloodNeeded: args.bloodNeeded || 1000,
+        minTier: args.minTier || 0,
+        craftSpeed: args.craftSpeed || 5,
+        drainSpeed: args.drainSpeed || 5
+    }
+    if (args.removeRecipe) { event.remove({ output: args.output[0].id }) }
+    if (args.removeRecipeType) { event.remove({ output: args.output[0].id, type: args.removeRecipeType }) }
+    if (args.id) {
+        event.remove({ id: args.id })
+        event.custom(recipe).id(args.id)
+    } else {
+        event.custom(recipe)
+    }
+}
+
 ServerEvents.recipes(event => {
     alterationRecipe(event, {
         input: 'apothic_enchanting:apothic_enchanting_table',
         result: 'neovitae:ara_vitae',
         removeRecipe: true
     });
+
+    vitaeAraVitaeRecipe(event, {
+        input: { item: "apothic_enchanting:apothic_enchanting_table" },
+        output: [{ id: "neovitae:ara_vitae" }, 1],
+        bloodNeeded: 2000,
+        craftSpeed: 10,
+        drainSpeed: 10,
+        id: "neovitae:ara_vitae/ara_vitae"
+    })
 
     const vitaeReplacements = {
         "minecraft:gold_ingot": "malum:hallowed_gold_ingot",
@@ -68,7 +97,7 @@ ServerEvents.recipes(event => {
         })
         if (changed) {
             event.remove({ id: recipe.getId() })
-            event.custom(json)
+            event.custom(json).id(recipe.getId())
         }
     })
 })
