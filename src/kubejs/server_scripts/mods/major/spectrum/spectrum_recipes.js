@@ -27,6 +27,17 @@ ServerEvents.recipes(event => {
         ]
     })
 
+    customPestleAndMortarCraft(event, {
+        ingredients: [
+            { item: 'spectrum:citrine_powder' },
+            { item: 'spectrum:amethyst_powder' },
+            { item: 'spectrum:topaz_powder' },
+        ],
+        output: 'milf:mixed_gem_powder',
+        amount: 3,
+        grindingTime: 200
+    })
+
     miMachineRecipe(event, {
         energy: 2, time: 100, machine: "modern_industrialization:mixer",
         inputItems: [
@@ -34,7 +45,7 @@ ServerEvents.recipes(event => {
             [{ item: 'spectrum:amethyst_powder' },],
             [{ item: 'spectrum:topaz_powder' }],
         ],
-        outputItems: [[{ item: "milf:mixed_gem_powder" }, 2]]
+        outputItems: [[{ item: "milf:mixed_gem_powder" }, 4]]
     })
 
     milfShapeless(event, {
