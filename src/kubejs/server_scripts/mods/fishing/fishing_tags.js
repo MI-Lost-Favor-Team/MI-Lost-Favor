@@ -47,4 +47,26 @@ ServerEvents.tags('item', event => {
         "starcatcher:sculkfish",
         "starcatcher:shadowfin",
     ])
+    event.add("milf:fishing/neptunium_gear", [
+        "aquaculture:neptunium_axe",
+        "aquaculture:neptunium_pickaxe",
+        "aquaculture:neptunium_shovel",
+        "aquaculture:neptunium_hoe",
+        "aquaculture:neptunium_sword",
+        "aquaculture:neptunium_helmet",
+        "aquaculture:neptunium_chestplate",
+        "aquaculture:neptunium_leggings",
+        "aquaculture:neptunium_boots",
+        "aquaculture:neptunium_fillet_knife",
+        "aquaculture:neptunium_bow",
+    ])
+    event.add("milf:fishing/endrem_eyes", [
+        "endrem:fishing_eye",
+        "endrem:undead_eye",
+        "endrem:magical_eye",
+        "endrem:lost_eye",
+        "endrem:guardian_eye",
+        "endrem:exotic_eye",
+        "endrem:cryptic_eye",
+    ])
 })
