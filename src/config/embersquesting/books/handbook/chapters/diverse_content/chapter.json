@@ -245,7 +245,7 @@
       "y": 3.5
     },
     {
-      "quest": "automation_n_stuff/basic_chunk_loader",
+      "quest": "simple_machinery/basic_chunk_loader",
       "x": 3.0,
       "y": 12.5
     },
@@ -278,6 +278,11 @@
       "quest": "simple_machinery/chunk_loader",
       "x": 4.0,
       "y": 11.5
+    },
+    {
+      "quest": "first_steps/tome",
+      "x": -3.0,
+      "y": 3.0
     }
   ],
   "defaults": {
