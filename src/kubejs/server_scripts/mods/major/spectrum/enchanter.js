@@ -13,6 +13,7 @@ const customEnchanterCraft = (event, args) => {
     })
     if (args.removeRecipe) { event.remove({ output: result.id }) }
     if (args.removeRecipeType) { event.remove({ output: result.id, type: args.removeRecipeType }) }
+    if (args.removeRecipeId) { event.remove({ id: args.removeRecipeId }) }
 }
 
 function customEnchanterUpgradeCraft(event, { pigment_color, enchantment, item_scaling, required_advancement, xp_scaling }) {

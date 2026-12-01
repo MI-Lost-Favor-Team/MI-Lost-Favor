@@ -3,6 +3,8 @@ const item_interact_block = [
     { id: "augmenting_table", item: "apotheosis:augmenting_table", stage: "apotheosis_augmenting_table", allowHold: true },
     { id: "reforging_table", item: "apotheosis:reforging_table", stage: "apotheosis_reforging_table", allowHold: true },
     { id: "simple_reforging_table", item: "apotheosis:simple_reforging_table", stage: "apotheosis_simple_reforging_table", allowHold: true },
+    { id: "enchantment_library", item: "apothic_enchanting:library", stage: "apothic_enchanting_library", allowHold: true },
+    { id: "occult_ender_lead", item: "apothic_enchanting:occult_ender_lead", stage: "apothic_enchanting_occult_ender_lead", allowHold: true },
     { id: "trading_post", item: "tradingpost:trading_post", stage: "early_items" },
 ]
 

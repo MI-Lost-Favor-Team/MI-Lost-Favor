@@ -1,0 +1,32 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.occult_ender_lead.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.occult_ender_lead.desc>"
+  ],
+  "x": 56.5,
+  "y": 14,
+  "deps": {
+    "all": [
+      "magic_step_iii/blood_orb_master"
+    ]
+  },
+  "aliases": [
+    "endgame/occult_ender_lead",
+    "magic_step_ii/occult_ender_lead"
+  ],
+  "tasks": [
+    {
+      "item": "apothic_enchanting:occult_ender_lead",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "team_reward": true,
+      "id": "milf:stage/occult_ender_lead",
+      "type": "custom",
+      "auto": "claim"
+    }
+  ],
+  "shape": "heart"
+}
