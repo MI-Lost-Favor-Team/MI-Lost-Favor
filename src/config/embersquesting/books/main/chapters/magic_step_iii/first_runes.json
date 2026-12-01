@@ -1,7 +1,27 @@
 {
   "title": "<lang key=milf.quest.magic_step_iii.first_runes.title>",
   "description": [
-    "<lang key=milf.quest.magic_step_iii.first_runes.desc>"
+    "<lang key=milf.quest.magic_step_iii.first_runes.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "RRR",
+          "R R",
+          "RRR"
+        ],
+        [
+          "   ",
+          " A ",
+          "   "
+        ]
+      ],
+      "key": {
+        "A": "neovitae:ara_vitae",
+        "R": "#neovitae:altar/runes"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "neovitae:rune_blank",
   "x": 32.5,
