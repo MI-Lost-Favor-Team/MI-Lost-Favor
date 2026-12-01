@@ -552,7 +552,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "amendments-1.21-2.3.1-neoforge.jar",
+                    "file_name": "amendments-1.21-2.3.2-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -560,18 +560,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9827/599/amendments-1.21-2.3.1-neoforge.jar",
-                    "id": "9827599",
+                    "url": "https://edge.forgecdn.net/files/9930/489/amendments-1.21-2.3.2-neoforge.jar",
+                    "id": "9930489",
                     "parent_id": "896746",
                     "hashes": {
-                        "sha1": "3e23b7371475204f73bfd663fb14cee9cd75d677",
-                        "md5": "5d3cb593128c27094b8975a7aa7b2439"
+                        "sha1": "d7d9561a4b8801cc3078a786192c484a1848728c",
+                        "md5": "0a5065f6d478def8d1d89f867b01a874"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 1238829,
-                    "date_published": "2026-11-26T14:08:27.550Z"
+                    "size": 1240956,
+                    "date_published": "2026-11-30T12:44:05.270Z"
                 }
             ]
         },
@@ -4544,7 +4544,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "emisemble-1.3.0.jar",
+                    "file_name": "emisemble-1.3.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -4552,18 +4552,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9872/921/emisemble-1.3.0.jar",
-                    "id": "9872921",
+                    "url": "https://edge.forgecdn.net/files/9937/51/emisemble-1.3.1.jar",
+                    "id": "9937051",
                     "parent_id": "1813595",
                     "hashes": {
-                        "sha1": "8ef098fc18f3b8ab50fb9f6523d49a10adaf4b54",
-                        "md5": "e210812d82320cf610005ef908ddef29"
+                        "sha1": "54ff48386256eb3579d0f71d19d987123e67e253",
+                        "md5": "cf06f62d852fc46bfb03444ee257f332"
                     },
                     "required_dependencies": [
                         "580555"
                     ],
-                    "size": 932197,
-                    "date_published": "2026-11-28T16:46:48.077Z"
+                    "size": 932340,
+                    "date_published": "2026-11-30T20:25:15.170Z"
                 }
             ]
         },
@@ -5917,7 +5917,7 @@
                 "curseforge": "fwa"
             },
             "name": {
-                "curseforge": "Fancy World Animations"
+                "curseforge": "Fancy World Animations [FWA]"
             },
             "id": {
                 "curseforge": "1452982"
@@ -6077,8 +6077,8 @@
                     "mc_versions": [
                         "1.21.5",
                         "1.21.4",
-                        "1.21.3",
                         "1.21.1",
+                        "1.21.3",
                         "1.21.2"
                     ],
                     "loaders": [
@@ -7135,7 +7135,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "geckolib-neoforge-1.21.1-4.9.5.jar",
+                    "file_name": "geckolib-neoforge-1.21.1-4.9.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -7143,16 +7143,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9843/659/geckolib-neoforge-1.21.1-4.9.5.jar",
-                    "id": "9843659",
+                    "url": "https://edge.forgecdn.net/files/9939/3/geckolib-neoforge-1.21.1-4.9.6.jar",
+                    "id": "9939003",
                     "parent_id": "388172",
                     "hashes": {
-                        "sha1": "2fb214ad87ef129d260232f6786716b85e438d58",
-                        "md5": "bf34a2b31de6cc79e7991aba5ae41dfe"
+                        "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+                        "md5": "c31be425b75880063ad622b86ae0fb93"
                     },
                     "required_dependencies": [],
-                    "size": 638963,
-                    "date_published": "2026-11-27T08:40:21.577Z"
+                    "size": 639024,
+                    "date_published": "2026-11-30T21:52:19.907Z"
                 }
             ]
         },
@@ -8282,14 +8282,14 @@
                     "mc_versions": [
                         "1.21",
                         "1.21.4",
-                        "1.21.3",
                         "1.21.1",
+                        "1.21.3",
                         "1.21.2"
                     ],
                     "loaders": [
                         "fabric",
-                        "neoforge",
                         "forge",
+                        "neoforge",
                         "quilt"
                     ],
                     "release_type": "release",
@@ -9014,7 +9014,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "kotlinforforge-5.12.0-all.jar",
+                    "file_name": "kotlinforforge-5.13.0-all.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -9031,16 +9031,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar",
-                    "id": "8335665",
+                    "url": "https://edge.forgecdn.net/files/9641/139/kotlinforforge-5.13.0-all.jar",
+                    "id": "9641139",
                     "parent_id": "351264",
                     "hashes": {
-                        "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
-                        "md5": "93db4ba2044a6667d7d1e3f592d63dbd"
+                        "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+                        "md5": "4aa3558b0dde2f035fa5288505093e56"
                     },
                     "required_dependencies": [],
-                    "size": 7279276,
-                    "date_published": "2026-06-28T16:33:45.223Z"
+                    "size": 7364729,
+                    "date_published": "2026-11-16T01:59:41.930Z"
                 }
             ]
         },
@@ -9705,21 +9705,21 @@
                         "1.21.2-Snapshot",
                         "1.21",
                         "1.21.6-snapshot",
-                        "1.21.5",
-                        "1.21.8",
                         "1.21.1-Snapshot",
-                        "1.21.9",
-                        "1.21.10",
+                        "1.21.8",
+                        "1.21.5",
                         "1.21.4",
                         "1.21.5-Snapshot",
-                        "1.21-Snapshot",
-                        "1.21.3",
-                        "1.21.7",
                         "1.21.1",
                         "1.21.6",
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21-Snapshot",
                         "1.21.4-Snapshot",
                         "1.21.2",
-                        "1.21.9-snapshot"
+                        "1.21.9-snapshot",
+                        "1.21.9",
+                        "1.21.10"
                     ],
                     "loaders": [
                         "neoforge"
@@ -10320,7 +10320,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.1.0.jar",
+                    "file_name": "milfcore-0.2.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10328,21 +10328,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9868/645/milfcore-0.1.0.jar",
-                    "id": "9868645",
+                    "url": "https://edge.forgecdn.net/files/9938/572/milfcore-0.2.0.jar",
+                    "id": "9938572",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "66e38117de8ea5b840a64233d470eece3f24b90e",
-                        "md5": "5a01dd5888b3ccc4d0a74f0c49dca761"
+                        "sha1": "30e58f98581645f0e31a525c83343462b1ff663e",
+                        "md5": "e183ab0c46ae2254ef40990cc98a2ca3"
                     },
                     "required_dependencies": [
-                        "580555",
-                        "1082085",
                         "401955",
-                        "1579725"
+                        "1579725",
+                        "694962",
+                        "309927",
+                        "1082085",
+                        "580555"
                     ],
-                    "size": 68255,
-                    "date_published": "2026-11-28T13:04:28.633Z"
+                    "size": 106253,
+                    "date_published": "2026-11-30T21:31:21.957Z"
                 }
             ]
         },
@@ -11427,7 +11429,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "moonlight-1.21.1-3.8.5-neoforge.jar",
+                    "file_name": "moonlight-1.21.1-3.9.0-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11435,16 +11437,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9780/727/moonlight-1.21.1-3.8.5-neoforge.jar",
-                    "id": "9780727",
+                    "url": "https://edge.forgecdn.net/files/9933/423/moonlight-1.21.1-3.9.0-neoforge.jar",
+                    "id": "9933423",
                     "parent_id": "499980",
                     "hashes": {
-                        "sha1": "81ba27c2eb618870937ecb6b344e16931617914b",
-                        "md5": "022e57f12cd932f1372eee988ca399a2"
+                        "sha1": "d86b57774887b2c3b77b3872bbcca0c9575b7fe6",
+                        "md5": "dcd12f5c7ae4b2998645546fbd8bb9b1"
                     },
                     "required_dependencies": [],
-                    "size": 2332727,
-                    "date_published": "2026-11-23T21:11:15.743Z"
+                    "size": 2351221,
+                    "date_published": "2026-11-30T16:32:09.217Z"
                 }
             ]
         },
@@ -12125,21 +12127,21 @@
                     "file_name": "Nullscape_1.21.x_v1.2.14.jar",
                     "mc_versions": [
                         "1.21",
-                        "1.21.5",
                         "1.21.8",
-                        "1.21.9",
-                        "1.21.10",
+                        "1.21.5",
                         "1.21.4",
-                        "1.21.3",
-                        "1.21.7",
                         "1.21.1",
                         "1.21.6",
-                        "1.21.2"
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.2",
+                        "1.21.9",
+                        "1.21.10"
                     ],
                     "loaders": [
                         "fabric",
-                        "neoforge",
                         "forge",
+                        "neoforge",
                         "quilt"
                     ],
                     "release_type": "release",
@@ -13534,7 +13536,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "relics-1.21.1-0.12.11.jar",
+                    "file_name": "relics-1.21.1-0.12.13.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13542,19 +13544,19 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9339/150/relics-1.21.1-0.12.11.jar",
-                    "id": "9339150",
+                    "url": "https://edge.forgecdn.net/files/9929/862/relics-1.21.1-0.12.13.jar",
+                    "id": "9929862",
                     "parent_id": "445274",
                     "hashes": {
-                        "sha1": "2a21b9d771375f8dca1dd43cc78f9ce05f804461",
-                        "md5": "7c08529a0cbaf4980dc84a1d495d5e33"
+                        "sha1": "04a167c548332404bacf9355f197cb84a8107804",
+                        "md5": "27c9c0976ef1ca0d3d11a415b4d4b93c"
                     },
                     "required_dependencies": [
-                        "916747",
-                        "309927"
+                        "309927",
+                        "916747"
                     ],
-                    "size": 5096604,
-                    "date_published": "2026-10-27T00:18:09.620Z"
+                    "size": 5377570,
+                    "date_published": "2026-11-30T11:45:33.227Z"
                 }
             ]
         },
@@ -13612,7 +13614,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "reliquified_artifacts-1.21.1-1.0.9.jar",
+                    "file_name": "reliquified_artifacts-1.21.1-1.0.12.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13620,19 +13622,21 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9143/545/reliquified_artifacts-1.21.1-1.0.9.jar",
-                    "id": "9143545",
+                    "url": "https://edge.forgecdn.net/files/9932/188/reliquified_artifacts-1.21.1-1.0.12.jar",
+                    "id": "9932188",
                     "parent_id": "1100379",
                     "hashes": {
-                        "sha1": "3e194dd75e0431ef475576d2ab8948dc4359f8c0",
-                        "md5": "a204f49758f77c6b57032ef4769e940d"
+                        "sha1": "3091275b5eb2c49bc7a2598121b7f53b42380cf8",
+                        "md5": "9ba87d61e028597469dc1d32deed4b76"
                     },
                     "required_dependencies": [
+                        "309927",
+                        "445274",
                         "312353",
-                        "445274"
+                        "916747"
                     ],
-                    "size": 699259,
-                    "date_published": "2026-10-12T09:05:46.797Z"
+                    "size": 729910,
+                    "date_published": "2026-11-30T14:59:29.833Z"
                 }
             ]
         },
@@ -15228,7 +15232,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
+                    "file_name": "starcatcher-4.1-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15236,20 +15240,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9204/486/starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
-                    "id": "9204486",
+                    "url": "https://edge.forgecdn.net/files/9942/600/starcatcher-4.1-NEOFORGE-1.21.1.jar",
+                    "id": "9942600",
                     "parent_id": "1357603",
                     "hashes": {
-                        "sha1": "e3e5749556bd96d9972583d741b986f801249a3f",
-                        "md5": "36c46bf138b9f3a7c36b1502a98d769c"
+                        "sha1": "134bd930ba01847488dac43e28d3a41cc42ac4ed",
+                        "md5": "f1f6e09ad555693d35c2b7cf5fc4b8c8"
                     },
                     "required_dependencies": [
-                        "1537163",
                         "1370245",
-                        "1483881"
+                        "1483881",
+                        "1537163"
                     ],
-                    "size": 4814033,
-                    "date_published": "2026-10-16T06:38:53.780Z"
+                    "size": 5147171,
+                    "date_published": "2026-12-01T03:53:08.177Z"
                 }
             ]
         },
@@ -16331,18 +16335,18 @@
                         "1.21.11"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9380/565/SodiumTranslations.zip",
-                    "id": "9380565",
+                    "url": "https://edge.forgecdn.net/files/9864/44/SodiumTranslations.zip",
+                    "id": "9864044",
                     "parent_id": "867964",
                     "hashes": {
-                        "sha1": "3741e7e5f02f554a20f40d2a12a0d6ddfa2e0198",
-                        "md5": "da4867ff522fc96e293acd57afc97d65"
+                        "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
+                        "md5": "400674d91e067a45140542b04661670a"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 288636,
-                    "date_published": "2026-10-31T04:58:32.377Z"
+                    "size": 290654,
+                    "date_published": "2026-11-28T07:14:35.300Z"
                 }
             ]
         },
@@ -17079,16 +17083,16 @@
                     "file_name": "DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar",
                     "mc_versions": [
                         "1.21",
-                        "1.21.5",
                         "1.21.8",
-                        "1.21.9",
-                        "1.21.10",
+                        "1.21.5",
                         "1.21.4",
-                        "1.21.3",
-                        "1.21.7",
                         "1.21.1",
                         "1.21.6",
-                        "1.21.2"
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.2",
+                        "1.21.9",
+                        "1.21.10"
                     ],
                     "loaders": [
                         "neoforge"
@@ -17761,8 +17765,8 @@
                         "1.21",
                         "1.21.5",
                         "1.21.4",
-                        "1.21.3",
                         "1.21.1",
+                        "1.21.3",
                         "1.21.2"
                     ],
                     "loaders": [
