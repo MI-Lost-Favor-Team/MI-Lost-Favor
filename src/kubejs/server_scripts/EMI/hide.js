@@ -77,9 +77,6 @@ RecipeViewerEvents.removeEntries('item', event => {
         'ars_nouveau:volcanic_sourcelink',
         "enchanted:enchanted_broomstick",
         "apotheosis:potion_charm",
-        'apothic_enchanting:flimsy_ender_lead',
-        'apothic_enchanting:ender_lead',
-        'apothic_enchanting:occult_ender_lead',
         'gag:hearthstone',
         'gag:energized_hearthstone',
         'farmersdelight:flint_knife',
@@ -89,8 +86,6 @@ RecipeViewerEvents.removeEntries('item', event => {
         "apothic_enchanting:scrap_tome",
         "apothic_enchanting:improved_scrap_tome",
         "apothic_enchanting:extraction_tome",
-        "apothic_enchanting:ender_library",
-        "apothic_enchanting:library",
 
         "malum:copper_nugget",
 
@@ -137,7 +132,7 @@ RecipeViewerEvents.removeEntries('item', event => {
         'eidolon_repraised:raw_silver_block',
         'eidolon_repraised:sulfur',
         'eidolon_repraised:soul_enchanter',
-
+        'relics:astral_satchel',
         'ars_controle:scroll_holder',
         'ars_nouveau:stable_warp_scroll',
         'ars_additions:source_spawner',
