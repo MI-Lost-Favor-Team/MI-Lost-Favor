@@ -1,28 +1,4 @@
 LootJS.lootTables(event => {
-    const NEPTUNIUM_GEAR = [
-        "aquaculture:neptunium_axe",
-        "aquaculture:neptunium_pickaxe",
-        "aquaculture:neptunium_shovel",
-        "aquaculture:neptunium_hoe",
-        "aquaculture:neptunium_sword",
-        "aquaculture:neptunium_helmet",
-        "aquaculture:neptunium_chestplate",
-        "aquaculture:neptunium_leggings",
-        "aquaculture:neptunium_boots",
-        "aquaculture:neptunium_fillet_knife",
-        "aquaculture:neptunium_bow",
-    ]
-
-    const ENDREM_EYES = [
-        "endrem:fishing_eye",
-        "endrem:undead_eye",
-        "endrem:magical_eye",
-        "endrem:lost_eye",
-        "endrem:guardian_eye",
-        "endrem:exotic_eye",
-        "endrem:cryptic_eye",
-    ]
-
     event
         .create("milf:gameplay/fishing/treasure_uncommon")
         .createPool(pool => {
@@ -50,8 +26,8 @@ LootJS.lootTables(event => {
             pool.addEntry(LootEntry.of("enigmaticlegacyplus:mending_mixture").withWeight(15))
             pool.addEntry(LootEntry.of("enigmaticlegacyplus:earth_heart").withWeight(10))
             global.milfOrbs.forEach(id => pool.addEntry(LootEntry.of(id, [1, 6]).withWeight(50)))
-            ENDREM_EYES.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(25)))
-            NEPTUNIUM_GEAR.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(10)))
+            pool.addEntry(LootEntry.tag("milf:fishing/endrem_eyes", true).withWeight(25))
+            pool.addEntry(LootEntry.tag("milf:fishing/neptunium_gear", true).withWeight(10))
         })
 
     event
@@ -71,8 +47,8 @@ LootJS.lootTables(event => {
             pool.addEntry(LootEntry.tag("simplybows:uniques", true).withWeight(4))
             pool.addEntry(LootEntry.tag("milf:artifacts", true).withWeight(4))
             global.milfOrbs.forEach(id => pool.addEntry(LootEntry.of(id, [1, 6]).withWeight(60)))
-            ENDREM_EYES.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(35)))
-            NEPTUNIUM_GEAR.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(20)))
+            pool.addEntry(LootEntry.tag("milf:fishing/endrem_eyes", true).withWeight(35))
+            pool.addEntry(LootEntry.tag("milf:fishing/neptunium_gear", true).withWeight(20))
         })
 
     event
@@ -87,8 +63,8 @@ LootJS.lootTables(event => {
             pool.addEntry(LootEntry.tag("simplybows:uniques", true).withWeight(12))
             pool.addEntry(LootEntry.tag("milf:artifacts", true).withWeight(12))
             global.milfOrbs.forEach(id => pool.addEntry(LootEntry.of(id, [1, 6]).withWeight(60)))
-            ENDREM_EYES.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(50)))
-            NEPTUNIUM_GEAR.forEach(id => pool.addEntry(LootEntry.of(id).withWeight(35)))
+            pool.addEntry(LootEntry.tag("milf:fishing/endrem_eyes", true).withWeight(50))
+            pool.addEntry(LootEntry.tag("milf:fishing/neptunium_gear", true).withWeight(35))
         })
 
 
