@@ -1,5 +1,8 @@
 {
-  "title": "",
+  "title": "<lang key=milf.quest.first_steps.hook.title>",
+  "description": [
+    "<lang key=milf.quest.first_steps.hook.desc>"
+  ],
   "icon": "starcatcher:hook",
   "x": 25.5,
   "y": 31.5,
@@ -13,8 +16,9 @@
   ],
   "tasks": [
     {
-      "item": "starcatcher:hook",
-      "type": "item"
+      "tag": "starcatcher:hooks",
+      "type": "item",
+      "title": "Any Hooks"
     }
   ],
   "shape": "diamond",

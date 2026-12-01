@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=milf.quest.magic_step_i.anglers_might.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.anglers_might.desc>"
+  ],
+  "icon": "minecraft:potion{\"minecraft:potion_contents\":{potion:\"starcatcher:anglers_might\"}}",
+  "x": 29.6,
+  "y": 39.4,
+  "deps": {
+    "all": [
+      "magic_step_i/any_tackle_boxes"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:potion",
+      "components": "{\"minecraft:potion_contents\":{potion:\"starcatcher:anglers_might\"}}",
+      "type": "item"
+    }
+  ],
+  "optional": true,
+  "shape": "circle"
+}
