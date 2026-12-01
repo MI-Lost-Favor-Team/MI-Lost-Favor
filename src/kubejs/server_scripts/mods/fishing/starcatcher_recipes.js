@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
     const PEDESTAL_TACKLE = [
+        { id: "starcatcher:wood_hook", citrine: 1 },
         { id: "starcatcher:hook", amethyst: 1, citrine: 1, topaz: 1 },
         { id: "starcatcher:vanilla_hook", citrine: 2 },
         {
@@ -66,7 +67,6 @@ ServerEvents.recipes(event => {
                 { from: "minecraft:gold_nugget", to: "devices:gold_coin" },
             ],
         },
-        { id: "starcatcher:starcatcher_rod", amethyst: 1, citrine: 1, topaz: 1 },
         { id: "starcatcher:bobber", amethyst: 1, citrine: 1, topaz: 1 },
         { id: "starcatcher:vanilla_bobber", citrine: 2 },
         { id: "starcatcher:clear_bobber", topaz: 2 },
