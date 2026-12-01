@@ -16,7 +16,12 @@ function vitaeHellfireForgeRecipe(event, args) {
     }
     if (args.removeRecipe) { event.remove({ output: args.outputItems[0][0].id || args.outputItems[0][0].item }) }
     if (args.removeRecipeType) { event.remove({ output: args.outputItems[0][0].id || args.outputItems[0][0].item, type: args.removeRecipeType }) }
-    event.custom(recipe)
+    if (args.id) {
+        event.remove({ id: args.id })
+        event.custom(recipe).id(args.id)
+    } else {
+        event.custom(recipe)
+    }
 }
 
 ServerEvents.recipes(event => {
@@ -27,10 +32,7 @@ ServerEvents.recipes(event => {
             [{ "item": "milf:steel_infused_glass" }],
             [{ "item": "modern_industrialization:bronze_tank" }]
         ],
-        outputItems: [[{ id: "neovitae:blood_tank" }, 1]]
+        outputItems: [[{ id: "neovitae:blood_tank" }, 1]],
+        id: "neovitae:hellfire_forge/blood_tank"
     })
 })
-
-milfDisableRecipesById([
-    "neovitae:hellfire_forge/blood_tank"
-])
