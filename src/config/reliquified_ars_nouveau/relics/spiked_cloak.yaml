@@ -1,142 +1,142 @@
 abilitiesData:
     abilities:
         thorn_burst:
-            # Highest level to which the ability can be upgraded
-            maxLevel: 10
+            # Base level contribution of this ability to the relic level cap
+            levelContribution: 10
+            # Weight of this ability in the relic level cap
+            levelWeight: 1
             # Relic level at which the ability becomes unlocked
             requiredLevel: 0
-            # Number of leveling points needed to increase the ability level
-            requiredPoints: 1
             stats:
                 damage_threshold_fraction:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.74403
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.77816
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 0.67578
                 trigger_chance:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.35
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.25
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 1.0
                 max_spikes:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 8.53222
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 3.41289
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 17.0644
                 spike_damage:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 1.70644
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.85322
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 8.53222
                 bleeding_level:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 3.0
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 1.0
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 10.0
                 bleeding_duration:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 5.0
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 3.0
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 10.0
                 resistance_bonus:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.01761
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.00704
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 0.05283
                 resistance_duration:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 5.0
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 3.0
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 15.0
                 chain_chance:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.25
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 0.1
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 0.75
                 chain_max_spikes:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 5.0
-                    # Maximum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
                     minInitialValue: 3.0
-                    # Minimum threshold value for the stat, representing hard limits that cannot be surpassed through ability level upgrades or other methods
+                    # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
-                    # Type of mathematical operation used to calculate the stat's value based on the ability level.
+                    # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
-                    # Value the stat reaches when both the stat quality and ability level are at their maximum.
+                    # Target value at maximum stat quality and the last level of the final rank.
                     targetValue: 10.0
 levelingData:
     # Amount of experience required to level up to relic level 1
