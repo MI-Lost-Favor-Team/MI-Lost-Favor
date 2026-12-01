@@ -317,6 +317,14 @@ Object.entries({
         stages: ["apotheosis_simple_reforging_table"]
     },
 
+    "milf:stage/enchantment_library": {
+        stages: ["apothic_enchanting_library"]
+    },
+
+    "milf:stage/occult_ender_lead": {
+        stages: ["apothic_enchanting_occult_ender_lead"]
+    },
+
     "milf:radial/xaeromap": {
         stages: ["xaeromap"]
     },

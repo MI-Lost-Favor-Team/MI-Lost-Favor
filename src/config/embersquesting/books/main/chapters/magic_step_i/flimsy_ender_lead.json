@@ -1,0 +1,19 @@
+{
+  "title": "<lang key=milf.quest.magic_step_i.flimsy_ender_lead.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.flimsy_ender_lead.desc>"
+  ],
+  "x": 36.5,
+  "y": 20,
+  "deps": {
+    "all": [
+      "magic_step_i/any_basic_pedestal"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "apothic_enchanting:flimsy_ender_lead",
+      "type": "item"
+    }
+  ]
+}

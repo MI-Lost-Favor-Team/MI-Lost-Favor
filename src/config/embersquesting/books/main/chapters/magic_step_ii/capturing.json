@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.capturing.desc>"
   ],
   "icon": "minecraft:enchanted_book{\"minecraft:stored_enchantments\":{levels:{\"apothic_spawners:capturing\":1}}}",
-  "x": 56.625,
-  "y": 22.59375,
+  "x": 56,
+  "y": 22.75,
   "deps": {
     "all": [
       "magic_step_ii/crystallarieum"

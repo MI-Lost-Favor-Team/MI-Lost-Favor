@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.library.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.library.desc>"
+  ],
+  "x": 57.5,
+  "y": 14,
+  "deps": {
+    "all": [
+      "magic_step_iii/blood_orb_master"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "apothic_enchanting:library",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "team_reward": true,
+      "id": "milf:stage/enchantment_library",
+      "type": "custom",
+      "auto": "claim"
+    }
+  ],
+  "shape": "heart"
+}

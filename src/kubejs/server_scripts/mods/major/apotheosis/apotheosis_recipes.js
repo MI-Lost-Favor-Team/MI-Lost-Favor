@@ -2,14 +2,9 @@ ServerEvents.recipes(event => {
     event.remove({
         output: [
             'apotheosis:potion_charm',
-            'apothic_enchanting:flimsy_ender_lead',
-            'apothic_enchanting:ender_lead',
-            'apothic_enchanting:occult_ender_lead',
             "apothic_enchanting:scrap_tome",
             "apothic_enchanting:improved_scrap_tome",
             "apothic_enchanting:extraction_tome",
-            "apothic_enchanting:ender_library",
-            "apothic_enchanting:library",
             "apotheosis:simple_reforging_table",
             "apotheosis:reforging_table",
             "apotheosis:augmenting_table",
@@ -181,6 +176,59 @@ ServerEvents.recipes(event => {
         advancement: "spectrum:create_onyx_shard"
     });
 
+    alchemyTableCraft(event, {
+        input: [
+            { item: "apothic_enchanting:raven_enchanting_table" },
+            { tag: "milf:netherite_storage" },
+            { tag: "milf:netherite_storage" },
+            { tag: "apothic_enchanting:infused_shelves" },
+            { tag: "apothic_enchanting:infused_shelves" },
+            { tag: "apothic_enchanting:infused_shelves" }
+        ],
+        output: "apothic_enchanting:library",
+        syphon: 10000,
+        ticks: 200,
+        upgradeLevel: 3,
+        removeRecipe: true
+    });
+    customPedestalCraft(event, {
+        tier: "basic",
+        time: 100,
+        experience: 1.0,
+        amethyst: 4,
+        citrine: 4,
+        topaz: 4,
+        pattern: [
+            " P ",
+            "GLG",
+            " P "
+        ],
+        key: {
+            P: { tag: "c:ender_pearls" },
+            L: { item: "minecraft:lead" },
+            G: { item: "modern_industrialization:bronze_ingot" }
+        },
+        result: { id: "apothic_enchanting:flimsy_ender_lead", count: 1 },
+        advancement: "spectrum:place_pedestal",
+        removeRecipe: true
+    });
+
+    alchemyTableCraft(event, {
+        input: [
+            { item: "apothic_enchanting:ender_lead" },
+            { item: "spectrum:black_pigment" },
+            { item: "spectrum:black_pigment" },
+            { item: "spectrum:pure_echo" },
+            { item: "spectrum:pure_echo" },
+            { item: "minecraft:turtle_egg" }
+        ],
+        output: "apothic_enchanting:occult_ender_lead",
+        syphon: 5000,
+        ticks: 200,
+        upgradeLevel: 3,
+        removeRecipe: true
+    });
+
     customEnchantingApparatusCraft(event, {
         reagent: { "tag": "c:bookshelves" },
         pedestalItems: [
@@ -283,33 +331,34 @@ ServerEvents.recipes(event => {
     customThaumInfusion(event, {
         catalyst: 'apothic_enchanting:apothic_enchanting_table',
         components:
-        [
-            'minecraft:anvil',
-            'modern_industrialization:thaumium_plate',
-            'modern_industrialization:thaumium_plate',
-            'apotheosis:gem_dust',
-            'apotheosis:gem_dust',
-            'apotheosis:mysterious_scrap_metal',
-            'thaumaturge:stone_arcane_brick',
-            'thaumaturge:stone_arcane_brick',
-        ],
+            [
+                'minecraft:anvil',
+                'modern_industrialization:thaumium_plate',
+                'modern_industrialization:thaumium_plate',
+                'apotheosis:gem_dust',
+                'apotheosis:gem_dust',
+                'apotheosis:mysterious_scrap_metal',
+                'thaumaturge:stone_arcane_brick',
+                'thaumaturge:stone_arcane_brick',
+            ],
         aspects: { permutatio: 50, fabrico: 50, metallum: 25, praecantatio: 25 },
-        instability: 10, 
+        instability: 10,
         research: 'thaumaturge:infusion',
         result: 'apotheosis:simple_reforging_table',
         removeOutput: true,
     })
 
-    miMachineRecipe(event, {energy:10, time:400, machine:"modern_industrialization:source_alembic",
-        inputItems:[
-            [{item:"apotheosis:simple_reforging_table"}],
-            [{item:"apotheosis:arcane_sands"}, 8],
-            [{tag:"c:ingots/netherite"}, 2],
+    miMachineRecipe(event, {
+        energy: 10, time: 400, machine: "modern_industrialization:source_alembic",
+        inputItems: [
+            [{ item: "apotheosis:simple_reforging_table" }],
+            [{ item: "apotheosis:arcane_sands" }, 8],
+            [{ tag: "c:ingots/netherite" }, 2],
         ],
         inputFluids: [
             [{ fluid: "milf:ethereal_source" }, 8000]
         ],
-        outputItems: [[{item: "apotheosis:reforging_table"}, 1]]
+        outputItems: [[{ item: "apotheosis:reforging_table" }, 1]]
     })
 
     alchemyTableCraft(event, {
