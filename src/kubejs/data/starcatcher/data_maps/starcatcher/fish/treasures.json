@@ -20,7 +20,7 @@
       ],
       "loot_tables": [
         {
-          "loot_table": "milf:gameplay/fishing/treasure"
+          "loot_table": "milf:gameplay/fishing/treasure_epic"
         }
       ]
     },
@@ -32,7 +32,7 @@
       ],
       "loot_tables": [
         {
-          "loot_table": "milf:gameplay/fishing/treasure"
+          "loot_table": "milf:gameplay/fishing/treasure_legendary"
         }
       ]
     },
@@ -44,7 +44,7 @@
       ],
       "loot_tables": [
         {
-          "loot_table": "milf:gameplay/fishing/treasure"
+          "loot_table": "milf:gameplay/fishing/treasure_rare"
         }
       ]
     },
@@ -56,7 +56,7 @@
       ],
       "loot_tables": [
         {
-          "loot_table": "minecraft:gameplay/fishing/treasure"
+          "loot_table": "milf:gameplay/fishing/treasure_uncommon"
         }
       ]
     },
