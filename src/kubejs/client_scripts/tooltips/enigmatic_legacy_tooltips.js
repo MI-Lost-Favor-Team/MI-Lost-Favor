@@ -6,14 +6,6 @@ ItemEvents.dynamicTooltips("milf:cursed_ring_tooltip", event => {
     if (!player) return
     if(!event.shift) return
 
-    event.add(Component.translatable("tooltip.enigmaticlegacy.worthyOnesOnly4")
-    ["withStyle(net.minecraft.ChatFormatting)"]($EnigmaticHandler.isTheWorthyOne(Client.player) ? $ChatFormatting.GOLD : $ChatFormatting.DARK_RED)
-        .append(Component.literal(" "))
-        .append(Component.literal($EnigmaticHandler.getSufferingTime(Client.player))
-        ["withStyle(net.minecraft.ChatFormatting)"]($ChatFormatting.LIGHT_PURPLE))
-
-    )
-
     let data = player.getData($EnigmaticAttachments.ENIGMATIC_DATA)
 
     let timeWithRing = data.getTimeWithCurses()
@@ -34,9 +26,8 @@ ItemEvents.dynamicTooltips("milf:cursed_ring_tooltip", event => {
     let minutes = Math.floor((totalSeconds % 3600) / 60)
     let mm = String(minutes).padStart(2, '0')
     
-    let text = Text.translatable("milf.cursed_ring_tooltip.remaining", hours, mm)
-
-    event.add(text.getString())
+    let key = $EnigmaticHandler.isTheCursedOne(player) ? "milf.cursed_ring_tooltip.remaining" : "milf.cursed_ring_tooltip.if_worn"
+    event.add(Text.translatable(key, hours, mm).getString())
 
 })
 
