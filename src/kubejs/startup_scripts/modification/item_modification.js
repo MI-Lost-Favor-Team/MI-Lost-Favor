@@ -244,6 +244,14 @@ ItemEvents.modification(event => {
         item.setMaxStackSize(16)
     })
 
+    event.modify([
+        'minecraft:potion',
+        'minecraft:splash_potion',
+        'minecraft:lingering_potion'
+    ], item => {
+        item.setMaxStackSize(16)
+    })
+
     event.modify('ytech:clay_bucket', item => {
         //item.resetComponents().set($DataComponents.MAX_DAMAGE, 1)
         item.setMaxDamage(1)
