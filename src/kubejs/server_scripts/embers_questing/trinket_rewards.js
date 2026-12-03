@@ -1,5 +1,5 @@
 // ring, charm, feet, shoulders, bracelet, bundle, brooch, hands, back, head, pouch, face,
-// necklace, an_focus, deep_learner, body, pin, belt, adv_pattern_encoder, pigment_palette,
+// necklace, an_focus, body, pin, belt, adv_pattern_encoder, pigment_palette,
 // crafting_on_a_stick
 const trinkets_slot_list_reward = [
     { id: 'milf:trinket/bundle_curio_bag', trinket_slot: 'bundle' },
@@ -14,7 +14,6 @@ const trinkets_slot_list_reward = [
     { id: 'milf:trinket/adv_pattern_encoder', trinket_slot: 'adv_pattern_encoder' },
     { id: 'milf:trinket/body_world_tier_frontier', trinket_slot: 'body' },
     { id: 'milf:trinket/brooch_runic_brooch', trinket_slot: 'brooch' },
-    { id: 'milf:trinket/deep_learner', trinket_slot: 'deep_learner' },
     { id: 'milf:trinket/pin_liquid_crystal_bucket', trinket_slot: 'pin' },
     { id: 'milf:trinket/ring_liquid_crystal_bucket', trinket_slot: 'ring' },
     { id: 'milf:trinket/feet_steel_ingot', trinket_slot: 'feet' },
