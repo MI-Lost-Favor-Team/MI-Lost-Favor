@@ -1,0 +1,36 @@
+{
+  "parent": "milf:heavy_metal",
+  "display": {
+    "icon": {
+      "id": "milf:kiln",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.hot_headed.title"
+    },
+    "description": {
+      "translate": "advancements.milf.hot_headed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kiln": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:kiln"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kiln"
+    ]
+  ]
+}

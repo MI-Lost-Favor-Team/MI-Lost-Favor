@@ -1,0 +1,36 @@
+{
+  "parent": "milf:stirred_not_shaken",
+  "display": {
+    "icon": {
+      "id": "milf:clay_crucible",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.heavy_metal.title"
+    },
+    "description": {
+      "translate": "advancements.milf.heavy_metal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "clay_crucible": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:clay_crucible"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "clay_crucible"
+    ]
+  ]
+}

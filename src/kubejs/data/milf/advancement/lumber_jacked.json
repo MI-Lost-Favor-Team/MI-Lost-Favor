@@ -1,0 +1,36 @@
+{
+  "parent": "milf:hot_headed",
+  "display": {
+    "icon": {
+      "id": "milf:orb_of_the_forest",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.lumber_jacked.title"
+    },
+    "description": {
+      "translate": "advancements.milf.lumber_jacked.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "orb": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:orb_of_the_forest"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "orb"
+    ]
+  ]
+}

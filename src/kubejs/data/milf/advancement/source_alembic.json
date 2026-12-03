@@ -1,0 +1,36 @@
+{
+  "parent": "ars_nouveau:fluid_jar",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:source_alembic",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.source_alembic.title"
+    },
+    "description": {
+      "translate": "advancements.milf.source_alembic.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "modern_industrialization:source_alembic"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ]
+}

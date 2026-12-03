@@ -1,0 +1,36 @@
+{
+  "parent": "milf:pump_it_up",
+  "display": {
+    "icon": {
+      "id": "milf:bronze_anvil",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.bronze_medal.title"
+    },
+    "description": {
+      "translate": "advancements.milf.bronze_medal.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bronze_anvil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:bronze_anvil"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bronze_anvil"
+    ]
+  ]
+}
