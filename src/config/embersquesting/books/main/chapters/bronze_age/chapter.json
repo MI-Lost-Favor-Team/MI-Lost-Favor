@@ -21,6 +21,7 @@
   },
   "decorations": [
     {
+      "locked": true,
       "width": 2.5,
       "height": 2.5,
       "front": true,
