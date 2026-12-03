@@ -77,13 +77,3 @@ We made this modpack the way we would want a perfect modpack to be: not random k
 ![supported languages](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/banner_lang.png?raw=true)
 
 [![discord](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/banner_discord.png?raw=true)](https://discord.com/invite/xAaFCCqKAn)
-
-## Credits
-
-*   [Unused textures](https://github.com/malcolmriley/unused-textures) repo - <span style="color: #ba372a;">big ty &lt;3</span>
-
-Used or modified Data Packs / Resource Packs: 
-
-*   [Hostile Neural Networks: Extra Data Models](https://www.curseforge.com/minecraft/data-packs/extra-data-models)
-*   [Atrophy: Balancing Act](https://www.curseforge.com/minecraft/data-packs/atrophy-balancing-act)
-*   [A Better GUI Addon 2](https://www.curseforge.com/minecraft/texture-packs/a-better-gui-addon-2-ftb) (only ftb quests shapes)
