@@ -75,20 +75,6 @@ global.emixxGroups = [
     },
     {
         type: "group",
-        name: "data_models",
-        items: [
-            "hostilenetworks:data_model"
-        ],
-    },
-    {
-        type: "group",
-        name: "predictions",
-        items: [
-            "hostilenetworks:prediction"
-        ],
-    },
-    {
-        type: "group",
         name: "memorys",
         items: [
             "spectrum:memory"

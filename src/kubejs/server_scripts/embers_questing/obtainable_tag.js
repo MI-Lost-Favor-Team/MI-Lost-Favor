@@ -362,9 +362,6 @@ const eqObtainable = [
     // horseman
     'horseman:copper_horn',
 
-    // hostilenetworks
-    'hostilenetworks:prediction',
-    
     // netherman
     'netherman:altar_compass_key',
 ]

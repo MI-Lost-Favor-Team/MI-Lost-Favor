@@ -16,7 +16,6 @@ slots = [
 "id=face;size=0",
 "id=necklace;size=1",
 "id=an_focus;size=0",
-"id=deep_learner;size=0",
 "id=body;size=0",
 "id=pin;size=0",
 "id=belt;size=0",
