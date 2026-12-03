@@ -42,6 +42,7 @@ ServerEvents.tags('block', event => {
 
     event.add('ars_nouveau:golem/budding', ["spectrum:budding_topaz", "spectrum:budding_citrine", "spectrum:budding_onyx", "spectrum:budding_moonstone"])
     event.add('ars_nouveau:golem/cluster', ["spectrum:topaz_cluster", "spectrum:citrine_cluster", "spectrum:onyx_cluster", "spectrum:moonstone_cluster"])
+    event.add('ars_nouveau:dowsing_rod', ["milf:everburning_roots_heart", "milf:everburning_roots_veins"])
 
 
     sharedTags.forEach(({ id, values }) => event.add(id, values))
