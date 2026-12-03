@@ -1,0 +1,36 @@
+{
+  "parent": "milf:open_space",
+  "display": {
+    "icon": {
+      "id": "minecraft:crafting_table",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.saw_nothing.title"
+    },
+    "description": {
+      "translate": "advancements.milf.saw_nothing.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crafting_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:crafting_table"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crafting_table"
+    ]
+  ]
+}

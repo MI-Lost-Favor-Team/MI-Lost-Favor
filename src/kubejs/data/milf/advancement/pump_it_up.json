@@ -1,0 +1,36 @@
+{
+  "parent": "milf:hot_headed",
+  "display": {
+    "icon": {
+      "id": "milf:pot_bellows",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.pump_it_up.title"
+    },
+    "description": {
+      "translate": "advancements.milf.pump_it_up.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pot_bellows": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:pot_bellows"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "pot_bellows"
+    ]
+  ]
+}

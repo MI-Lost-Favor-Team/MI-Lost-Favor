@@ -1,0 +1,36 @@
+{
+  "parent": "milf:saw_nothing",
+  "display": {
+    "icon": {
+      "id": "milf:stone_anvil",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.hammer_time.title"
+    },
+    "description": {
+      "translate": "advancements.milf.hammer_time.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "stone_anvil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:stone_anvil"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "stone_anvil"
+    ]
+  ]
+}

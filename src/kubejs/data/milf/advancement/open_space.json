@@ -1,0 +1,36 @@
+{
+  "parent": "milf:root",
+  "display": {
+    "icon": {
+      "id": "ytech:crafting_workspace",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.open_space.title"
+    },
+    "description": {
+      "translate": "advancements.milf.open_space.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "workspace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ytech:crafting_workspace"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "workspace"
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "milf:saw_nothing",
+  "display": {
+    "icon": {
+      "id": "mi_tweaks:fish_trap",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.its_a_trap.title"
+    },
+    "description": {
+      "translate": "advancements.milf.its_a_trap.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mi_tweaks:fish_trap"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ]
+}
