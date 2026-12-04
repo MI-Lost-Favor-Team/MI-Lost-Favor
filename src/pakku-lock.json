@@ -8893,7 +8893,7 @@
                 "curseforge": "just-enough-structures"
             },
             "name": {
-                "curseforge": "Just Enough Structures"
+                "curseforge": "Just Enough Structures - JES"
             },
             "id": {
                 "curseforge": "1733995"
@@ -10317,7 +10317,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.2.0.jar",
+                    "file_name": "milfcore-0.3.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10325,23 +10325,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9938/572/milfcore-0.2.0.jar",
-                    "id": "9938572",
+                    "url": "https://edge.forgecdn.net/files/10030/779/milfcore-0.3.0.jar",
+                    "id": "10030779",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "30e58f98581645f0e31a525c83343462b1ff663e",
-                        "md5": "e183ab0c46ae2254ef40990cc98a2ca3"
+                        "sha1": "273e61d54c89701fc263ecd70bbd1cc52f3de858",
+                        "md5": "5f129c66ac833c4489a80dac01a632b3"
                     },
                     "required_dependencies": [
-                        "401955",
-                        "1579725",
-                        "694962",
                         "309927",
                         "1082085",
+                        "1579725",
+                        "694962",
+                        "401955",
                         "580555"
                     ],
-                    "size": 106253,
-                    "date_published": "2026-11-30T21:31:21.957Z"
+                    "size": 115562,
+                    "date_published": "2026-12-04T09:19:59.703Z"
                 }
             ]
         },
