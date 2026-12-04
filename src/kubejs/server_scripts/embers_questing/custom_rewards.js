@@ -32,7 +32,7 @@ Object.entries({
     },
     "milf:milestone/steel_ingot": {
         quest: "bronze_age/steel_ingot",
-        stages: ["early_items", "blast_furnace", "mythsandlegends_mobs"]
+        stages: ["early_items", "blast_furnace", "mythsandlegends_mobs", "royalvariations_mobs"]
     },
     "milf:milestone/forge_hammer": {
         quest: "first_steps/forge_hammer",
