@@ -6,11 +6,11 @@
       "world_preview": true,
       "layers": [
         [
-          "AAAAA",
+          " AAA ",
           "AbbbA",
           "AbbbA",
           "AbbbA",
-          "AASAA"
+          " ASA "
         ],
         [
           "ABBBA",
@@ -34,11 +34,11 @@
           "ABBBA"
         ],
         [
-          "AAAAA",
+          " AAA ",
           "ACCCA",
           "ACcCA",
           "ACCCA",
-          "AAAAA"
+          " AAA "
         ]
       ],
       "key": {

@@ -121,11 +121,11 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
 
 registerPowerlessMIMachine('sifting_sanctum', {
     itemsIn: true, itemsOut: true, fluidsIn: true, casing: 'sourcestone_machine_casing',
-    shape: [['AAAAA', 'ABBBA', 'ABBBA', 'ABBBA', 'AAAAA'],
+    shape: [[' AAA ', 'ABBBA', 'ABBBA', 'ABBBA', ' AAA '],
             ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
             ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACcCA'],
             ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
-            ['AA#AA', 'ABBBA', 'ABBBA', 'ABBBA', 'AAAAA']],
+            [' A#A ', 'ABBBA', 'ABBBA', 'ABBBA', ' AAA ']],
     shapeKeys: {
         "A": { id: "ars_nouveau:sourcestone", hatches: MI_HATCHES.ITEM.concat(MI_HATCHES.INPUT.FLUID) },
         "B": { id: "malum:earthen_spirited_glass", tag: "milf:spirited_glass" },
