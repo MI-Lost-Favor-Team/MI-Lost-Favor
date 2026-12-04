@@ -34,7 +34,7 @@ if(Platform.isClientEnvironment()){
 
                     let item = itemStack.getItem()
                     let itemId = $BuiltInRegistries.ITEM.getKey(item)
-                    let itemToRender = Item.of(PLACER_BLOCKS[itemId])
+                    let itemToRender = Item.of(global.PLACER_DISPLAY_ITEM_MAP[itemId] || PLACER_BLOCKS[itemId])
                     guiGraphics.renderFakeItem(itemToRender, 0, 0)
                     pose.popPose()
                     return false
