@@ -256,8 +256,6 @@ ServerEvents.recipes(event => {
         result: { id: "mi_tweaks:sifting_sanctum", count: 1 },
     })
 
-    
-    
     //remove all glyphs recipes 
     Ingredient.of('#milf:glyphs').itemIds.forEach(glyph => {
         event.remove({output: glyph})
@@ -756,7 +754,7 @@ ServerEvents.recipes(event => {
         spirits: [
             { type: "malum:sacred", count: 4 },
         ],
-        result: { id: "ars_nouveau:wixie_shards", count: 1 },
+        result: { id: "ars_nouveau:whirlisprig_shards", count: 1 },
     });
 
     spiritInfusion(event, {
@@ -779,6 +777,17 @@ ServerEvents.recipes(event => {
             { type: "malum:aqueous", count: 4 },
         ],
         result: { id: "ars_nouveau:alakarkinos_token", count: 1 },
+    });
+    
+    spiritInfusion(event, {
+        input: { item: "eidolon_repraised:soul_shard", count: 1 },
+        extraInputs: [
+            { item: "malum:refined_soulstone", count: 2 },
+        ],
+        spirits: [
+            { type: "malum:infernal", count: 4 },
+        ],
+        result: { id: "ars_nouveau:drygmy_shard", count: 1 },
     });
 
     spiritInfusion(event, {
