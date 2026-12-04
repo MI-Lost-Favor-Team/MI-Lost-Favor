@@ -1844,7 +1844,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "balm-neoforge-1.21.1-21.0.67.jar",
+                    "file_name": "balm-neoforge-1.21.1-21.0.68.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1852,16 +1852,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9406/246/balm-neoforge-1.21.1-21.0.67.jar",
-                    "id": "9406246",
+                    "url": "https://edge.forgecdn.net/files/10032/224/balm-neoforge-1.21.1-21.0.68.jar",
+                    "id": "10032224",
                     "parent_id": "531761",
                     "hashes": {
-                        "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
-                        "md5": "c882348c7c45a2a4ebd14cf475a44db6"
+                        "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+                        "md5": "19bbfcd94fb876e0f90f49861b718b14"
                     },
                     "required_dependencies": [],
-                    "size": 786010,
-                    "date_published": "2026-11-02T12:15:53.040Z"
+                    "size": 786009,
+                    "date_published": "2026-12-04T11:29:32.270Z"
                 }
             ]
         },
@@ -3200,7 +3200,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+                    "file_name": "clienttweaks-neoforge-1.21.1-21.1.16.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3208,18 +3208,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8696/976/clienttweaks-neoforge-1.21.1-21.1.15.jar",
-                    "id": "8696976",
+                    "url": "https://edge.forgecdn.net/files/10031/337/clienttweaks-neoforge-1.21.1-21.1.16.jar",
+                    "id": "10031337",
                     "parent_id": "251407",
                     "hashes": {
-                        "sha1": "019ad3127fcef24220d1572f73179d642f6ee0bb",
-                        "md5": "4cbb3150d114f05df9bd6596b96fc551"
+                        "sha1": "3205a1cad0acdb528ed58fe7db4840de5fb0cdb3",
+                        "md5": "c052920db47b6910871a703fff766ae4"
                     },
                     "required_dependencies": [
                         "531761"
                     ],
-                    "size": 178095,
-                    "date_published": "2026-08-21T05:42:30.893Z"
+                    "size": 179793,
+                    "date_published": "2026-12-04T10:16:21.403Z"
                 }
             ]
         },
@@ -3692,7 +3692,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
+                    "file_name": "cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3700,54 +3700,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9647/375/cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
-                    "id": "9647375",
+                    "url": "https://edge.forgecdn.net/files/10031/270/cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
+                    "id": "10031270",
                     "parent_id": "231484",
                     "hashes": {
-                        "sha1": "8e952262d756b67d2fa2060de4a9921bb475658e",
-                        "md5": "cc83e9def1d1d838fa3c7d8b00f2ab60"
+                        "sha1": "8e200c033b37c358b81ba0225181b2871848311a",
+                        "md5": "6262e08f67ed12effe18cb852d30839e"
                     },
                     "required_dependencies": [
                         "531761"
                     ],
-                    "size": 1266873,
-                    "date_published": "2026-11-16T11:51:27.763Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "wit7Q22XJF59CF8m",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "crafting-station"
-            },
-            "name": {
-                "curseforge": "Crafting Station"
-            },
-            "id": {
-                "curseforge": "318551"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "craftingstation-neoforge-1.21.1-5.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7272/413/craftingstation-neoforge-1.21.1-5.jar",
-                    "id": "7272413",
-                    "parent_id": "318551",
-                    "hashes": {
-                        "sha1": "38a9ed684fe331c41d003cb742c228520eddb174",
-                        "md5": "1f1c80213618c899a9694f16966ea64d"
-                    },
-                    "required_dependencies": [],
-                    "size": 98555,
-                    "date_published": "2025-11-28T21:11:04.200Z"
+                    "size": 1270630,
+                    "date_published": "2026-12-04T10:12:20.467Z"
                 }
             ]
         },
@@ -7736,85 +7700,6 @@
             ]
         },
         {
-            "pakku_id": "1fparcdSmR2HUoet",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "hostile-neural-industrialization"
-            },
-            "name": {
-                "curseforge": "Hostile Neural Industrialization"
-            },
-            "id": {
-                "curseforge": "1312953"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "hostile_neural_industrialization-1.0.17-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9724/755/hostile_neural_industrialization-1.0.17-1.21.1.jar",
-                    "id": "9724755",
-                    "parent_id": "1312953",
-                    "hashes": {
-                        "sha1": "a25f5d0684a8d16ae027400678911cdbc4e5e977",
-                        "md5": "e16aae912ffc02eb3d5fe65fb566de3a"
-                    },
-                    "required_dependencies": [
-                        "351264",
-                        "552574",
-                        "1067672",
-                        "405388"
-                    ],
-                    "size": 471596,
-                    "date_published": "2026-11-20T23:49:08.950Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "THuN91x06sxNKQOt",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "hostile-neural-networks"
-            },
-            "name": {
-                "curseforge": "Hostile Neural Networks"
-            },
-            "id": {
-                "curseforge": "552574"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "HostileNeuralNetworks-1.21.1-6.6.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9712/530/HostileNeuralNetworks-1.21.1-6.6.0.jar",
-                    "id": "9712530",
-                    "parent_id": "552574",
-                    "hashes": {
-                        "sha1": "2297da34b6fd7591ecedb2894d38f77558f4538c",
-                        "md5": "238fd5d607edeeae6634dd13bbeb5f0e"
-                    },
-                    "required_dependencies": [
-                        "283644"
-                    ],
-                    "size": 495224,
-                    "date_published": "2026-11-20T09:00:29.500Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "S0zgvWT5eg6vNjgO",
             "type": "MOD",
             "slug": {
@@ -8804,6 +8689,42 @@
             ]
         },
         {
+            "pakku_id": "4eFDzUgkTPoUdnMx",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "just-enough-crafting-tables"
+            },
+            "name": {
+                "curseforge": "Just Enough Crafting Tables"
+            },
+            "id": {
+                "curseforge": "1757848"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "justenoughcraftingtables-neoforge-1.21.1-1.0.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9726/672/justenoughcraftingtables-neoforge-1.21.1-1.0.3.jar",
+                    "id": "9726672",
+                    "parent_id": "1757848",
+                    "hashes": {
+                        "sha1": "6314e2a827db13c42209237f0962c0aaf93c5634",
+                        "md5": "9b38a2165292e5de8038274851f03a85"
+                    },
+                    "required_dependencies": [],
+                    "size": 318654,
+                    "date_published": "2026-11-21T02:35:08.353Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "xbix8cCTmcjhSPR9",
             "pakku_links": [
                 "FnlZiSEBRFbEfyXP"
@@ -9659,7 +9580,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "littlejoys-neoforge-1.21.1-21.1.18.jar",
+                    "file_name": "littlejoys-neoforge-1.21.1-21.1.19.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -9667,18 +9588,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8837/353/littlejoys-neoforge-1.21.1-21.1.18.jar",
-                    "id": "8837353",
+                    "url": "https://edge.forgecdn.net/files/10031/403/littlejoys-neoforge-1.21.1-21.1.19.jar",
+                    "id": "10031403",
                     "parent_id": "1235950",
                     "hashes": {
-                        "sha1": "d56811199b8078be9b7ff619a097b8b193a3b1c6",
-                        "md5": "5f4c1f9f52126eac2e6af1a550799e36"
+                        "sha1": "67d1b3e2895d12ae06cd96f33bdbd042ab41491e",
+                        "md5": "9d40d731f341d0e71ba707ef47364e7b"
                     },
                     "required_dependencies": [
                         "531761"
                     ],
-                    "size": 1029869,
-                    "date_published": "2026-09-08T13:18:27.713Z"
+                    "size": 1031097,
+                    "date_published": "2026-12-04T10:20:06.653Z"
                 }
             ]
         },
@@ -11389,7 +11310,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
+                    "file_name": "MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -11398,16 +11319,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9047/179/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
-                    "id": "9047179",
+                    "url": "https://edge.forgecdn.net/files/10031/934/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
+                    "id": "10031934",
                     "parent_id": "1337167",
                     "hashes": {
-                        "sha1": "c379b8d5dc1a4b1e8987da1052d6b4de81354d72",
-                        "md5": "29df9e331f44b5c3c04a7ea00dd13d9a"
+                        "sha1": "ad8a4e94521899c1b03bb7bb04fd9a499e068094",
+                        "md5": "89317dfbc97dbc85ff598a699f3905e9"
                     },
                     "required_dependencies": [],
-                    "size": 1094979,
-                    "date_published": "2026-10-03T13:07:51.083Z"
+                    "size": 1185326,
+                    "date_published": "2026-12-04T11:04:54.233Z"
                 }
             ]
         },
@@ -16965,7 +16886,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "waystones-neoforge-1.21.1-21.1.47.jar",
+                    "file_name": "waystones-neoforge-1.21.1-21.1.48.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16973,18 +16894,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9626/89/waystones-neoforge-1.21.1-21.1.47.jar",
-                    "id": "9626089",
+                    "url": "https://edge.forgecdn.net/files/10031/522/waystones-neoforge-1.21.1-21.1.48.jar",
+                    "id": "10031522",
                     "parent_id": "245755",
                     "hashes": {
-                        "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
-                        "md5": "c7a018b059af256907a1845b4828978d"
+                        "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+                        "md5": "e6270c6159c41f1d1c17d19c380b6f94"
                     },
                     "required_dependencies": [
                         "531761"
                     ],
-                    "size": 1254420,
-                    "date_published": "2026-11-15T08:51:15.750Z"
+                    "size": 1254655,
+                    "date_published": "2026-12-04T10:26:58.507Z"
                 }
             ]
         },
