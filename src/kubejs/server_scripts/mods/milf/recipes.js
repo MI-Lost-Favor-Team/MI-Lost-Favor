@@ -848,6 +848,21 @@ ServerEvents.recipes(event => {
         compatOff:true
     })
 
+    milfShaped(event, {
+        pattern: [
+            " I ",
+            "RBR",
+            "R R",
+        ],
+        key: {
+            "B": { "item": "modern_industrialization:bronze_block" },
+            "I": { "item": "modern_industrialization:bronze_ingot" },
+            "R": { "item": "modern_industrialization:bronze_rod" },
+
+        },
+        outputItems: [[{ id: "milf:brazen_bull" }, 1]]
+    })
+
 
     milfShaped(event, {
         pattern: [
