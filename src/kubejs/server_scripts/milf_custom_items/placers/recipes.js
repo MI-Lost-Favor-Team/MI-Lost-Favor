@@ -6,7 +6,13 @@ ServerEvents.recipes(event => {
         "milf:radio_tower_placer": "milf:radio_transcriber_placer",
     }
 
+    let placersWithCustomRecipe = [
+        "milf:weeping_well_placer"
+    ]
+
     PLACER_BLOCKS.forEach(placerId => {
+
+        if (placersWithCustomRecipe.includes(placerId)) return
 
         let templateName = placerId.slice(5, -7)
 

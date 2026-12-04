@@ -7,7 +7,8 @@ const {
     PLACER_ACTIVE_MACHINE_SHAPE_PROPERTY,
     PLACER_PREVIEW_OFFSET_PROPERTY,
     PLACER_BLOCK_TO_ITEM_NAME_MAP,
-    EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP
+    EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP,
+    PLACER_GROUND_DEPTH_MAP
 } = global
 
 const PLACER_BLOCKS = Object.keys(PLACER_BLOCK_TO_ITEM_NAME_MAP)
@@ -175,7 +176,7 @@ BlockEvents.rightClicked(PLACER_BLOCKS, event => {
     }
     //#endregion
 
-    let {template, modName} = getTemplateData(event, PLACER_BLOCK_TO_ITEM_NAME_MAP)
+    let {template, modName, groundDepth} = getTemplateData(event, PLACER_BLOCK_TO_ITEM_NAME_MAP)
 
     let blockState = event.block.getBlockState()
 
@@ -202,15 +203,15 @@ BlockEvents.rightClicked(PLACER_BLOCKS, event => {
             previewOffset++
         }        
 
-        structureDataRelativeToPlayer = getStructureRelativeData(template, playerFacing, event.block.pos, previewOffset)
-        structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset)        
+        structureDataRelativeToPlayer = getStructureRelativeData(template, playerFacing, event.block.pos, previewOffset, groundDepth)
+        structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset, groundDepth)        
 
         handlePreview(event, template, structureDataRelativeToPlayer, structureDataRelativeToBlock)
 
     } else if (event.player.getMainHandItem().getTags().toString().includes("milf:hammers")){
 
-        structureDataRelativeToPlayer = getStructureRelativeData(template, playerFacing, event.block.pos, previewOffset)
-        structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset)
+        structureDataRelativeToPlayer = getStructureRelativeData(template, playerFacing, event.block.pos, previewOffset, groundDepth)
+        structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset, groundDepth)
 
         handlePlacement(event, template, modName, structureDataRelativeToPlayer, structureDataRelativeToBlock)
 
@@ -220,14 +221,14 @@ BlockEvents.rightClicked(PLACER_BLOCKS, event => {
 BlockEvents.rightClicked(BOX_BLOCKS, event => {
     if(event.getHand()=="OFF_HAND") event.cancel()
     if(!event.player.mainHandItem.isEmpty() || !event.player.isCrouching()) event.cancel()
-    const {template, modName} = getTemplateData(event, EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP)
+    const {template, modName, groundDepth} = getTemplateData(event, EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP)
 
    
     let blockState = event.block.getBlockState()
     let blockFacing = blockState.getValue(BlockProperties.HORIZONTAL_FACING)
    
     let previewOffset = blockState.getValue(PLACER_PREVIEW_OFFSET_PROPERTY)
-    const structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset)
+    const structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset, groundDepth)
 
     const { blockPosRelativeStart, structureVec3iRotated, boxPos, bounds, facing } = structureDataRelativeToBlock
 
@@ -239,7 +240,11 @@ BlockEvents.rightClicked(BOX_BLOCKS, event => {
 
         setPropertyAndUpdate(event, newState, [BlockProperties.HORIZONTAL_FACING, facing])
 
-        BlockPos.betweenClosedStream(
+        if (groundDepth > 0) {
+            getRotatedPosStateMapFromTemplate(event, template, facing).forEach((pos, state) => {
+                event.level.setBlock(blockPosRelativeStart.offset(pos), Blocks.AIR.defaultBlockState(), 18)
+            })
+        } else BlockPos.betweenClosedStream(
             new BlockPos(blockPosRelativeStart), 
             new BlockPos(
                 blockPosRelativeStart
@@ -259,14 +264,14 @@ BlockEvents.rightClicked(BOX_BLOCKS, event => {
 })
 
 BlockEvents.broken(PLACER_BLOCKS, event => {
-    const { template } = getTemplateData(event, PLACER_BLOCK_TO_ITEM_NAME_MAP)
+    const { template, groundDepth } = getTemplateData(event, PLACER_BLOCK_TO_ITEM_NAME_MAP)
 
     let blockState = event.block.getBlockState()
     let blockFacing = blockState.getValue(BlockProperties.HORIZONTAL_FACING)
     let previewOffset = blockState.getValue(PLACER_PREVIEW_OFFSET_PROPERTY)
 
     if (blockState.getValue(PLACER_ENABLED_PROPERTY)){
-        const structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset)
+        const structureDataRelativeToBlock = getStructureRelativeData(template, blockFacing, event.block.pos, previewOffset, groundDepth)
         removePreview(event, structureDataRelativeToBlock)
     }
 
@@ -620,7 +625,7 @@ function removePreview(event, structureData, preserveState) {
 
 function validateArea(/** @type {$BlockRightClickedKubeEvent} */ event, bounds) {
     //let stamp = new Date().getTime()
-    const { xMin, xMax, zMin, zMax, yMin, yMax, posX, posY, posZ} = bounds
+    const { xMin, xMax, zMin, zMax, yMin, yMax, posX, posY, posZ, groundDepth } = bounds
 
     
     let aabb = AABB.of(xMin, yMin, zMin, xMax, yMax, zMax)
@@ -630,7 +635,8 @@ function validateArea(/** @type {$BlockRightClickedKubeEvent} */ event, bounds) 
 
     BlockPos.betweenClosedStream(aabb).forEach(blockPos => {
 
-        if (!event.level.getBlockState(blockPos).isAir()) {
+        let blockState = event.level.getBlockState(blockPos)
+        if (!blockState.isAir() && !isReplaceableGround(event.level, blockPos, blockState, blockPos.y - posY < groundDepth)) {
             event.getLevel().spawnParticles(PARTICLES.error, false, blockPos.x + 0.5, blockPos.y + 0.5, blockPos.z + 0.5, 0.2, 0.2, 0.2, 1, 0)
             valid = false            
         }
@@ -641,14 +647,21 @@ function validateArea(/** @type {$BlockRightClickedKubeEvent} */ event, bounds) 
     return valid
 }
 
+function isReplaceableGround(level, blockPos, blockState, isUnderground) {
+    return isUnderground
+        && level.getBlockEntity(blockPos) == null
+        && blockState.getDestroySpeed(level, blockPos) >= 0
+}
+
 function getTemplateData(event, blockMap) {
     const templateName = blockMap == PLACER_BLOCK_TO_ITEM_NAME_MAP ? event.block.getId().toString().slice(5, -7) : event.block.getId().toString().slice(5, -10)
     const modName = blockMap[event.block.getId().toString()].split(':')[0]
     const template = NBT_HELPER.getNBTCompoundTag(modName, templateName, event.server.getResourceManager())
-    return { modName:modName, template:template }
+    const groundDepth = PLACER_GROUND_DEPTH_MAP[event.block.getId().toString()] || 0
+    return { modName:modName, template:template, groundDepth:groundDepth }
 }
 
-function getStructureRelativeData(template, facing, placerPos, previewOffset){
+function getStructureRelativeData(template, facing, placerPos, previewOffset, groundDepth){
 
     let templateSizePos = new BlockPos(template.size[0], template.size[1], template.size[2])
     let rotatedTemplateSize = templateSizePos.rotate(getRotationFromDirection(facing))    
@@ -657,7 +670,7 @@ function getStructureRelativeData(template, facing, placerPos, previewOffset){
 
     const offsetVec3i = new BlockPos(
         -Math.floor(templateSizePos.getX() / 2), 
-        0, 
+        -(groundDepth || 0), 
         -templateSizePos.getZ() - previewOffset
     )
     const blockPosRelativeStart = placerPos.offset(
@@ -669,7 +682,7 @@ function getStructureRelativeData(template, facing, placerPos, previewOffset){
         structureVec3i: templateSizePos,
         structureVec3iRotated: rotatedTemplateSize,
         blockPosRelativeStart:blockPosRelativeStart,
-        bounds: calculateBounds(rotatedTemplateSize, blockPosRelativeStart),
+        bounds: Object.assign(calculateBounds(rotatedTemplateSize, blockPosRelativeStart), { groundDepth: groundDepth || 0 }),
         boxPos: {x:placerPos.getX(), y:placerPos.getY(), z:placerPos.getZ()},
     }
 }

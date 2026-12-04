@@ -14,7 +14,7 @@ ClientEvents.generateAssets("before_mods", event => {
                 "id": "immersiveengineering:hammer",
                 "chance": 0
             },
-            "output": `item:${itemName}`
+            "output": `item:${global.PLACER_DISPLAY_ITEM_MAP[placerId] || itemName}`
         }
 
         //console.log(json);

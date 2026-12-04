@@ -2,6 +2,8 @@
 
 global.PLACER_BLOCK_TO_ITEM_NAME_MAP = global.PLACER_BLOCK_TO_ITEM_NAME_MAP || {}
 global.EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP = global.EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP || {}
+global.PLACER_GROUND_DEPTH_MAP = global.PLACER_GROUND_DEPTH_MAP || {}
+global.PLACER_DISPLAY_ITEM_MAP = global.PLACER_DISPLAY_ITEM_MAP || {}
 
 const enabledProperty = $BooleanProperty.create("enabled")
 const activeMachineShapeProperty = $IntegerProperty.create("machine_shape", 0, 5)
@@ -73,6 +75,16 @@ function registerPlacer(id, mod, args){
         lang: boxLangObject
     })
     global.EMPTY_BOX_BLOCK_TO_ITEM_NAME_MAP[`milf:${id}_empty_box`] = `${mod}:${nbtFIleName}`
+
+    if (args.displayItem) {
+        global.PLACER_DISPLAY_ITEM_MAP[`milf:${id}_placer`] = args.displayItem
+        global.PLACER_DISPLAY_ITEM_MAP[`milf:${id}_empty_box`] = args.displayItem
+    }
+
+    if (args.groundDepth) {
+        global.PLACER_GROUND_DEPTH_MAP[`milf:${id}_placer`] = args.groundDepth
+        global.PLACER_GROUND_DEPTH_MAP[`milf:${id}_empty_box`] = args.groundDepth
+    }
 
 }
 
@@ -354,6 +366,11 @@ registerPlacer("deepbronze_fish_farm", "mi_tweaks", {
     langSuffix: { ru_ru: "глубинобронзовой рыбной фермы" }
 })
 
+registerPlacer("sifting_sanctum", "mi_tweaks", {
+    langPrefix: { en_us: "Sifting Sanctum" },
+    langSuffix: { ru_ru: "святилища просеивания" }
+})
+
 registerPlacer("microbial_fabricator", "mi_tweaks", {
     activeMachineShape: 0,
     langPrefix: { en_us: "Microbial Fabricator" },
@@ -375,6 +392,15 @@ registerPlacer("multiblock_packer_3000_safety_regulations_edition", "mi_tweaks",
     langPrefix: { en_us: "Multiblock Packer 3000" },
     langSuffix: { ru_ru: "мультиблочного упаковщика 3000" }
 })
+
+//#region malum
+registerPlacer("weeping_well", "milf", {
+    groundDepth: 9,
+    displayItem: "malum:void_conduit",
+    langPrefix: { en_us: "Weeping Well" },
+    langSuffix: { ru_ru: "плачущего колодца" }
+})
+//#endregion
 
 //#region extended_industrialization
 registerPlacer("large_electric_macerator", "extended_industrialization", {

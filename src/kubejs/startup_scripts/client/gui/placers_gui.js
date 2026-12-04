@@ -107,7 +107,7 @@ global.renderPlacerTooltips = (guiGraphics, deltaTracker) => {
 	pose.translate(8 * animationTV, 8 * animationTV, 0)
 	let actualScale = structureItemScale - 1 * animationTV
 	pose.scale(actualScale, actualScale, 1)
-	const itemModel = block.hasTag("milf:placers") ? Item.of(PLACER_BLOCKS[block.id.toString()]) : Item.of(BOX_BLOCKS[block.id.toString()])
+	const itemModel = Item.of(global.PLACER_DISPLAY_ITEM_MAP[block.id.toString()] || (block.hasTag("milf:placers") ? PLACER_BLOCKS[block.id.toString()] : BOX_BLOCKS[block.id.toString()]))
 
 	pose.translate(8, 8, 142 + 8)
 	//pose.mulPose($Axis.XP.rotation(30 * (Math.PI / 180)))
