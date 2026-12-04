@@ -243,6 +243,9 @@ ClientEvents.lang('ru_ru', event => {
     event.add('gateways.basic/deer', "Врата Оленя")
     event.add('gateways.basic/villager', "Врата Жителей")
     event.add('rei_categories.modern_industrialization.blast_furnace', "Паровая Доменная Печь")
+    event.add('block.mi_tweaks.sifting_sanctum', "Святилище просеивания")
+    event.add('rei_categories.modern_industrialization.sifting_sanctum', "Святилище просеивания")
+    event.add('rei_categories.mi_tweaks.sifting_sanctum', "Святилище просеивания")
 
     event.add('desc.immersiveengineering.info.mineral.ametrine_geode', "Аметриновая Жеода")
     event.add('desc.immersiveengineering.info.mineral.zinkenite', "Цинкенит")

@@ -119,6 +119,27 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
     mainCasing: 'deepbronze_trim', mainOverlays: "packer", frontOverlay: true
 })
 
+registerPowerlessMIMachine('sifting_sanctum', {
+    itemsIn: true, itemsOut: true, fluidsIn: true, casing: 'sourcestone_machine_casing',
+    shape: [['AAAAA', 'ABBBA', 'ABBBA', 'ABBBA', 'AAAAA'],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACcCA'],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
+            ['AA#AA', 'ABBBA', 'ABBBA', 'ABBBA', 'AAAAA']],
+    shapeKeys: {
+        "A": { id: "ars_nouveau:sourcestone", hatches: MI_HATCHES.ITEM.concat(MI_HATCHES.INPUT.FLUID) },
+        "B": { id: "malum:earthen_spirited_glass", tag: "milf:spirited_glass" },
+        "b": "chipped:tiny_brick_bordered_sandstone",
+        "C": { id: "ars_nouveau:sourcestone_large_bricks", tag: "ars_nouveau:purple_bricks" },
+        "c": "malum:block_of_brilliance"
+    },
+    pBar: { x: 66, y: 35, name: 'arrow' },
+    itemInputSlots: [[40, 25, 1, 1]],
+    fluidInputSlots: [[40, 47, 1, 1]],
+    itemOutputSlots: [[96, 27, 3, 2]],
+    mainCasing: 'sourcestone_machine_casing', mainOverlays: 'blast_furnace', frontOverlay: true
+})
+
 registerSinglePowerlessMIMachine('not_so_multi_but_still_block_packer_2099_3x3x3_edition', {
     itemsIn: true, itemsOut: true,
     pBar: { x: 78, y: 69, name: 'square' }, guiheight: 240,
