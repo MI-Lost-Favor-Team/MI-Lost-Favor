@@ -2,7 +2,7 @@
   "parent": "milf:saw_nothing",
   "display": {
     "icon": {
-      "id": "craftingstation:crafting_station",
+      "id": "justenoughcraftingtables:crafting_station",
       "count": 1
     },
     "title": {
@@ -22,7 +22,7 @@
       "conditions": {
         "items": [
           {
-            "items": "craftingstation:crafting_station"
+            "items": "justenoughcraftingtables:crafting_station"
           }
         ]
       }
