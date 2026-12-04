@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_ii.alakarkinos_charm.desc>"
   ],
   "icon": "ars_nouveau:alakarkinos_charm",
-  "x": 140.5,
-  "y": 27.6,
+  "x": 141,
+  "y": 27.5,
   "deps": {
     "all": [
       "magic_step_ii/enchanting_apparatus"

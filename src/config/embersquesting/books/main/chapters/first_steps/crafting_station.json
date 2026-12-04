@@ -3,7 +3,7 @@
   "description": [
     "<lang key=milf.quest.first_steps.crafting_station.desc>"
   ],
-  "icon": "craftingstation:crafting_station",
+  "icon": "justenoughcraftingtables:crafting_station",
   "x": 19.5,
   "y": 4.5,
   "deps": {
@@ -13,7 +13,7 @@
   },
   "tasks": [
     {
-      "item": "craftingstation:crafting_station",
+      "item": "justenoughcraftingtables:crafting_station",
       "type": "item"
     }
   ],
