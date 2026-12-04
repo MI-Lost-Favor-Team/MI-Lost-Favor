@@ -304,6 +304,10 @@ const eqObtainable = [
     'enigmaticlegacyplus:enigmatic_eye',
     'enigmaticlegacyplus:hell_blade_charm',
     'enigmaticlegacyplus:redemption_ring',
+    'enigmaticlegacyplus:the_necklace',
+    'enigmaticlegacyplus:earth_necklace',
+    'enigmaticlegacyplus:pure_necklace',
+    'enigmaticlegacyplus:twist_necklace',
 
     // immersivepetroleum
     'immersivepetroleum:coker_unit',
