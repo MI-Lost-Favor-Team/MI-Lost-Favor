@@ -166,6 +166,15 @@ function miMachineRecipe(event, args){
             "fill": args.open_water_condition.fill || 0.5
         })
     }
+    if (args.nearby_entity_condition) {
+        recipe.process_conditions.push({
+            "type": "mi_tweaks:nearby_entity",
+            "relative": args.nearby_entity_condition.relative || "all",
+            "range": args.nearby_entity_condition.range || 4,
+            "entity": args.nearby_entity_condition.entity,
+            "count": args.nearby_entity_condition.count || 1
+        })
+    }
     if (args.custom_condition) {
         recipe.process_conditions.push({
             type: "modern_industrialization:custom",

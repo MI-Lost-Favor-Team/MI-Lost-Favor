@@ -36,6 +36,16 @@ const customEnchantingApparatusCraft = (event, args) => {
     }
 };
 
+const customAlakarkinosConversion = (event, args) => {
+    const recipe = event.custom({
+        "type": "ars_nouveau:alakarkinos_conversion",
+        "input": args.input,
+        "table": args.table,
+        "weight": args.weight || 10
+    });
+    args.id && recipe.id(args.id);
+};
+
 
 
 ServerEvents.recipes(event => {
@@ -83,6 +93,172 @@ ServerEvents.recipes(event => {
         output: "ars_nouveau:source_gem_block",
         source: 2000
     })
+
+    customAlakarkinosConversion(event, {
+        input: "milf:gem_composite",
+        table: "milf:archaeology/magic",
+        id: "milf:alakarkinos/magic"
+    })
+    customAlakarkinosConversion(event, {
+        input: "milf:smoldering_gem_composite",
+        table: "milf:archaeology/magic_smoldering",
+        id: "milf:alakarkinos/magic_smoldering"
+    })
+    customAlakarkinosConversion(event, {
+        input: "milf:chthonic_gem_composite",
+        table: "milf:archaeology/magic_chthonic",
+        id: "milf:alakarkinos/magic_chthonic"
+    })
+    customAlakarkinosConversion(event, {
+        input: "milf:brilliant_gem_composite",
+        table: "milf:archaeology/magic_brilliant",
+        id: "milf:alakarkinos/magic_brilliant"
+    })
+    customAlakarkinosConversion(event, {
+        input: "milf:vitreous_gem_composite",
+        table: "milf:archaeology/magic_vitreous",
+        id: "milf:alakarkinos/magic_vitreous"
+    })
+    customAlakarkinosConversion(event, {
+        input: "milf:tidal_gem_composite",
+        table: "milf:archaeology/magic_tidal",
+        id: "milf:alakarkinos/magic_tidal"
+    })
+
+    spiritInfusion(event, {
+        input: { item: "milf:gem_composite", count: 4 },
+        result: { id: "milf:smoldering_gem_composite", count: 4 },
+        extraInputs: [],
+        spirits: [{ type: "malum:infernal", count: 2 }]
+    })
+    spiritInfusion(event, {
+        input: { item: "milf:gem_composite", count: 4 },
+        result: { id: "milf:chthonic_gem_composite", count: 4 },
+        extraInputs: [],
+        spirits: [{ type: "malum:earthen", count: 2 }]
+    })
+    spiritInfusion(event, {
+        input: { item: "milf:gem_composite", count: 4 },
+        result: { id: "milf:brilliant_gem_composite", count: 4 },
+        extraInputs: [],
+        spirits: [{ type: "malum:arcane", count: 2 }]
+    })
+    spiritInfusion(event, {
+        input: { item: "milf:gem_composite", count: 4 },
+        result: { id: "milf:tidal_gem_composite", count: 4 },
+        extraInputs: [],
+        spirits: [{ type: "malum:aqueous", count: 2 }]
+    })
+
+    const crabNearby = { entity: "ars_nouveau:alakarkinos", relative: "all", range: 8, count: 1 }
+
+    miMachineRecipe(event, {
+        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        inputItems: [
+            [{ item: "milf:smoldering_gem_composite" }, 1]
+        ],
+        inputFluids: [
+            [{ fluid: "milf:ethereal_source" }, 250]
+        ],
+        outputItems: [
+            [{ item: "malum:blazing_quartz" }, 1, 0.6],
+            [{ item: "malum:blazing_quartz" }, 1, 0.15],
+            [{ item: "minecraft:ghast_tear" }, 1, 0.2],
+            [{ item: "spectrum:shimmerstone_gem" }, 1, 0.2],
+            [{ item: "malum:tainted_rock" }, 1, 0.3]
+        ],
+        nearby_entity_condition: crabNearby
+    })
+
+    miMachineRecipe(event, {
+        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        inputItems: [
+            [{ item: "milf:chthonic_gem_composite" }, 1]
+        ],
+        inputFluids: [
+            [{ fluid: "milf:ethereal_source" }, 250]
+        ],
+        outputItems: [
+            [{ item: "malum:cthonic_gold" }, 1, 0.5],
+            [{ item: "malum:cthonic_gold_fragment" }, 2, 0.4],
+            [{ item: "spectrum:onyx_powder" }, 1, 0.25],
+            [{ item: "malum:twisted_rock" }, 1, 0.3]
+        ],
+        nearby_entity_condition: crabNearby
+    })
+
+    miMachineRecipe(event, {
+        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        inputItems: [
+            [{ item: "milf:brilliant_gem_composite" }, 1]
+        ],
+        inputFluids: [
+            [{ fluid: "milf:ethereal_source" }, 250]
+        ],
+        outputItems: [
+            [{ item: "malum:raw_brilliance" }, 1, 0.6],
+            [{ item: "malum:raw_brilliance" }, 1, 0.15],
+            [{ item: "eidolon_repraised:soul_shard" }, 1, 0.3],
+            [{ item: "spectrum:shimmerstone_gem" }, 1, 0.15],
+            [{ item: "malum:tainted_rock" }, 1, 0.3]
+        ],
+        nearby_entity_condition: crabNearby
+    })
+
+    miMachineRecipe(event, {
+        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        inputItems: [
+            [{ item: "milf:vitreous_gem_composite" }, 1]
+        ],
+        inputFluids: [
+            [{ fluid: "milf:ethereal_source" }, 250]
+        ],
+        outputItems: [
+            [{ item: "thaumaturge:amber" }, 1, 0.6],
+            [{ item: "thaumaturge:amber" }, 1, 0.15],
+            [{ item: "thaumaturge:nugget_quicksilver" }, 3, 0.35],
+            [{ item: "thaumaturge:nugget_quartz" }, 2, 0.25],
+            [{ item: "thaumaturge:stone_porous" }, 1, 0.3]
+        ],
+        nearby_entity_condition: crabNearby
+    })
+
+    miMachineRecipe(event, {
+        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        inputItems: [
+            [{ item: "milf:tidal_gem_composite" }, 1]
+        ],
+        inputFluids: [
+            [{ fluid: "milf:ethereal_source" }, 250]
+        ],
+        outputItems: [
+            [{ item: "spectrum:raw_azurite" }, 1, 0.6],
+            [{ item: "spectrum:raw_azurite" }, 1, 0.15],
+            [{ item: "spectrum:raw_malachite" }, 1, 0.3],
+            [{ item: "spectrum:shimmerstone_gem" }, 1, 0.15],
+            [{ item: "minecraft:prismarine_crystals" }, 2, 0.25],
+            [{ item: "minecraft:nautilus_shell" }, 1, 0.05]
+        ],
+        nearby_entity_condition: crabNearby
+    })
+
+    spiritInfusion(event, {
+        input: { item: "malum:block_of_cthonic_gold", count: 1 },
+        extraInputs: [
+            { item: "ars_nouveau:sourcestone", count: 8 },
+            { item: "malum:malignant_lead", count: 32 },
+            { item: "malum:mnemonic_fragment", count: 32 },
+            { item: "malum:hallowed_gold_ingot", count: 2 },
+        ],
+        spirits: [
+            { type: "malum:earthen", count: 16 },
+            { type: "malum:aqueous", count: 8 },
+            { type: "malum:arcane", count: 8 },
+        ],
+        result: { id: "mi_tweaks:sifting_sanctum", count: 1 },
+    })
+
+    
     
     //remove all glyphs recipes 
     Ingredient.of('#milf:glyphs').itemIds.forEach(glyph => {

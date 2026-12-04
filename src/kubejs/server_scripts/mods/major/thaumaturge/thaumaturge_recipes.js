@@ -211,6 +211,14 @@ ServerEvents.recipes(event => {
     })
 
     customThaumCrucible(event, {
+        catalyst: 'milf:gem_composite',
+        aspects: { vitreus: 4, ordo: 2 },
+        research: 'thaumaturge:base_alchemy',
+        result: 'milf:vitreous_gem_composite',
+        id: 'milf:crucible/vitreous_gem_composite'
+    })
+
+    customThaumCrucible(event, {
         catalyst: 'supplementaries:soap',
         aspects: { cognitio: 75, alienis: 50, ordo: 75, victus: 50 },
         research: 'thaumaturge:sane_soap',
