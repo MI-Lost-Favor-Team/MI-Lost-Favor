@@ -177,6 +177,7 @@ const eqObtainable = [
     'ars_elemental:necrotic_focus',
     'ars_elemental:siren_familiar',
     'ars_elemental:water_focus',
+    'ars_elemental:wraith_familiar',
 
     // ars_nouveau
     'ars_nouveau:amulet_of_mana_boost',

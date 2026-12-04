@@ -1,0 +1,19 @@
+{
+  "title": "<lang key=milf.quest.magic_step_i.arcane_plinth.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.arcane_plinth.desc>"
+  ],
+  "x": 45,
+  "y": 20,
+  "deps": {
+    "all": [
+      "magic_step_i/imbuement_chamber"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sauce:arcane_plinth",
+      "type": "item"
+    }
+  ]
+}
