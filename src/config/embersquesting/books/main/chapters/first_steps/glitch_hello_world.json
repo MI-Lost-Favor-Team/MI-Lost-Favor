@@ -1,7 +1,21 @@
 {
   "title": "<lang key=milf.quest.first_steps.glitch_hello_world.title>",
   "description": [
-    "<lang key=milf.quest.first_steps.glitch_hello_world.desc>"
+    "<lang key=milf.quest.first_steps.glitch_hello_world.desc>",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "<lang key=milf.quest.first_steps.glitch_hello_world.button>",
+          "icon": "milf:holy_book_of_color",
+          "click": {
+            "action": "open_chapter",
+            "value": "basic_information"
+          }
+        }
+      ]
+    }
   ],
   "icon": "minecraft:textures/gui/sprites/icon/checkmark.png",
   "x": -0.5,

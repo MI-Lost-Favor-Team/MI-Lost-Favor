@@ -17,6 +17,7 @@
       "type": "item"
     }
   ],
+  "effect": "shader(embersquesting:enchant, U_Color=#1e34d3)",
   "shape": "star",
-  "size": 1.75
+  "size": 2.75
 }

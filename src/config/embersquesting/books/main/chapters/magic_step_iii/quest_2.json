@@ -1,0 +1,21 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.quest_2.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.quest_2.desc>"
+  ],
+  "x": 19.5,
+  "y": -3.5,
+  "deps": {
+    "all": [
+      "magic_step_iii/q10400ec9fefec45f"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "milf:weeping_well_placer",
+      "type": "item"
+    }
+  ],
+  "effect": "shader(embersquesting:vortex)",
+  "shape": "circle"
+}

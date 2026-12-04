@@ -1,0 +1,21 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.quest_2.desc>"
+  ],
+  "icon": "ars_nouveau:ritual_containment",
+  "x": 126.5,
+  "y": 34,
+  "deps": {
+    "all": [
+      "magic_step_ii/drygm"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ars_nouveau:ritual_containment",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

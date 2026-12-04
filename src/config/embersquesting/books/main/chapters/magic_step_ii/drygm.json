@@ -1,0 +1,30 @@
+{
+  "title": "<lang key=item.ars_nouveau.drygmy_charm>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.drygm.desc>"
+  ],
+  "icon": "ars_nouveau:drygmy_charm",
+  "x": 130.75,
+  "y": 34.0,
+  "aliases": [
+    "magic_step_ii/quest"
+  ],
+  "deps": {
+    "all": [
+      "magic_step_ii/enchanting_apparatus"
+    ]
+  },
+  "tasks": [
+    {
+      "optional": true,
+      "entity": "ars_nouveau:drygmy",
+      "type": "observe"
+    },
+    {
+      "item": "ars_nouveau:drygmy_charm",
+      "type": "item"
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25
+}

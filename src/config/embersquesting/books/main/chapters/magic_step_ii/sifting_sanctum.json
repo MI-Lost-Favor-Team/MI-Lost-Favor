@@ -1,0 +1,89 @@
+{
+  "title": "<lang key=block.mi_tweaks.sifting_sanctum>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.sifting_sanctum.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "AAAAA",
+          "AbbbA",
+          "AbbbA",
+          "AbbbA",
+          "AASAA"
+        ],
+        [
+          "ABBBA",
+          "B   B",
+          "B   B",
+          "B   B",
+          "ABBBA"
+        ],
+        [
+          "ABBBA",
+          "B   B",
+          "B   B",
+          "B   B",
+          "ABBBA"
+        ],
+        [
+          "ABBBA",
+          "B   B",
+          "B   B",
+          "B   B",
+          "ABBBA"
+        ],
+        [
+          "AAAAA",
+          "ACCCA",
+          "ACcCA",
+          "ACCCA",
+          "AAAAA"
+        ]
+      ],
+      "key": {
+        "A": "ars_nouveau:sourcestone",
+        "B": "#milf:spirited_glass",
+        "b": "chipped:tiny_brick_bordered_sandstone",
+        "C": "#ars_nouveau:purple_bricks",
+        "c": "malum:block_of_brilliance",
+        "S": "mi_tweaks:sifting_sanctum"
+      },
+      "type": "scene",
+      "entities": [
+        {
+          "entity": "ars_nouveau:alakarkinos",
+          "pos": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "yaw": 0.0,
+          "pose": "idle"
+        }
+      ]
+    },
+    "<lang key=milf.quest.magic_step_ii.sifting_sanctum.desc2>"
+  ],
+  "icon": "mi_tweaks:sifting_sanctum",
+  "x": 146.3,
+  "y": 29.4,
+  "deps": {
+    "all": [
+      "magic_step_ii/gem_composite"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "mi_tweaks:sifting_sanctum",
+      "type": "item"
+    },
+    {
+      "block": "mi_tweaks:sifting_sanctum",
+      "type": "observe"
+    }
+  ],
+  "complete": "any",
+  "shape": "rsquare",
+  "size": 1.25
+}

@@ -1,0 +1,22 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.warp_scroll.desc>"
+  ],
+  "x": 47,
+  "y": 20,
+  "deps": {
+    "all": [
+      "magic_step_i/source_gem"
+    ]
+  },
+  "aliases": [
+    "magic_step_i/quest"
+  ],
+  "tasks": [
+    {
+      "item": "ars_nouveau:warp_scroll",
+      "type": "item"
+    }
+  ]
+}
