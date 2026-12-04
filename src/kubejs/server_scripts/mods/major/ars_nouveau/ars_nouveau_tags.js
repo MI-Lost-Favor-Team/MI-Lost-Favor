@@ -292,8 +292,60 @@ ServerEvents.tags('item', event => {
 })
 
 ServerEvents.tags("entity_type", event => {
-    event.add("ars_nouveau:drygmy_blacklist", "#c:bosses")
-    event.add("ars_nouveau:jar_blacklist", "#c:bosses")
+    const jarBlacklist = [
+        '#c:bosses',
+        'minecraft:wither',
+        'minecraft:ender_dragon',
+        'minecraft:warden',
+        'minecraft:elder_guardian',
+        'cataclysm:the_harbinger',
+        'cataclysm:ancient_remnant',
+        'cataclysm:ignis',
+        'cataclysm:netherite_monstrosity',
+        'cataclysm:maledictus',
+        'cataclysm:ender_guardian',
+        'cataclysm:the_leviathan',
+        'cataclysm:scylla',
+        'cataclysm:amethyst_crab',
+        'fdbosses:malkuth',
+        'fdbosses:chesed',
+        'fdbosses:geburah',
+        'ars_nouveau:wilden_boss',
+        'legendary_monsters:ancient_guardian',
+        'legendary_monsters:dune_sentinel',
+        'legendary_monsters:overgrown_colossus',
+        'legendary_monsters:frostbitten_golem',
+        'legendary_monsters:warped_fungussus',
+        'legendary_monsters:skeletosaurus',
+        'legendary_monsters:lava_eater',
+        'legendary_monsters:withered_abomination',
+        'legendary_monsters:cloud_golem',
+        'legendary_monsters:shulker_mimic',
+        'legendary_monsters:endersent',
+        'legendary_monsters:annihilation_pursuer',
+        'legendary_monsters:the_obliterator',
+        'legendary_monsters:posessed_paladin',
+        'netherman:azazel',
+        'netherman:azazel_human',
+        'mowziesmobs:umvuthi',
+        'mowziesmobs:ferrous_wroughtnaut',
+        'mowziesmobs:frostmaw',
+        'mowziesmobs:sculptor',
+        'mythsandlegends:black_charro',
+        'mythsandlegends:cogwork_construct',
+        'mythsandlegends:warborn_aegis',
+        'thaumaturge:eldritch_warden',
+        'thaumaturge:eldritch_hierophant',
+        'thaumaturge:eldritch_golem',
+        'thaumaturge:cultist_leader',
+        'thaumaturge:taintacle_giant',
+        'neovitae:daemonium_doloris',
+        'spectrum:monstrosity',
+        'goblintraders:goblin_trader',
+        'goblintraders:vein_goblin_trader'
+    ]
+    event.add("ars_nouveau:drygmy_blacklist", jarBlacklist)
+    event.add("ars_nouveau:jar_blacklist", jarBlacklist)
 })
 
 
