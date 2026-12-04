@@ -249,4 +249,21 @@ ServerEvents.recipes(event => {
         removeRecipe: true
     });
 
+    miMachineRecipe(event, {energy:1, time:200, machine:"modern_industrialization:multiblock_packer_3000_safety_regulations_edition",
+        inputItems:[
+            [{item:"malum:twisted_rock_bricks"}, 512],
+            [{item:"malum:tainted_rock_tiles"}, 256],
+            [{item:"malum:aqueous_spirit"}, 16],
+            [{item:"malum:wicked_spirit"}, 16],
+            [{item:"malum:eldritch_spirit"}, 8],
+            [{item:"malum:umbral_spirit"}, 1],
+            [{item:"malum:malignant_pewter_plating"}, 8],
+            [{item:"modern_industrialization:oblivion_alloy_ingot"}, 16],
+            [{item:"malum:fused_consciousness"}, 1],
+        ],
+        outputItems:[
+            [{item:"milf:weeping_well_placer"}]
+        ]
+    })
+
 })
