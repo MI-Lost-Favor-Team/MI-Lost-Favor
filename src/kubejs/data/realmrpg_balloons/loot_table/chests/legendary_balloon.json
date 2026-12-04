@@ -130,6 +130,31 @@
       "rolls": 1,
       "entries": [
         {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.25
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "milf:artifacts",
+          "expand": true
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
           "type": "minecraft:empty",
           "weight": 4
         },
@@ -137,7 +162,15 @@
           "type": "minecraft:item",
           "name": "clavis:lock_pick",
           "weight": 6,
-          "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }]
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
         }
       ]
     },
@@ -148,19 +181,43 @@
           "type": "minecraft:item",
           "name": "devices:bronze_coin",
           "weight": 1,
-          "functions": [{ "function": "minecraft:set_count", "count": { "min": 5, "max": 50 } }]
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 5,
+                "max": 50
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:item",
           "name": "devices:silver_coin",
           "weight": 4,
-          "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 75 } }]
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 8,
+                "max": 75
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:item",
           "name": "devices:gold_coin",
           "weight": 5,
-          "functions": [{ "function": "minecraft:set_count", "count": { "min": 5, "max": 50 } }]
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 5,
+                "max": 50
+              }
+            }
+          ]
         }
       ]
     }

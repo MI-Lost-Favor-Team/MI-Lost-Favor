@@ -6,31 +6,27 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:carrot",
+          "name": "hexerei:mandrake_root",
           "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:potato",
+          "name": "hexerei:belladonna_flowers",
           "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:mugwort_leaves",
+          "weight": 1,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:yellow_dock_leaves",
+          "weight": 1,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }]
         }
       ]
     },
@@ -38,51 +34,34 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:apple",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:egg",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 4,
-                "max": 8
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 6
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:feather",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
+          "name": "hexerei:mandrake_plant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:belladonna_plant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:mugwort_bush",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:yellow_dock_bush",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "hexerei:sage_seed",
+          "weight": 2,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }]
         }
       ]
     },
