@@ -413,7 +413,7 @@ ServerEvents.recipes(event => {
             "r r"
         ],
         key: {
-            s: { item: "justenoughcraftingtables:crafting_station" },
+            s: { item: "craftingstation:crafting_station" },
             r: { item: "modern_industrialization:iron_rod" },
             S: { tag: "immersiveengineering:treated_wood_slab" },
             B: { item: "immersiveengineering:wooden_barrel" },

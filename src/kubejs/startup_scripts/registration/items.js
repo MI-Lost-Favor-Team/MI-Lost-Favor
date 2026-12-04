@@ -141,7 +141,7 @@ createNewItem('grappling_gun', {
 
 createNewItem('zipped_zipline', { stackSize: 19, lang: { "ru_ru": "Свёрнутый зиплайн" } })
 
-createNewItem('mi_upgrader', { stackSize: 1, lang: { "en_us": "MI Upgrader", "ru_ru": "Улучшатель MI" } })
+//createNewItem('mi_upgrader', { stackSize: 1, lang: { "en_us": "MI Upgrader", "ru_ru": "Улучшатель MI" } })
 createNewItem('mi_replacer', { stackSize: 1, lang: { "en_us": "MI Replacer En Masse", "ru_ru": "Массовый заменитель MI" } })
 
 createNewItem('pet_rock_on_a_leash', { stackSize: 1, maxDamage:25, lang: { "en_us": "Pet Rock on a Leash", "ru_ru": "Питомец Камень на Поводке" } })

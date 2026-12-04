@@ -8,109 +8,128 @@ ServerEvents.tags('block', event => {
     }
 })
 
-BlockEvents.rightClicked(Object.keys(MI_UPGRADES), event => {
-    if(event.getHand()=="OFF_HAND") event.cancel()
-    let {player, block} = event
-    if (player.mainHandItem.id != "milf:mi_upgrader") return
+// BlockEvents.rightClicked(Object.keys(MI_UPGRADES), event => {
+//     if(event.getHand()=="OFF_HAND") event.cancel()
+//     let {player, block} = event
+//     if (player.mainHandItem.id != "milf:mi_upgrader") return
 
-    let blockEntity = block.getEntity()
-    let requiredMaterials = MI_UPGRADES[block.getId()].upgradeMaterials
+//     let blockEntity = block.getEntity()
+//     let requiredMaterials = MI_UPGRADES[block.getId()].upgradeMaterials
     
-    let { isEnough, missingItems } = checkAndRemoveItems(player, requiredMaterials)
+//     let { isEnough, missingItems } = checkAndRemoveItems(player, requiredMaterials)
 
-    //let isEnough = true
-    // let missingItems = []
-    // for (let entry of requiredMaterials) {
-    //     let { id, count } = entry
+//     //let isEnough = true
+//     // let missingItems = []
+//     // for (let entry of requiredMaterials) {
+//     //     let { id, count } = entry
 
-    //     let item = Item.of(id)
+//     //     let item = Item.of(id)
 
-    //     let playerCount = player.getInventory().count(item)
+//     //     let playerCount = player.getInventory().count(item)
 
-    //     if (playerCount < count) {
-    //         enough = false
-    //         missingItems.push(id)
+//     //     if (playerCount < count) {
+//     //         enough = false
+//     //         missingItems.push(id)
 
-    //     }
+//     //     }
 
-    // }
+//     // }
 
-    if(isEnough || event.player.creative){
-        // if(!event.player.creative){
+//     if(isEnough || event.player.creative){
+//         // if(!event.player.creative){
 
-        //     for (let entry of requiredMaterials) {
-        //         let { id, count } = entry
+//         //     for (let entry of requiredMaterials) {
+//         //         let { id, count } = entry
 
-        //         let item = Item.of(id)
+//         //         let item = Item.of(id)
 
-        //         let playerCount = player.getInventory().clearOrCountMatchingItems(
-        //             stack => stack.is(item),
-        //             count,
-        //             player.inventoryMenu.getCraftSlots()
-        //         )
+//         //         let playerCount = player.getInventory().clearOrCountMatchingItems(
+//         //             stack => stack.is(item),
+//         //             count,
+//         //             player.inventoryMenu.getCraftSlots()
+//         //         )
 
-        //     }
+//         //     }
 
-        //     player.containerMenu.broadcastChanges()
+//         //     player.containerMenu.broadcastChanges()
 
-        // }
+//         // }
 
-        particleFrame(PARTICLES.dispersed, block.getPos(), {x:1, y:1, z:1}, event)
+//         particleFrame(PARTICLES.dispersed, block.getPos(), {x:1, y:1, z:1}, event)
         
-        let entityData = block.getEntityData().copy()
-        let newBlock = Block.withProperties(MI_UPGRADES[block.getId()].upgradesTo, block.getProperties())
-        let level = event.getLevel()
-        let blockPos = block.getPos()
+//         let entityData = block.getEntityData().copy()
+//         let newBlock = Block.withProperties(MI_UPGRADES[block.getId()].upgradesTo, block.getProperties())
+//         let level = event.getLevel()
+//         let blockPos = block.getPos()
         
-        level.removeBlockEntity(blockPos)
-        level.setBlockAndUpdate(blockPos, newBlock)
-        let newEntityData = level.getBlock(blockPos).getEntityData()
-        //console.log(newEntityData);
+//         level.removeBlockEntity(blockPos)
+//         level.setBlockAndUpdate(blockPos, newBlock)
+//         let newEntityData = level.getBlock(blockPos).getEntityData()
+//         //console.log(newEntityData);
         
-        if (newEntityData.contains("fluids") && entityData.contains("fluids")){
-            let newFluidsList = newEntityData.get("fluids")
-            let oldFluidsList = entityData.get("fluids")
+//         if (newEntityData.contains("fluids") && entityData.contains("fluids")){
+//             let newFluidsList = newEntityData.get("fluids")
+//             let oldFluidsList = entityData.get("fluids")
 
-            for (let i = 0; i < newFluidsList.size(); i++) {
-                let newFluidEntry = newFluidsList.getCompound(i)
-                let oldFluidEntry = oldFluidsList.getCompound(i)
-                // console.log(newFluidEntry, oldFluidEntry);
+//             for (let i = 0; i < newFluidsList.size(); i++) {
+//                 let newFluidEntry = newFluidsList.getCompound(i)
+//                 let oldFluidEntry = oldFluidsList.getCompound(i)
+//                 // console.log(newFluidEntry, oldFluidEntry);
 
-                oldFluidEntry.putLong("capacity", newFluidEntry.getLong("capacity"))
-            }
+//                 oldFluidEntry.putLong("capacity", newFluidEntry.getLong("capacity"))
+//             }
             
-            //entityData.putLong(newEntityData.getLong("capacity"))
-        }
-        level.getBlock(blockPos).setEntityData(entityData) 
+//             //entityData.putLong(newEntityData.getLong("capacity"))
+//         }
+//         level.getBlock(blockPos).setEntityData(entityData) 
 
-        milfPlaySound(event, "immersive_machinery:hatch_open", { pos: blockPos })
+//         milfPlaySound(event, "immersive_machinery:hatch_open", { pos: blockPos })
 
-        blockEntity.setChanged();
-        blockEntity.sync();
-    } else {
+//         blockEntity.setChanged();
+//         blockEntity.sync();
+//     } else {
         
-        let ticksOffset = 0
+//         let ticksOffset = 0
 
-        missingItems.forEach(id => {
-            let missingItemsComponent = Component.translatable("milf.mi_upgrade_notification_1")
-            missingItemsComponent.append(Component.translatable(Item.getItem(id).getDescriptionId()))
-            missingItemsComponent.append(Component.translatable("milf.mi_upgrade_notification_2"))
-            event.server.scheduleInTicks(ticksOffset, callback => {
-                sendImmersiveMessage(missingItemsComponent, player, DEFAULT_WARN_NOTIFICATION_STYLE, event.server)
-            })
+//         missingItems.forEach(id => {
+//             let missingItemsComponent = Component.translatable("milf.mi_upgrade_notification_1")
+//             missingItemsComponent.append(Component.translatable(Item.getItem(id).getDescriptionId()))
+//             missingItemsComponent.append(Component.translatable("milf.mi_upgrade_notification_2"))
+//             event.server.scheduleInTicks(ticksOffset, callback => {
+//                 sendImmersiveMessage(missingItemsComponent, player, DEFAULT_WARN_NOTIFICATION_STYLE, event.server)
+//             })
             
-            ticksOffset+=5
-        })
+//             ticksOffset+=5
+//         })
 
         
-        // sendImmersiveMessage(Component.translatable("milf.mi_upgrade_notification_1")
-        // .append(Component.translatable(Item.getItem(MI_UPGRADES[block.getId()].upgradeMaterials).getDescriptionId()))
-        // .append(Component.translatable("milf.mi_upgrade_notification_2")), 
-        //         event.getPlayer(), DEFAULT_WARN_NOTIFICATION_STYLE, event.server)
+//         // sendImmersiveMessage(Component.translatable("milf.mi_upgrade_notification_1")
+//         // .append(Component.translatable(Item.getItem(MI_UPGRADES[block.getId()].upgradeMaterials).getDescriptionId()))
+//         // .append(Component.translatable("milf.mi_upgrade_notification_2")), 
+//         //         event.getPlayer(), DEFAULT_WARN_NOTIFICATION_STYLE, event.server)
+//     }
+//     event.cancel()
+    
+// })
+
+function milfMiUpgraderRecipe(event, args){
+    let inputs = []
+
+    args.inputItems && args.inputItems.forEach(item => { inputs.push(Object.assign({}, item[0], { count: item[1] || 1 })) })
+
+
+    let recipe = {
+        type: "milf:mi_upgrader",
+        upgrade_materials: inputs,
+        input_block: args.input_block,
+        output_block: args.output_block
     }
-    event.cancel()
-    
-})
+    if (!args.compatOff) {
+
+    }
+    if (args.removeRecipe) { event.remove({ output: args.outputItems[0][0].id }) }
+    event.custom(recipe)
+}
 
 ServerEvents.recipes(event => {
 
@@ -149,6 +168,12 @@ ServerEvents.recipes(event => {
             default:
                 break;
         }
+
+        milfMiUpgraderRecipe(event, {
+            inputItems: upgradeData.upgradeMaterials.map(({ id, count }) => [{ item: id }, count]),
+            input_block: { item: blockToUpgrade },
+            output_block: { id: upgradeData.upgradesTo , count: 1},
+        })
 
     }
 
