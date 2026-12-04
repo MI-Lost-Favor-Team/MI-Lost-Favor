@@ -10281,7 +10281,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milf_additions-0.2.0.jar",
+                    "file_name": "milf_additions-0.2.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10289,18 +10289,18 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10031/145/milf_additions-0.2.0.jar",
-                    "id": "10031145",
+                    "url": "https://edge.forgecdn.net/files/10033/79/milf_additions-0.2.1.jar",
+                    "id": "10033079",
                     "parent_id": "1707799",
                     "hashes": {
-                        "sha1": "1a8e92806502a4705d3ba675fe60f187e73a17ed",
-                        "md5": "a7cc1c3574751ae1a590298cff4b277f"
+                        "sha1": "7f1065a21ff775c5d21f9559756e14bf388fbb4a",
+                        "md5": "bbbdfb774fbe8b93844b6df068caff95"
                     },
                     "required_dependencies": [
                         "405388"
                     ],
-                    "size": 1040902,
-                    "date_published": "2026-12-04T09:58:36.030Z"
+                    "size": 1041239,
+                    "date_published": "2026-12-04T12:44:27.560Z"
                 }
             ]
         },
