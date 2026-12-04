@@ -1,0 +1,22 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.when_dungeons_arise.earth_necklace.desc>"
+  ],
+  "icon": "enigmaticlegacyplus:earth_necklace",
+  "x": 40.5,
+  "y": 9,
+  "deps": {
+    "all": [
+      "when_dungeons_arise/the_necklace",
+      "when_dungeons_arise/earth_heart"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "enigmaticlegacyplus:earth_necklace",
+      "type": "item"
+    }
+  ],
+  "shape": "diamond"
+}

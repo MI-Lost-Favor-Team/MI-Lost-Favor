@@ -1,0 +1,21 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.when_dungeons_arise.overgrowth.desc>"
+  ],
+  "icon": "enigmaticlegacyplus:overgrowth",
+  "x": 36.5,
+  "y": 37,
+  "deps": {
+    "all": [
+      "when_dungeons_arise/revival_leaf"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "enigmaticlegacyplus:overgrowth",
+      "type": "item"
+    }
+  ],
+  "shape": "diamond"
+}

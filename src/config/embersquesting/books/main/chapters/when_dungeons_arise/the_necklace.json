@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.when_dungeons_arise.the_necklace.desc>"
+  ],
+  "icon": "enigmaticlegacyplus:the_necklace",
+  "x": 39.5,
+  "y": 10,
+  "tasks": [
+    {
+      "item": "enigmaticlegacyplus:the_necklace",
+      "type": "item"
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25
+}
