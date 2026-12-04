@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.slime_sling.desc>"
   ],
   "icon": "usefulslime:slime_sling",
-  "x": 45.01,
-  "y": 19.7,
+  "x": 44.5,
+  "y": 23,
   "deps": {
     "all": [
       "magic_step_i/imbuement_chamber"

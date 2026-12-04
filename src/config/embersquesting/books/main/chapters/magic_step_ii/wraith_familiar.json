@@ -1,0 +1,20 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.wraith_familiar.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.wraith_familiar.desc>"
+  ],
+  "x": 123.57,
+  "y": 27.97,
+  "deps": {
+    "all": [
+      "magic_step_ii/ritual_binding"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ars_elemental:wraith_familiar",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

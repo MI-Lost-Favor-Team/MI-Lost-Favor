@@ -1,0 +1,20 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.soul_brazier.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.soul_brazier.desc>"
+  ],
+  "x": 147.52,
+  "y": 27.87,
+  "deps": {
+    "all": [
+      "magic_step_ii/wraith_charm"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ars_elemental:soul_brazier",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

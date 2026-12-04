@@ -791,6 +791,17 @@ ServerEvents.recipes(event => {
     });
 
     spiritInfusion(event, {
+        input: { item: "eidolon_repraised:soul_shard", count: 1 },
+        extraInputs: [
+            { item: "malum:refined_soulstone", count: 2 },
+        ],
+        spirits: [
+            { type: "malum:wicked", count: 4 },
+        ],
+        result: { id: "ars_elemental:wraith_shards", count: 1 },
+    });
+
+    spiritInfusion(event, {
         input: { item: "ars_additions:lost_codex_entry", count: 1 },
         extraInputs: [
             { item: "ars_nouveau:magebloom_fiber", count: 8 },
