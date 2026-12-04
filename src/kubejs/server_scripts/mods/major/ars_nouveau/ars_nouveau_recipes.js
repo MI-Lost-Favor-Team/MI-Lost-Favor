@@ -80,8 +80,6 @@ ServerEvents.recipes(event => {
         "ars_additions:source_spawner",
         "ars_nouveau:stable_warp_scroll",
         "ars_controle:scroll_holder",
-        "ars_nouveau:warp_scroll",
-        "ars_nouveau:ritual_containment",
     ]})
     customImbuementCraft(event, {
         input: { "item": "milf:mixed_gem_powder" },
@@ -341,6 +339,29 @@ ServerEvents.recipes(event => {
         },
         advancement: "spectrum:place_pedestal",
         removeRecipe: true
+    });
+
+    event.remove({ id: "ars_nouveau:warp_scroll" });
+    customPedestalCraftShapeless(event, {
+        tier: "basic",
+        time: 200,
+        citrine: 2,
+        topaz: 2,
+        amethyst: 2,
+        experience: 1.0,
+        ingredients: [
+            { item: "eidolon_repraised:parchment" },
+            { item: "embers:ember_shard" },
+            { item: "embers:ember_shard" },
+            { item: "embers:ember_shard" },
+            { item: "embers:ember_shard" },
+            { tag: "c:gems/source" },
+            { tag: "c:gems/source" },
+            { tag: "c:gems/source" },
+            { tag: "c:gems/source" }
+        ],
+        result: { id: "ars_nouveau:warp_scroll", count: 1 },
+        advancement: "spectrum:place_pedestal"
     });
 
     // enchanting_apparatus and imbuement global replacements
