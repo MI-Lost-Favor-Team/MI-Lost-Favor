@@ -12,15 +12,3 @@ function getTeamData(player){
     if (!hasSelf) teamMembers.push(player)
     return { team: team, teamMembers: teamMembers }
 }
-
-function getTeamStoredSet(server, key, team) {
-    let set = new $HashSet()
-    server.persistentData.getList(`${key}.${team.id()}`, 8).forEach(tag => set.add(tag.getAsString()))
-    return set
-}
-
-function putTeamStoredSet(server, key, team, set) {
-    let list = new $ListTag()
-    set.forEach(value => list.add($StringTag.valueOf(value)))
-    server.persistentData.put(`${key}.${team.id()}`, list)
-}
