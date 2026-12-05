@@ -26,5 +26,15 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "team_reward": true,
+      "id": "milf:stage/armor_steel",
+      "label": "New Stuff (‾◡◝)",
+      "icon": "minecraft:diamond_helmet",
+      "type": "custom",
+      "auto": "claim"
+    }
+  ],
   "shape": "diamond"
 }

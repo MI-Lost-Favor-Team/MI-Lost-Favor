@@ -40,6 +40,36 @@ Object.entries({
         }
     ],
 
+    "diamond_tools": [
+        {
+            itemId: [
+
+                'minecraft:diamond_pickaxe',
+                'minecraft:diamond_shovel',
+                'minecraft:diamond_axe',
+                'minecraft:diamond_hoe',
+                'minecraft:diamond_sword',
+                'minecraft:diamond_spear',
+
+            ],
+            replaceWith: "immersiveengineering:seed"
+        }
+    ],
+
+    "diamond_armor": [
+        {
+            itemId: [
+
+                'minecraft:diamond_helmet',
+                'minecraft:diamond_chestplate',
+                'minecraft:diamond_leggings',
+                'minecraft:diamond_boots',
+
+            ],
+            replaceWith: "immersiveengineering:seed"
+        }
+    ],
+
 
 }).forEach(([stageId, itemEntries]) => {
 
