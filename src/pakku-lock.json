@@ -538,7 +538,7 @@
             ]
         },
         {
-            "pakku_id": "MCiSARZcJPejfoHE",
+            "pakku_id": "icBV75a777yUNsSl",
             "type": "MOD",
             "slug": {
                 "curseforge": "amendments"
@@ -552,7 +552,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "amendments-1.21-2.3.4-neoforge.jar",
+                    "file_name": "amendments-1.21-2.3.5-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -560,18 +560,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9967/262/amendments-1.21-2.3.4-neoforge.jar",
-                    "id": "9967262",
+                    "url": "https://edge.forgecdn.net/files/10047/749/amendments-1.21-2.3.5-neoforge.jar",
+                    "id": "10047749",
                     "parent_id": "896746",
                     "hashes": {
-                        "sha1": "480bc8b7bc3c4b2e05b244febaf396d66446beea",
-                        "md5": "949d27f0fba5745b1cf7cd7f4efd575d"
+                        "sha1": "977395998184616a90789bbdf2e5b5ab8c2e0b51",
+                        "md5": "380390b80985d74665627097acd07258"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 1249888,
-                    "date_published": "2026-12-02T12:40:28.020Z"
+                    "size": 1252682,
+                    "date_published": "2026-12-05T00:33:42.247Z"
                 }
             ]
         },
@@ -1368,7 +1368,7 @@
             ]
         },
         {
-            "pakku_id": "AvaZaMq0ULtVIrRm",
+            "pakku_id": "t5eZilAMVybJ5U5u",
             "type": "MOD",
             "slug": {
                 "curseforge": "ars-elemental"
@@ -1382,26 +1382,26 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "ars_elemental-1.21.1-0.7.11.3.jar",
+                    "file_name": "ars_elemental-1.21.1-0.7.12.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9716/535/ars_elemental-1.21.1-0.7.11.3.jar",
-                    "id": "9716535",
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10042/550/ars_elemental-1.21.1-0.7.12.1.jar",
+                    "id": "10042550",
                     "parent_id": "561470",
                     "hashes": {
-                        "sha1": "7757f06e39eb976172e813ff4899411636b4943b",
-                        "md5": "cdae258ac4730cfc32e7f1d18e33f921"
+                        "sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+                        "md5": "be39fcbcf6368a674c4d98b5aca3f03f"
                     },
                     "required_dependencies": [
                         "401955"
                     ],
-                    "size": 2383221,
-                    "date_published": "2026-11-20T14:21:38.467Z"
+                    "size": 2508450,
+                    "date_published": "2026-12-04T19:36:04.937Z"
                 }
             ]
         },
@@ -3448,7 +3448,7 @@
             ]
         },
         {
-            "pakku_id": "8ir2LO9WvDONPQSj",
+            "pakku_id": "miEnnSSiXrwb19Uw",
             "type": "SHADER",
             "slug": {
                 "curseforge": "complementary-reimagined"
@@ -4294,12 +4294,7 @@
             ]
         },
         {
-            "pakku_id": "s2qF69Oa7KSv1F7S",
-            "pakku_links": [
-                "VZsznK0osgE8vUt8",
-                "bYbzbLHZP8wNWzH4",
-                "oJmqZAak5NK32W1y"
-            ],
+            "pakku_id": "jBIljtgzVEubRKLo",
             "type": "MOD",
             "slug": {
                 "curseforge": "dreadful-curses"
@@ -6928,7 +6923,7 @@
             ]
         },
         {
-            "pakku_id": "H31A11r3YC6SAE6i",
+            "pakku_id": "XyglDSzNrQu0yN0X",
             "type": "MOD",
             "slug": {
                 "curseforge": "fusion-connected-textures"
@@ -6942,7 +6937,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+                    "file_name": "fusion-1.3.17-neoforge-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -6951,16 +6946,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9070/353/fusion-1.3.16-neoforge-mc1.21.1.jar",
-                    "id": "9070353",
+                    "url": "https://edge.forgecdn.net/files/10041/117/fusion-1.3.17-neoforge-mc1.21.1.jar",
+                    "id": "10041117",
                     "parent_id": "854949",
                     "hashes": {
-                        "sha1": "c3cd7c2718583aa5a12e8502c6b92e050bad0c19",
-                        "md5": "2aff587e3c876b85e8d525f6f1832a76"
+                        "sha1": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
+                        "md5": "e5576ef54b7f73dcb260aa7e192653fe"
                     },
                     "required_dependencies": [],
-                    "size": 947335,
-                    "date_published": "2026-10-05T15:17:08.537Z"
+                    "size": 949827,
+                    "date_published": "2026-12-04T18:37:27.640Z"
                 }
             ]
         },
@@ -8963,7 +8958,7 @@
             ]
         },
         {
-            "pakku_id": "T9bAhu9ciE5wXSqv",
+            "pakku_id": "KABAQ0x3dclk6JAc",
             "type": "MOD",
             "slug": {
                 "curseforge": "kotlin-for-forge"
@@ -10312,7 +10307,7 @@
             ]
         },
         {
-            "pakku_id": "aE2lOIbJqbhuF4kI",
+            "pakku_id": "QOap0O4QR8kIS1xu",
             "type": "MOD",
             "slug": {
                 "curseforge": "milf-ads"
@@ -10966,7 +10961,7 @@
             ]
         },
         {
-            "pakku_id": "fyadgoYGro5TueiE",
+            "pakku_id": "yBbRKDPYnB6ignec",
             "type": "RESOURCE_PACK",
             "slug": {
                 "curseforge": "modded-omelet"
@@ -10980,7 +10975,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "Modded Omelet [120] [171].zip",
+                    "file_name": "Modded-Omelet-120-172.zip",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10996,16 +10991,16 @@
                         "1.21.11"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8975/129/Modded Omelet [120] [171].zip",
-                    "id": "8975129",
+                    "url": "https://edge.forgecdn.net/files/10053/907/Modded-Omelet-120-172.zip",
+                    "id": "10053907",
                     "parent_id": "1296468",
                     "hashes": {
-                        "sha1": "1d4cff3fb277fb32af11d0b636e168523bdbd2c2",
-                        "md5": "c94c29c72df90382c0981956ac8c8f1f"
+                        "sha1": "bdd26cba62c0218f633d98e483082977a5e77fd5",
+                        "md5": "1fa3f643974d9262291756d163a45734"
                     },
                     "required_dependencies": [],
-                    "size": 3649269,
-                    "date_published": "2026-09-25T20:57:29.313Z"
+                    "size": 5257066,
+                    "date_published": "2026-12-05T10:21:15.483Z"
                 }
             ]
         },
@@ -15181,7 +15176,7 @@
             ]
         },
         {
-            "pakku_id": "AR2tadFH7UAxoonZ",
+            "pakku_id": "xumTx6QWGKD74iTD",
             "type": "MOD",
             "slug": {
                 "curseforge": "starcatcher"
@@ -15197,7 +15192,6 @@
                     "type": "curseforge",
                     "file_name": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
-                        "1.21",
                         "1.21.1"
                     ],
                     "loaders": [
@@ -16001,7 +15995,7 @@
             ]
         },
         {
-            "pakku_id": "VZsznK0osgE8vUt8",
+            "pakku_id": "ukSMoE2fSGUckGZv",
             "type": "MOD",
             "slug": {
                 "curseforge": "tesseract-api-neoforge"
@@ -16015,7 +16009,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "tesseract-api-neoforge-1.12.23-1.21.1.jar",
+                    "file_name": "tesseract-api-neoforge-1.12.24-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16023,16 +16017,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9920/446/tesseract-api-neoforge-1.12.23-1.21.1.jar",
-                    "id": "9920446",
+                    "url": "https://edge.forgecdn.net/files/10052/771/tesseract-api-neoforge-1.12.24-1.21.1.jar",
+                    "id": "10052771",
                     "parent_id": "1067672",
                     "hashes": {
-                        "sha1": "dc507b6889728e5027342a2df7cc64488d3afb75",
-                        "md5": "987eb7908cea59fa36aefb7204f861b5"
+                        "sha1": "11d7b7213b14b3e752b4c28dfa57e297989f5e96",
+                        "md5": "95f0d220def74e135271676602ba0ac3"
                     },
                     "required_dependencies": [],
-                    "size": 774197,
-                    "date_published": "2026-11-29T22:23:09.757Z"
+                    "size": 791007,
+                    "date_published": "2026-12-05T08:55:52.427Z"
                 }
             ]
         },
@@ -16266,10 +16260,7 @@
             ]
         },
         {
-            "pakku_id": "ZA4rGkFxvGo46uNT",
-            "pakku_links": [
-                "TdWVdB9CSwYY42nU"
-            ],
+            "pakku_id": "3G2zwiQ7SlMo7uhH",
             "type": "RESOURCE_PACK",
             "slug": {
                 "curseforge": "translations-for-sodium"
@@ -16299,18 +16290,18 @@
                         "1.21.11"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9864/44/SodiumTranslations.zip",
-                    "id": "9864044",
+                    "url": "https://edge.forgecdn.net/files/10051/695/SodiumTranslations.zip",
+                    "id": "10051695",
                     "parent_id": "867964",
                     "hashes": {
-                        "sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
-                        "md5": "400674d91e067a45140542b04661670a"
+                        "sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
+                        "md5": "12778846436fc38b054090a2234d4478"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 290654,
-                    "date_published": "2026-11-28T07:14:35.300Z"
+                    "size": 290772,
+                    "date_published": "2026-12-05T07:02:54.667Z"
                 }
             ]
         },
