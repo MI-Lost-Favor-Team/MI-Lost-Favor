@@ -1,6 +1,7 @@
 //priority: 701
 
 let $KnowledgeAccess = Java.loadClass('com.leclowndu93150.thaumaturge.api.capability.KnowledgeAccess')
+let $GeasEffectHandler = Java.loadClass('com.sammy.malum.core.handlers.GeasEffectHandler')
 
 let $EnigmaticHandler = Java.loadClass("auviotre.enigmatic.legacy.handlers.EnigmaticHandler")
 let $EnigmaticAttachments = Java.loadClass("auviotre.enigmatic.legacy.registries.EnigmaticAttachments")
