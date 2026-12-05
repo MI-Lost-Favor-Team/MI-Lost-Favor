@@ -4294,6 +4294,51 @@
             ]
         },
         {
+            "pakku_id": "s2qF69Oa7KSv1F7S",
+            "pakku_links": [
+                "VZsznK0osgE8vUt8",
+                "bYbzbLHZP8wNWzH4",
+                "oJmqZAak5NK32W1y"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "dreadful-curses"
+            },
+            "name": {
+                "curseforge": "Dreadful Curses"
+            },
+            "id": {
+                "curseforge": "1852933"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "dreadful-curses-1.0.0-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10052/789/dreadful-curses-1.0.0-1.21.1.jar",
+                    "id": "10052789",
+                    "parent_id": "1852933",
+                    "hashes": {
+                        "sha1": "c07406c352cdcf52d26326179b45f234131df488",
+                        "md5": "1a028d7abf3f1f28723dcdc0b79c0bd1"
+                    },
+                    "required_dependencies": [
+                        "1067672",
+                        "484064",
+                        "616457"
+                    ],
+                    "size": 1677953,
+                    "date_published": "2026-12-05T08:59:12.537Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "y9zRkLVcpH3Urcy7",
             "type": "MOD",
             "slug": {
