@@ -249,6 +249,23 @@ ServerEvents.recipes(event => {
         removeRecipe: true
     });
 
+    spiritInfusion(event, {
+        input: { item: "minecraft:iron_sword", count: 1 },
+        result: { id: "dreadful_curses:bloodlust", count: 1 },
+        extraInputs: [
+            { item: "malum:refined_soulstone", count: 16 },
+            { item: "malum:living_flesh", count: 4 },
+            { item: "malum:hallowed_gold_ingot", count: 2 },
+            { item: "malum:void_salts", count: 4 }
+        ],
+        spirits: [
+            { type: "malum:sacred", count: 16 },
+            { type: "malum:wicked", count: 16 },
+            { type: "malum:aqueous", count: 8 }
+        ],
+        removeId: "dreadful_curses:spirit_infusion/bloodlust"
+    })
+
     miMachineRecipe(event, {energy:1, time:200, machine:"modern_industrialization:multiblock_packer_3000_safety_regulations_edition",
         inputItems:[
             [{item:"malum:twisted_rock_bricks"}, 512],
