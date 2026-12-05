@@ -12,6 +12,5 @@ ServerEvents.tags('item', event => {
     event.add('curios:ring', 'cataclysm:ring_of_grudged')
 
     event.add('curios:atlas', '#milf:atlases')
-    event.add('curios:time_sand_pouch', 'gag:time_sand_pouch')
     event.add('curios:pocket_lamp', global.pocketLamps)
 })
