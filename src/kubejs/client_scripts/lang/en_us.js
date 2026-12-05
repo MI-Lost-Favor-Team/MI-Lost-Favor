@@ -5,7 +5,7 @@ ClientEvents.lang('en_us', event => {
     event.add('milf.text.entity.interact.part2', 'Something magical prevents you from using ')
     event.add('milf.text.block.interact.part0', 'Strange magic prevents you from using this block')
     event.add('milf.text.first_join', `Welcome to the ${MilfEffects.GRAD.MILF("MI:Lost Favor")}!`)
-    event.add('milf.text.recommendation_1', `<warning>Important:</warning> CurseForge and Prism Launcher may automatically create their own <keyword>options.txt</keyword> file, which overrides the modpack settings. Unfortunately, we cannot prevent this. If the file already exists, <keyword>delete</keyword> it from your <keyword>.minecraft</keyword> folder. The next time you launch the game, it will be recreated with the correct settings, and all modpack settings will work properly.`)
+    event.add('milf.text.recommendation_1', `<warning>Important:</warning> if an <keyword>options.txt</keyword> file already exists before the first launch (for example, created by the launcher or left over from a previous installation), the modpack settings will not be applied. In this case, <keyword>delete</keyword> it from your <keyword>.minecraft</keyword> folder - it will be recreated with the correct settings on the next launch.`)
     event.add('milf.text.curios.already_equipped', 'You already have equipped: ')
     event.add('effect.milf.atlas_bearer', 'Atlas Bearer')
     event.add('effect.milf.atlas_bearer.description', 'The <keyword>Atlas</keyword> in your curio slot keeps the <magic>minimap</magic> and <magic>world map</magic> open. Fades as soon as the Atlas is taken off')
