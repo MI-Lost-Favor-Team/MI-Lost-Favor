@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.oath_of_the_undiscerned_maw.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.oath_of_the_undiscerned_maw.desc>"
+  ],
+  "icon": "malum:textures/item/geas/oath_of_the_undiscerned_maw.png",
+  "x": 108.5,
+  "y": 35.83,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/oath_of_the_undiscerned_maw",
+      "type": "custom",
+      "title": "Swear the Oath of the Undiscerned Maw",
+      "icon": "malum:textures/item/geas/oath_of_the_undiscerned_maw.png"
+    }
+  ],
+  "shape": "diamond"
+}

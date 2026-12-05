@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_berserker.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_berserker.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_berserker.png",
+  "x": 96.6,
+  "y": 34.92,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_berserker",
+      "type": "custom",
+      "title": "Swear the Pact of the Berserker",
+      "icon": "malum:textures/item/geas/pact_of_the_berserker.png"
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_patience_repaid.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_patience_repaid.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_patience_repaid.png",
+  "x": 101.7,
+  "y": 37.64,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_patience_repaid",
+      "type": "custom",
+      "title": "Swear the Pact of Patience Repaid",
+      "icon": "malum:textures/item/geas/pact_of_patience_repaid.png"
+    }
+  ],
+  "shape": "circle"
+}

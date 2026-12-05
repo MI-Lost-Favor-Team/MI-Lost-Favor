@@ -1,0 +1,24 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.blood_bottle.desc>"
+  ],
+  "icon": "dreadful_curses:blood_bottle",
+  "x": 11.5,
+  "y": -5,
+  "deps": {
+    "all": [
+      "magic_step_iii/bloodlust"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/blood_bottle"
+  ],
+  "tasks": [
+    {
+      "item": "dreadful_curses:blood_bottle",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

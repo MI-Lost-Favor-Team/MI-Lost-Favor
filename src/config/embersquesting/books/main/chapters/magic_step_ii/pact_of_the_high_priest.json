@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_high_priest.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_high_priest.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_high_priest.png",
+  "x": 107.74,
+  "y": 41.35,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_high_priest",
+      "type": "custom",
+      "title": "Swear the Pact of the High Priest",
+      "icon": "malum:textures/item/geas/pact_of_the_high_priest.png"
+    }
+  ],
+  "shape": "circle"
+}

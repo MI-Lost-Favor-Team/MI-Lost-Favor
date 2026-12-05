@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_lone_druid.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_lone_druid.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_lone_druid.png",
+  "x": 112.38,
+  "y": 35.44,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_lone_druid",
+      "type": "custom",
+      "title": "Swear the Pact of the Lone Druid",
+      "icon": "malum:textures/item/geas/pact_of_the_lone_druid.png"
+    }
+  ],
+  "shape": "circle"
+}

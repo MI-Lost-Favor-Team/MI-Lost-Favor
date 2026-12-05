@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.oath_of_the_overburdened_mind.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.oath_of_the_overburdened_mind.desc>"
+  ],
+  "icon": "malum:textures/item/geas/oath_of_the_overburdened_mind.png",
+  "x": 101.3,
+  "y": 33.21,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/oath_of_the_overburdened_mind",
+      "type": "custom",
+      "title": "Swear the Oath of the Overburdened Mind",
+      "icon": "malum:textures/item/geas/oath_of_the_overburdened_mind.png"
+    }
+  ],
+  "shape": "diamond"
+}

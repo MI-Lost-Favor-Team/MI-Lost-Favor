@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.oath_of_the_overkeen_eye.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.oath_of_the_overkeen_eye.desc>"
+  ],
+  "icon": "malum:textures/item/geas/oath_of_the_overkeen_eye.png",
+  "x": 103.5,
+  "y": 35.83,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/oath_of_the_overkeen_eye",
+      "type": "custom",
+      "title": "Swear the Oath of the Overkeen Eye",
+      "icon": "malum:textures/item/geas/oath_of_the_overkeen_eye.png"
+    }
+  ],
+  "shape": "diamond"
+}

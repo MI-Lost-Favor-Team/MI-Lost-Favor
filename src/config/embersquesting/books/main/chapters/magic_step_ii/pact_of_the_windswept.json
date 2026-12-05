@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_windswept.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_windswept.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_windswept.png",
+  "x": 106.0,
+  "y": 41.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_windswept",
+      "type": "custom",
+      "title": "Swear the Pact of the Windswept",
+      "icon": "malum:textures/item/geas/pact_of_the_windswept.png"
+    }
+  ],
+  "shape": "circle"
+}
