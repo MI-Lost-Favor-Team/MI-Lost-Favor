@@ -25,9 +25,6 @@ let $EmbersServerTeams = Java.loadClass("dev.tysontheember.embersclaims.server.S
 let $EmbersServerClaims = Java.loadClass("dev.tysontheember.embersclaims.server.ServerClaims")
 let $EmbersTeamStore = Java.loadClass("dev.tysontheember.embersclaims.team.TeamStore")
 
-let $AdvancementProgressEvent = Java.loadClass("net.neoforged.neoforge.event.entity.player.AdvancementEvent$AdvancementProgressEvent")
-let $AdvancementEarnEvent = Java.loadClass("net.neoforged.neoforge.event.entity.player.AdvancementEvent$AdvancementEarnEvent")
-
 let $String = Java.loadClass("java.lang.String")
 
 let $DeathInfoManager = Java.loadClass("com.b1n_ry.yigd.data.DeathInfoManager")

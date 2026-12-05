@@ -89,7 +89,7 @@ Object.entries({
     EmbersQuestingEvents.customReward(questId, event => {
         if (stages) {
             let player = event.player
-            addStagesToTeamMembers(player, stages)
+            addStagesToPlayer(player, stages)
             if (defaultNotificationDelay) {
                 player.server.scheduleInTicks(defaultNotificationDelay * 20 | 0, _ => defaultMilestoneNotification(player, stages[0]))
             } else {
@@ -346,13 +346,13 @@ Object.entries({
     let { stages } = data
 
     EmbersQuestingEvents.customReward(questId, event => {
-        addStagesToTeamMembers(event.player, stages)
+        addStagesToPlayer(event.player, stages)
     })
 })
 
 // simple_stage_rewards.forEach(entry => {
 //     EmbersQuestingEvents.customReward(entry.id, event => {
-//         addStagesToTeamMembers(event.player, entry.stage)
+//         addStagesToPlayer(event.player, entry.stage)
 //     })
 // })
 
@@ -370,7 +370,6 @@ function restoreMilestoneStages(player) {
             .forEach(stage => missing.push(stage)))
     if (missing.length == 0) return
     missing.forEach(stage => AStages.addStageToPlayer(player, stage, false, false, false))
-    syncTeamStages(player)
     console.info(`Restored milestone stages for ${player.username}: ${missing.join(", ")}`)
 }
 
@@ -386,17 +385,9 @@ function defaultMilestoneNotification(player, stage) {
     })
 }
 
-function addStagesToTeamMembers(player, stages) {
-
-    let { teamMembers } = getTeamData(player)
+function addStagesToPlayer(player, stages) {
     stages = Array.isArray(stages) ? stages : [stages]
-
-    teamMembers.forEach(member => {
-        //console.log(member);
-        for (const stage of stages) {
-            AStages.addStageToPlayer(stage, member)
-        }
-    })
-
-    syncTeamStages(player)
+    for (const stage of stages) {
+        AStages.addStageToPlayer(stage, player)
+    }
 }
