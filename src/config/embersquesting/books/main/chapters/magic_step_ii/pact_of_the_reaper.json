@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_reaper.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_reaper.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_reaper.png",
+  "x": 99.57,
+  "y": 39.16,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_reaper",
+      "type": "custom",
+      "title": "Swear the Pact of the Reaper",
+      "icon": "malum:textures/item/geas/pact_of_the_reaper.png"
+    }
+  ],
+  "shape": "circle"
+}

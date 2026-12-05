@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_profane_glutton.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_profane_glutton.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_profane_glutton.png",
+  "x": 111.46,
+  "y": 36.65,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_profane_glutton",
+      "type": "custom",
+      "title": "Swear the Pact of the Profane Glutton",
+      "icon": "malum:textures/item/geas/pact_of_the_profane_glutton.png"
+    }
+  ],
+  "shape": "circle"
+}

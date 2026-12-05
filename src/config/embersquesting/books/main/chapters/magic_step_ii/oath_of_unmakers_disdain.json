@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.oath_of_unmakers_disdain.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.oath_of_unmakers_disdain.desc>"
+  ],
+  "icon": "malum:textures/item/geas/oath_of_unmakers_disdain.png",
+  "x": 109.83,
+  "y": 34.71,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/oath_of_unmakers_disdain",
+      "type": "custom",
+      "title": "Swear the Oath of Unmaker's Disdain",
+      "icon": "malum:textures/item/geas/oath_of_unmakers_disdain.png"
+    }
+  ],
+  "shape": "diamond"
+}

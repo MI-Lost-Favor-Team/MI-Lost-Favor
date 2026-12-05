@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_contentedness.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_contentedness.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_contentedness.png",
+  "x": 108.97,
+  "y": 38.39,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_contentedness",
+      "type": "custom",
+      "title": "Swear the Pact of Contentedness",
+      "icon": "malum:textures/item/geas/pact_of_contentedness.png"
+    }
+  ],
+  "shape": "circle"
+}

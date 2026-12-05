@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.authority_of_the_inverted_heart.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.authority_of_the_inverted_heart.desc>"
+  ],
+  "icon": "malum:textures/item/geas/authority_of_the_inverted_heart.png",
+  "x": 106.87,
+  "y": 36.42,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/authority_of_the_inverted_heart",
+      "type": "custom",
+      "title": "Swear the Authority of the Inverted Heart",
+      "icon": "malum:textures/item/geas/authority_of_the_inverted_heart.png"
+    }
+  ],
+  "shape": "star",
+  "size": 1.25
+}

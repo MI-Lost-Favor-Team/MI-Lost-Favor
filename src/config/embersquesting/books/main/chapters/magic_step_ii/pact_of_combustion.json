@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_combustion.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_combustion.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_combustion.png",
+  "x": 98.34,
+  "y": 37.93,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_combustion",
+      "type": "custom",
+      "title": "Swear the Pact of Combustion",
+      "icon": "malum:textures/item/geas/pact_of_combustion.png"
+    }
+  ],
+  "shape": "circle"
+}

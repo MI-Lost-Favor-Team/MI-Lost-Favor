@@ -1,0 +1,28 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.umbral_curse.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.umbral_curse.desc>"
+  ],
+  "icon": "dreadful_curses:textures/item/geas/umbral_curse.png",
+  "x": 7.5,
+  "y": -5.5,
+  "deps": {
+    "all": [
+      "magic_step_iii/sanguine_curse"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/umbral_curse"
+  ],
+  "tasks": [
+    {
+      "id": "milf:geas/umbral_curse",
+      "icon": "dreadful_curses:textures/item/geas/umbral_curse.png",
+      "type": "custom",
+      "title": "Swear the Umbral Curse"
+    }
+  ],
+  "effect": "shader(embersquesting:ender, U_Color=#e31529)",
+  "shape": "star",
+  "size": 1.25
+}

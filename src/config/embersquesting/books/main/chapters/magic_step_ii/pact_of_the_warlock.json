@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_warlock.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_warlock.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_warlock.png",
+  "x": 97.34,
+  "y": 36.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_warlock",
+      "type": "custom",
+      "title": "Swear the Pact of the Warlock",
+      "icon": "malum:textures/item/geas/pact_of_the_warlock.png"
+    }
+  ],
+  "shape": "circle"
+}

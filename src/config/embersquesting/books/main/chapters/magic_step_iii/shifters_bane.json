@@ -1,0 +1,37 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.shifters_bane.desc>"
+  ],
+  "icon": "dreadful_curses:shifters_bane",
+  "x": 11.5,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "magic_step_iii/medallion_of_the_huntsmans_third_eye"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/shifters_bane"
+  ],
+  "tasks": [
+    {
+      "item": "dreadful_curses:shifters_bane",
+      "type": "item"
+    },
+    {
+      "item": "dreadful_curses:shifters_bane_splash",
+      "type": "item"
+    },
+    {
+      "item": "dreadful_curses:shifters_bane_lingering",
+      "type": "item"
+    },
+    {
+      "item": "dreadful_curses:shifters_bane_arrow",
+      "type": "item"
+    }
+  ],
+  "complete": "any",
+  "shape": "circle"
+}

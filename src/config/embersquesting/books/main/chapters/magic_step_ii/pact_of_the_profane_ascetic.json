@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_profane_ascetic.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_profane_ascetic.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_profane_ascetic.png",
+  "x": 110.3,
+  "y": 37.64,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_profane_ascetic",
+      "type": "custom",
+      "title": "Swear the Pact of the Profane Ascetic",
+      "icon": "malum:textures/item/geas/pact_of_the_profane_ascetic.png"
+    }
+  ],
+  "shape": "circle"
+}

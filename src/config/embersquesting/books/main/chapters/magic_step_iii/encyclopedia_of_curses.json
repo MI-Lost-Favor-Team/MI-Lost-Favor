@@ -1,0 +1,25 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.encyclopedia_of_curses.desc>"
+  ],
+  "icon": "dreadful_curses:encyclopedia_of_curses",
+  "x": 14.5,
+  "y": -4,
+  "deps": {
+    "all": [
+      "magic_step_iii/q10400ec9fefec45f"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/encyclopedia_of_curses"
+  ],
+  "tasks": [
+    {
+      "item": "dreadful_curses:encyclopedia_of_curses",
+      "type": "item"
+    }
+  ],
+  "shape": "star",
+  "size": 1.25
+}

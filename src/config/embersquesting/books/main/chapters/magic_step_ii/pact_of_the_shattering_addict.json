@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_shattering_addict.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_shattering_addict.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_shattering_addict.png",
+  "x": 112.43,
+  "y": 39.16,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_shattering_addict",
+      "type": "custom",
+      "title": "Swear the Pact of the Shattering Addict",
+      "icon": "malum:textures/item/geas/pact_of_the_shattering_addict.png"
+    }
+  ],
+  "shape": "circle"
+}

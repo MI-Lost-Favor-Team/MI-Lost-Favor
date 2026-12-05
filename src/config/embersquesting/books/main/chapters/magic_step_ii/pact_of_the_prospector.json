@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_prospector.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_prospector.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_prospector.png",
+  "x": 109.42,
+  "y": 40.9,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_prospector",
+      "type": "custom",
+      "title": "Swear the Pact of the Prospector",
+      "icon": "malum:textures/item/geas/pact_of_the_prospector.png"
+    }
+  ],
+  "shape": "circle"
+}

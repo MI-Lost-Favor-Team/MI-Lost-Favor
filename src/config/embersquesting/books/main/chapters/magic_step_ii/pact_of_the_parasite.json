@@ -1,0 +1,25 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.pact_of_the_parasite.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.pact_of_the_parasite.desc>"
+  ],
+  "icon": "malum:textures/item/geas/pact_of_the_parasite.png",
+  "x": 106.0,
+  "y": 39.0,
+  "deps": {
+    "all": [
+      "magic_step_ii/soulbinding_brazier"
+    ]
+  },
+  "lines_in": "hover",
+  "optional": true,
+  "tasks": [
+    {
+      "id": "milf:geas/pact_of_the_parasite",
+      "type": "custom",
+      "title": "Swear the Pact of the Parasite",
+      "icon": "malum:textures/item/geas/pact_of_the_parasite.png"
+    }
+  ],
+  "shape": "circle"
+}

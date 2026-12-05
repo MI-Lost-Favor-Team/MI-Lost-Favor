@@ -1,0 +1,26 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.sanguine_curse.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.sanguine_curse.desc>"
+  ],
+  "icon": "dreadful_curses:textures/item/geas/sanguine_curse.png",
+  "x": 9.5,
+  "y": -5,
+  "deps": {
+    "all": [
+      "magic_step_iii/blood_bottle"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/sanguine_curse"
+  ],
+  "tasks": [
+    {
+      "id": "milf:geas/sanguine_curse",
+      "icon": "dreadful_curses:textures/item/geas/sanguine_curse.png",
+      "type": "custom",
+      "title": "Swear the Sanguine Curse"
+    }
+  ],
+  "shape": "diamond"
+}
