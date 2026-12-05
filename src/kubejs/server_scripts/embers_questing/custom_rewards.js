@@ -194,7 +194,8 @@ Object.entries({
     },
 
     "milf:stage/diamond_ore": {
-        stages: ["diamond_ore"]
+        quest: "bronze_age/quest_4",
+        stages: ["diamond_ore", "diamond_tools"]
     },
 
     "milf:stage/nickel_ore": {
@@ -263,6 +264,11 @@ Object.entries({
 
     "milf:stage/iron_ingot_loot": {
         stages: [ "enigmaticlegacyplus_everywhere", "relics_everywhere"] 
+    },
+
+    "milf:stage/armor_steel": {
+        quest: "bronze_age/armor_steel_helmet",
+        stages: ["diamond_armor"]
     },
 
     "milf:stage/diamond_helmet": {
