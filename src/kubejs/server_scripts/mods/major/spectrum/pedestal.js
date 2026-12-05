@@ -78,6 +78,17 @@ const replacePedestalIngredient = (node, from, to) => {
   return node;
 };
 
+const addPedestalPreviewComponents = node => {
+  if (Array.isArray(node)) return node.map(n => addPedestalPreviewComponents(n));
+  if (!node || typeof node !== "object") return node;
+  if (node.type === "neoforge:components" && node.components && !node.preview_components) {
+    return Object.assign({}, node, { preview_components: node.components });
+  }
+  let result = {};
+  for (let k in node) result[k] = addPedestalPreviewComponents(node[k]);
+  return result;
+};
+
 const pedestalFromRecipe = (event, args) => {
   let ids = Array.isArray(args.id) ? args.id : [args.id];
   let replacements = (args.replace || []).map(r => ({
@@ -107,13 +118,13 @@ const pedestalFromRecipe = (event, args) => {
         for (const { from, to } of replacements) key = replacePedestalIngredient(key, from, to);
         customPedestalCraft(event, Object.assign({}, common, {
           pattern: rJSON.pattern,
-          key: key
+          key: addPedestalPreviewComponents(key)
         }));
       } else if (rJSON.type === "minecraft:crafting_shapeless") {
         let ingredients = rJSON.ingredients;
         for (const { from, to } of replacements) ingredients = replacePedestalIngredient(ingredients, from, to);
         customPedestalCraftShapeless(event, Object.assign({}, common, {
-          ingredients: ingredients
+          ingredients: addPedestalPreviewComponents(ingredients)
         }));
       } else {
         return;
