@@ -177,7 +177,8 @@ ItemEvents.modification(event => {
                 "minecraft:iron_axe", 
                 "minecraft:iron_shovel", 
                 "minecraft:iron_hoe", 
-                "minecraft:iron_sword"
+                "minecraft:iron_sword",
+                "spectrum:multitool"
             ]
         },
         silver: {
