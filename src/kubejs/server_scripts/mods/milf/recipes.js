@@ -767,6 +767,26 @@ ServerEvents.recipes(event => {
         tier: "bronze"
     })
 
+    milfAnvilRecipe(event, {
+        inputItems: [
+            [{ item: "minecraft:glass" }],
+        ],
+        outputItems: [
+            [{ id: "milf:glass_shard" }, 4],
+        ],
+        maxHit: 0.9
+    })
+
+    milfAnvilRecipe(event, {
+        inputItems: [
+            [{ item: "minecraft:glass_pane" }],
+        ],
+        outputItems: [
+            [{ id: "milf:glass_shard" }],
+        ],
+        maxHit: 0.9
+    })
+
     //#endregion
 
     //region kiln

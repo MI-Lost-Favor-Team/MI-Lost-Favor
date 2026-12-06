@@ -421,6 +421,11 @@ The only solution is to make them less sound.`)
     event.add('advancements.milf.midas_who.description', 'Craft Hephaestus Touch. Everything you touch turns to dust')
     event.add('advancements.milf.source_alembic.title', 'Say My Source')
     event.add('advancements.milf.source_alembic.description', 'Build a Source Alembic. Purity: 99.1%')
+    event.add('advancements.milf.no_pane_no_gain.title', 'No Pane, No Gain')
+    event.add('advancements.milf.no_pane_no_gain.description', 'Eat a Glass Shard. Dietary fiberglass')
+    event.add('advancements.milf.unhealthy_lifestyle.title', 'Unhealthy Lifestyle')
+    event.add('advancements.milf.unhealthy_lifestyle.description', 'Die from a Glass Shard. Not part of a balanced diet')
+    event.add('death.attack.milf.glass_shard', '%1$s tried to invent a seventh food group')
 })
 
 let MilfEffects = {

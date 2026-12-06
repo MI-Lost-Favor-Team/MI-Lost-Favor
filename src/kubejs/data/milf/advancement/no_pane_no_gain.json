@@ -1,0 +1,34 @@
+{
+  "parent": "milf:hammer_time",
+  "display": {
+    "icon": {
+      "id": "milf:glass_shard",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.no_pane_no_gain.title"
+    },
+    "description": {
+      "translate": "advancements.milf.no_pane_no_gain.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "glass_shard": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "milf:glass_shard"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "glass_shard"
+    ]
+  ]
+}

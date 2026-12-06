@@ -1,0 +1,29 @@
+{
+  "parent": "milf:no_pane_no_gain",
+  "display": {
+    "icon": {
+      "id": "milf:glass_shard",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.unhealthy_lifestyle.title"
+    },
+    "description": {
+      "translate": "advancements.milf.unhealthy_lifestyle.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "glass_death": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "glass_death"
+    ]
+  ]
+}

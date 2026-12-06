@@ -29,6 +29,25 @@ createNewItem("crimson_veil_elixir", {
     lang: { "en_us": "Crimson Veil Elixir", "ru_ru": "Эликсир Багряной Завесы" }
 })
 
+global.eatGlassShard = (ctx) => {
+    let entity = ctx.entity
+    let level = entity.level
+    if (level.clientSide) return
+    entity.persistentData.putInt("milf_glass_shard_eaten_at", entity.tickCount)
+    let damageKey = $ResourceKey.create($Registries.DAMAGE_TYPE, $ResourceLocation.parse("milf:glass_shard"))
+    entity.attack(level.damageSources().source(damageKey), 4)
+    let y = entity.y + entity.eyeHeight - 0.35
+    level.spawnParticles("minecraft:dust{color:[0.55,0.0,0.0],scale:1.3}", false, entity.x, y, entity.z, 0.2, 0.15, 0.2, 20, 0)
+    level.spawnParticles("minecraft:falling_dust{block_state:{Name:\"minecraft:redstone_block\"}}", false, entity.x, y, entity.z, 0.25, 0.1, 0.25, 12, 0)
+    level["playSound(net.minecraft.world.entity.player.Player,double,double,double,net.minecraft.sounds.SoundEvent,net.minecraft.sounds.SoundSource,float,float)"](
+        null, entity.x, entity.y, entity.z, $SoundEvents.GLASS_BREAK, $SoundSource.PLAYERS, 0.6, 1.6
+    )
+}
+createNewItem("glass_shard", {
+    food: { nutrition: 0, saturation: 0, alwaysEdible: true, eaten: "eatGlassShard", effects: [['apothic_attributes:bleeding', 300, 0, 1]] },
+    lang: { "en_us": "Glass Shard", "ru_ru": "Осколок стекла" }
+})
+
 createNewItem('amber_visage', { stackSize: 16, rarity: 'epic', lang: { "en_us": "Amber visage", "ru_ru": "Янтарный облик" } })
 createNewItem('table_core', {rarity: 'rare', lang: { "en_us": "Table Core", "ru_ru": "Ядро Стола" } })
 createNewItem('onyx_table_core', {rarity: 'rare', lang: { "ru_ru": "Ониксовое Ядро Стола" } })
