@@ -76,6 +76,24 @@ ServerEvents.recipes(event => {
 
     customMixingCauldron(event, {
         fluid: "minecraft:lava",
+        fluidAmount: 250,
+        ingredients: [
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" },
+            { "tag": "c:sands" }
+        ],
+        output: "minecraft:glass",
+        amount: 8,
+        heat: "heated"
+    })
+
+    customMixingCauldron(event, {
+        fluid: "minecraft:lava",
         fluidAmount: 1000,
         ingredients: [
             { "item": "paganbless:essence_of_the_forest" },
