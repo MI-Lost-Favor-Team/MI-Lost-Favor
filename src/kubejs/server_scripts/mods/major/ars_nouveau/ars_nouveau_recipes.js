@@ -1103,7 +1103,7 @@ ServerEvents.recipes(event => {
             { "item": "minecraft:ender_pearl" },
             { "tag": "minecraft:logs" },
             { "item": "minecraft:compass" },
-            { "item": "embers:ember_crystal_cluster" },
+            { "item": "paganbless:runic_charge" },
             { "item": "ars_additions:wayfinder" },
             { "item": "paganbless:chopped_lavender" },
         ],
