@@ -248,7 +248,7 @@ global.disabledItems = [
 
     //#endregion
 
-    new DisabledItemBuilder(/moderndynamics:\w+_cable/),
+    new DisabledItemBuilder(/eidolon_repraised:silver_(\w+)\b/),
 
     //#region IE
 
