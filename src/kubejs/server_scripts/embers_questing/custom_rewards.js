@@ -78,71 +78,58 @@ Object.entries({
                 server.scheduleInTicks(DEFAULT_NEW_AGE_SUBTEXT_STYLE.delay * 40, _ => member.tell(Text.translate('milf.stage.magic_chapter')))
             })
         }
-    }
-
-}).forEach(([questId, data]) => {
-
-    let { stages, callback, defaultNotificationDelay } = data
-
-    if (data.quest && stages) MILESTONE_QUEST_STAGES.push({ quest: data.quest, stages: stages })
-
-    EmbersQuestingEvents.customReward(questId, event => {
-        if (stages) {
-            let player = event.player
-            addStagesToPlayer(player, stages)
-            if (defaultNotificationDelay) {
-                player.server.scheduleInTicks(defaultNotificationDelay * 20 | 0, _ => defaultMilestoneNotification(player, stages[0]))
-            } else {
-                defaultMilestoneNotification(player, stages[0])
-            }
-        }
-
-        if(callback) callback(event)
-    })
-})
-
-Object.entries({
+    },
 
     //#region block restrictions
 
     "milf:stage/crafting_table": {
-        stages: ["crafting_table"]
+        stages: ["crafting_table"],
+        silent: true
     },
 
     "milf:stage/furnace": {
-        stages: ["furnace"]
+        stages: ["furnace"],
+        silent: true
     },
 
     "milf:stage/smooth_stone": {
-        stages: ["smooth_stone"]
+        stages: ["smooth_stone"],
+        silent: true
     },
 
     "milf:stage/stonecutter": {
-        stages: ["stonecutter"]
+        stages: ["stonecutter"],
+        silent: true
     },
 
     "milf:stage/mixing_cauldron": {
-        stages: ["mixing_cauldron"]
+        stages: ["mixing_cauldron"],
+        silent: true
     },
 
     "milf:stage/farmersdelight_blocks": {
-        stages: ["farmersdelight_blocks"]
+        stages: ["farmersdelight_blocks"],
+        silent: true
     },
 
     "milf:stage/ie_blocks": {
-        stages: ["ie_blocks"]
+        stages: ["ie_blocks"],
+        silent: true
     },
 
     "milf:stage/metal_blocks": {
-        stages: ["metal_blocks"]
+        stages: ["metal_blocks"],
+        silent: true
     },
 
     "milf:stage/iron_blocks": {
-        stages: ["iron_blocks"]
+        stages: ["iron_blocks"],
+        silent: true
     },
 
     "milf:stage/everburning_roots": {
-        stages: ["everburning_roots"]
+        stages: ["everburning_roots"],
+        silent: true
     },
 
     //#endregion
@@ -150,84 +137,104 @@ Object.entries({
     //#region ore restrictions
 
     "milf:stage/lead_ore": {
-        stages: ["lead_ore"]
+        stages: ["lead_ore"],
+        silent: true
     },
 
     "milf:stage/tin_ore": {
-        stages: ["tin_ore"]
+        stages: ["tin_ore"],
+        silent: true
     },
 
     "milf:stage/copper_ore": {
-        stages: ["copper_ore"]
+        stages: ["copper_ore"],
+        silent: true
     },
 
     "milf:stage/iron_ore": {
-        stages: ["iron_ore"]
+        stages: ["iron_ore"],
+        silent: true
     },
 
     "milf:stage/coal_ore": {
-        stages: ["coal_ore"]
+        stages: ["coal_ore"],
+        silent: true
     },
 
     "milf:stage/redstone_ore": {
-        stages: ["redstone_ore"]
+        stages: ["redstone_ore"],
+        silent: true
     },
 
     "milf:stage/lapis_ore": {
-        stages: ["lapis_ore"]
+        stages: ["lapis_ore"],
+        silent: true
     },
 
     "milf:stage/gold_ore": {
-        stages: ["gold_ore"]
+        stages: ["gold_ore"],
+        silent: true
     },
 
     "milf:stage/quartz_ore": {
-        stages: ["quartz_ore"]
+        stages: ["quartz_ore"],
+        silent: true
     },
 
     "milf:stage/salt_ore": {
-        stages: ["salt_ore"]
+        stages: ["salt_ore"],
+        silent: true
     },
 
     "milf:stage/emerald_ore": {
-        stages: ["emerald_ore"]
+        stages: ["emerald_ore"],
+        silent: true
     },
 
     "milf:stage/diamond_ore": {
         quest: "bronze_age/quest_4",
-        stages: ["diamond_ore", "diamond_tools"]
+        stages: ["diamond_ore", "diamond_tools"],
+        silent: true
     },
 
     "milf:stage/nickel_ore": {
-        stages: ["nickel_ore"]
+        stages: ["nickel_ore"],
+        silent: true
     },
 
     "milf:stage/nether_quartz_ore": {
-        stages: ["nether_quartz_ore"]
+        stages: ["nether_quartz_ore"],
+        silent: true
     },
 
     "milf:stage/antimony_ore": {
-        stages: ["antimony_ore"]
+        stages: ["antimony_ore"],
+        silent: true
     },
 
     "milf:stage/ancient_debris_ore": {
-        stages: ["ancient_debris_ore"]
+        stages: ["ancient_debris_ore"],
+        silent: true
     },
 
     "milf:stage/bauxite_ore": {
-        stages: ["bauxite_ore"]
+        stages: ["bauxite_ore"],
+        silent: true
     },
 
     "milf:stage/uranium_ore": {
-        stages: ["uranium_ore"]
+        stages: ["uranium_ore"],
+        silent: true
     },
 
     "milf:stage/monazite_ore": {
-        stages: ["monazite_ore"]
+        stages: ["monazite_ore"],
+        silent: true
     },
 
     "milf:stage/wip_ores": {
-        stages: ["monazite_ore", "titanium_ore", "platinum_ore", "tungsten_ore", "iridium_ore"]
+        stages: ["monazite_ore", "titanium_ore", "platinum_ore", "tungsten_ore", "iridium_ore"],
+        silent: true
     },
 
     // "milf:stage/titanium_ore": {
@@ -251,7 +258,8 @@ Object.entries({
     //#region item restrictions
 
     "milf:stage/iron_items_1": {
-        stages: ["iron_items_1"]
+        stages: ["iron_items_1"],
+        silent: true
     },
 
     //#endregion
@@ -259,94 +267,128 @@ Object.entries({
     //#region what?
 
     "milf:stage/iron_anvil": {
-        stages: ["iron_items_2","goblin_traders_mobs"]
+        stages: ["iron_items_2","goblin_traders_mobs"],
+        silent: true
     },
 
     "milf:stage/iron_ingot_loot": {
-        stages: [ "enigmaticlegacyplus_everywhere", "relics_everywhere"] 
+        stages: [ "enigmaticlegacyplus_everywhere", "relics_everywhere"],
+        silent: true
     },
 
     "milf:stage/armor_steel": {
         quest: "bronze_age/armor_steel_helmet",
-        stages: ["diamond_armor"]
+        stages: ["diamond_armor"],
+        silent: true
     },
 
     "milf:stage/diamond_helmet": {
-        stages: ["diamond_tools_and_armors_everywhere", "simplyswords_swords_everywhere"]
+        stages: ["diamond_tools_and_armors_everywhere", "simplyswords_swords_everywhere"],
+        silent: true
     },
 
     "milf:stage/apothic_enchanting_table": {
-        stages: ["enchanted_book_everywhere"]
+        stages: ["enchanted_book_everywhere"],
+        silent: true
     },
 
     "milf:stage/bronze_plate": {
-        stages: ["gems_everywhere"]
+        stages: ["gems_everywhere"],
+        silent: true
     },
 
     "milf:stage/netherite_loot": {
-        stages: ["netherite_tools_and_armors_everywhere", "netherite_scrap_everywhere"]
+        stages: ["netherite_tools_and_armors_everywhere", "netherite_scrap_everywhere"],
+        silent: true
     },
 
     "milf:stage/gate_pearl": {
-        stages: ["simplyswords_uniques_swords_everywhere", "any_tools_and_armors_everywhere"]
+        stages: ["simplyswords_uniques_swords_everywhere", "any_tools_and_armors_everywhere"],
+        silent: true
     },
 
     "milf:stage/flint_and_steel": {
-        stages: ["the_nether_access"]
+        stages: ["the_nether_access"],
+        silent: true
     },
 
     "milf:stage/portal_block": {
-        stages: ["void_access"]
+        stages: ["void_access"],
+        silent: true
     },
 
     "milf:stage/deeper_down_access": {
-        stages: ["deeper_down_access"]
+        stages: ["deeper_down_access"],
+        silent: true
     },
 
     "milf:stage/the_end": {
-        stages: ["the_end_access"]
+        stages: ["the_end_access"],
+        silent: true
     },
 
     "milf:stage/crimson_veil_elixir": {
-        stages: ["crimson_veil_accses"]
+        stages: ["crimson_veil_accses"],
+        silent: true
     },
 
     "milf:stage/augmenting_table": {
-        stages: ["apotheosis_augmenting_table"]
+        stages: ["apotheosis_augmenting_table"],
+        silent: true
     },
 
     "milf:stage/reforging_table": {
-        stages: ["apotheosis_reforging_table"]
+        stages: ["apotheosis_reforging_table"],
+        silent: true
     },
 
     "milf:stage/simple_reforging_table": {
-        stages: ["apotheosis_simple_reforging_table"]
+        stages: ["apotheosis_simple_reforging_table"],
+        silent: true
     },
 
     "milf:stage/enchantment_library": {
-        stages: ["apothic_enchanting_library"]
+        stages: ["apothic_enchanting_library"],
+        silent: true
     },
 
     "milf:stage/occult_ender_lead": {
-        stages: ["apothic_enchanting_occult_ender_lead"]
+        stages: ["apothic_enchanting_occult_ender_lead"],
+        silent: true
     },
 
     "milf:radial/xaeromap": {
-        stages: ["xaeromap"]
+        stages: ["xaeromap"],
+        silent: true
     },
 
     "milf:stage/salis_mundus": {
-        stages: ["thaumaturge_mobs"]
+        stages: ["thaumaturge_mobs"],
+        silent: true
     }
 
     //#endregion
 
 }).forEach(([questId, data]) => {
 
-    let { stages } = data
+    let { stages, callback, defaultNotificationDelay, silent } = data
+
+    if (data.quest && stages) MILESTONE_QUEST_STAGES.push({ quest: data.quest, stages: stages })
 
     EmbersQuestingEvents.customReward(questId, event => {
-        addStagesToPlayer(event.player, stages)
+        if (stages) {
+            let player = event.player
+            addStagesToPlayer(player, stages)
+            if (!silent) {
+                if (defaultNotificationDelay) {
+                    player.server.scheduleInTicks(defaultNotificationDelay * 20 | 0, _ => defaultMilestoneNotification(player, stages[0]))
+                } else {
+                    defaultMilestoneNotification(player, stages[0])
+                }
+            }
+        }
+
+        if(callback) callback(event)
     })
 })
 
