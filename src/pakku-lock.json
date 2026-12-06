@@ -15574,6 +15574,47 @@
             ]
         },
         {
+            "pakku_id": "VX4dQHoyYiUorqeI",
+            "pakku_links": [
+                "EXExlCMUAWMHpD07"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "super-factory-manager-retro"
+            },
+            "name": {
+                "curseforge": "Super Factory Manager Retro"
+            },
+            "id": {
+                "curseforge": "1632863"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "retrofactorymanager-1.21.1-1.0.6.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9394/516/retrofactorymanager-1.21.1-1.0.6.jar",
+                    "id": "9394516",
+                    "parent_id": "1632863",
+                    "hashes": {
+                        "sha1": "c650c9d58d388bcbe5ab96f37269719e2b9546cf",
+                        "md5": "c88dc06257e5db2444ac6547bb7be3aa"
+                    },
+                    "required_dependencies": [
+                        "306935"
+                    ],
+                    "size": 343092,
+                    "date_published": "2026-11-01T12:44:29.170Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "SXjwt7cpmmSdaziF",
             "type": "MOD",
             "slug": {
