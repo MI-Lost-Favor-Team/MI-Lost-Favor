@@ -17,12 +17,5 @@
       "type": "item"
     }
   ],
-  "rewards": [
-    {
-      "team_reward": true,
-      "item": "ars_additions:codex_entry",
-      "type": "item"
-    }
-  ],
   "shape": "diamond"
 }

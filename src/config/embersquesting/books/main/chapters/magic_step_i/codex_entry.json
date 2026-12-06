@@ -17,5 +17,11 @@
       "type": "item"
     }
   ],
+  "rewards": [
+    {
+      "item": "ars_additions:codex_entry",
+      "type": "item"
+    }
+  ],
   "shape": "diamond"
 }
