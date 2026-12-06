@@ -102,7 +102,6 @@ const MOB_GEAR_TIERS = [
             mobGearArmorSet("mythsandlegends:soulpiercer"),
             mobGearArmorSet("mythsandlegends:winter_stalker"),
             mobGearArmorSet("immersiveengineering:armor_steel"),
-            mobGearArmorSet("eidolon_repraised:silver"),
             mobGearArmorSet("thaumaturge:thaumium", { helmet: "helm", chestplate: "chest", leggings: "legs" })
 
         ),
