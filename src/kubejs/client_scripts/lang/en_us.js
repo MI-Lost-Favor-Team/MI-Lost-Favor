@@ -35,6 +35,7 @@ ClientEvents.lang('en_us', event => {
         })
     })
     event.add('desc.immersiveengineering.info.mineral.nether_silt', 'Strange magic prevents you from using this block')
+    event.add('tooltip.source_gem', 'Obtained by placing Mixed Gem Powder in an Imbuement Chamber.')
     event.add('block.paganbless.chalice', 'Chalice')
     event.add('block.immersivepetroleum.crudeoil_fluid_block', 'Crude Oil')
 

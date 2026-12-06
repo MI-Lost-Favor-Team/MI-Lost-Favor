@@ -132,6 +132,7 @@ ClientEvents.lang('ru_ru', event => {
     event.add('milf.soul_harvest.tooltip', 'Собирает <magic>осколки душ</magic> с убитой <keyword>нежити</keyword>')
 
     event.add('desc.immersiveengineering.info.mineral.nether_silt', 'Странная магия мешает вам использовать этот блок')
+    event.add('tooltip.source_gem', 'Приобретается, поместив порошок драгоценных камней в аппарат наделения.')
 
 
 
