@@ -1001,7 +1001,7 @@ ServerEvents.recipes(event => {
             { "item": "enchanted:wool_of_bat" },
             { "item": "enchanted:tongue_of_dog" },
             { "item": "enchanted:creeper_heart" },
-            { "item": "embers:ember_crystal_cluster" },
+            { "item": "paganbless:runic_charge" },
             { "item": "enchanted:water_artichoke" },
             { "item": "paganbless:chopped_lavender" },
         ],
