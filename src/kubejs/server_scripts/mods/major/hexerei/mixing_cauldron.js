@@ -97,13 +97,13 @@ ServerEvents.recipes(event => {
         fluidAmount: 1000,
         ingredients: [
             { "item": "paganbless:essence_of_the_forest" },
-            { "tag": "hexerei:flower_biproduct" },
+            { "tag": "milf:dried_herbs" },
             { "tag": "c:cobblestones/deepslate" },
             { "tag": "c:cobblestones/deepslate" },
             { "tag": "c:cobblestones/deepslate" },
             { "tag": "c:cobblestones/deepslate" },
             { "tag": "c:cobblestones/deepslate" },
-            { "tag": "hexerei:flower_biproduct" },
+            { "tag": "milf:dried_herbs" },
         ],
         output: "paganbless:rune_slab_inert",
         removeRecipe: true
@@ -114,13 +114,13 @@ ServerEvents.recipes(event => {
         fluidAmount: 500,
         ingredients: [
             { "item": "minecraft:glass_bottle" },
-            { "tag": "hexerei:flower_biproduct" },
+            { "tag": "milf:dried_herbs" },
             { "item": "paganbless:essence_of_the_forest" },
             { "item": "paganbless:cinnabar" },
             { "tag": "milf:basic_gemstone_shards" },
             { "item": "paganbless:cinnabar" },
             { "item": "paganbless:essence_of_the_forest" },
-            { "tag": "hexerei:flower_biproduct" }
+            { "tag": "milf:dried_herbs" }
         ],
         output: "paganbless:runic_charge",
         removeRecipe: true

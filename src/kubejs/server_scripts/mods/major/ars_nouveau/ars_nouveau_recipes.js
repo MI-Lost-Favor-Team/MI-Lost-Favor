@@ -606,13 +606,13 @@ ServerEvents.recipes(event => {
         fluidAmount: 1000,
         ingredients: [
             { "item": "eidolon_repraised:parchment" },
-            { "tag": "hexerei:flower_biproduct" },
-            { "tag": "hexerei:flower_biproduct" },
-            { "tag": "hexerei:flower_biproduct" },
+            { "tag": "milf:dried_herbs" },
+            { "tag": "milf:dried_herbs" },
+            { "tag": "milf:dried_herbs" },
             { "item": "paganbless:essence_of_the_forest" },
-            { "tag": "hexerei:flower_biproduct" },
-            { "tag": "hexerei:flower_biproduct" },
-            { "tag": "hexerei:flower_biproduct" },
+            { "tag": "milf:dried_herbs" },
+            { "tag": "milf:dried_herbs" },
+            { "tag": "milf:dried_herbs" },
         ],
         output: "ars_additions:codex_entry"
     })
@@ -621,7 +621,7 @@ ServerEvents.recipes(event => {
         inputItems:[
             [{item:"eidolon_repraised:parchment"}],
             [{item:"paganbless:essence_of_the_forest"}],
-            [{tag:"hexerei:flower_biproduct"}, 6],
+            [{tag:"milf:dried_herbs"}, 6],
         ],
         inputFluids:[
             [{fluid:"minecraft:water"}, 1000]
