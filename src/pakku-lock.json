@@ -2242,7 +2242,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "blueprint-1.21.1-8.2.0.jar",
+                    "file_name": "blueprint-1.21.1-8.2.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2250,16 +2250,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8819/375/blueprint-1.21.1-8.2.0.jar",
-                    "id": "8819375",
+                    "url": "https://edge.forgecdn.net/files/10067/952/blueprint-1.21.1-8.2.1.jar",
+                    "id": "10067952",
                     "parent_id": "382216",
                     "hashes": {
-                        "sha1": "b947d5faef872a3f4c856a814c994d70f2065666",
-                        "md5": "4cd57a62d5989584960d30d50d96dcd0"
+                        "sha1": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
+                        "md5": "7b181fa57e0edda170a94e6803aedf23"
                     },
                     "required_dependencies": [],
-                    "size": 1214507,
-                    "date_published": "2026-09-06T04:10:25.637Z"
+                    "size": 1235612,
+                    "date_published": "2026-12-05T20:37:09.463Z"
                 }
             ]
         },
@@ -2553,7 +2553,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cataclysm_compat_1.21.1-1.0.2.jar",
+                    "file_name": "cataclysm_compat-1.1.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2561,19 +2561,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7350/924/cataclysm_compat_1.21.1-1.0.2.jar",
-                    "id": "7350924",
+                    "url": "https://edge.forgecdn.net/files/10058/210/cataclysm_compat-1.1.0.jar",
+                    "id": "10058210",
                     "parent_id": "1335102",
                     "hashes": {
-                        "sha1": "34e9b705c62e8e947b9e37f899782e1e2db976a8",
-                        "md5": "8502bc89c86a8847f2c17e3d9baf61ce"
+                        "sha1": "d01b3236b67dfa177783f0c7a43e6c25f9e3129c",
+                        "md5": "f51fcc5ab274bee4dadf4e188823a117"
                     },
                     "required_dependencies": [
                         "551586",
                         "639842"
                     ],
-                    "size": 19377,
-                    "date_published": "2025-12-18T19:20:14.867Z"
+                    "size": 40007,
+                    "date_published": "2026-12-05T12:22:40.387Z"
                 }
             ]
         },
@@ -5614,7 +5614,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -5633,16 +5633,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10018/947/EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar",
-                    "id": "10018947",
+                    "url": "https://edge.forgecdn.net/files/10068/69/EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar",
+                    "id": "10068069",
                     "parent_id": "915902",
                     "hashes": {
-                        "sha1": "719959017b3a041a51f9506881d84f3e9a07c814",
-                        "md5": "9469cad27676622277f40cd6d5721448"
+                        "sha1": "4a29d84c994c888217229bc5af56e5c47fed1293",
+                        "md5": "2dde93dc9b0c8bf8abbbf45106610f2e"
                     },
                     "required_dependencies": [],
-                    "size": 4075174,
-                    "date_published": "2026-12-03T19:30:46.360Z"
+                    "size": 4075829,
+                    "date_published": "2026-12-05T20:41:22.477Z"
                 }
             ]
         },
@@ -8243,7 +8243,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "industrialization_overdrive-1.15.2-1.21.1.jar",
+                    "file_name": "industrialization_overdrive-1.15.3-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -8251,19 +8251,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9874/644/industrialization_overdrive-1.15.2-1.21.1.jar",
-                    "id": "9874644",
+                    "url": "https://edge.forgecdn.net/files/10066/388/industrialization_overdrive-1.15.3-1.21.1.jar",
+                    "id": "10066388",
                     "parent_id": "1089065",
                     "hashes": {
-                        "sha1": "6d4f6b6de335b6a9f4fae8905c50ee5b6118f115",
-                        "md5": "878fbd239b798d19d7e65de704ccc28c"
+                        "sha1": "2b8a51be959e76ebe6f6aaa9e8732b72de57a8a0",
+                        "md5": "f8d808403800966e981d1adcd00fe83a"
                     },
                     "required_dependencies": [
-                        "1067672",
-                        "405388"
+                        "405388",
+                        "1067672"
                     ],
-                    "size": 352160,
-                    "date_published": "2026-11-28T18:28:11.270Z"
+                    "size": 353450,
+                    "date_published": "2026-12-05T19:07:29.990Z"
                 }
             ]
         },
@@ -10182,7 +10182,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsEndStructures-universal-1.21-2.1.1.jar",
+                    "file_name": "MoogsEndStructures-universal-1.21-2.2.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10203,18 +10203,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8902/211/MoogsEndStructures-universal-1.21-2.1.1.jar",
-                    "id": "8902211",
+                    "url": "https://edge.forgecdn.net/files/10063/8/MoogsEndStructures-universal-1.21-2.2.0.jar",
+                    "id": "10063008",
                     "parent_id": "892382",
                     "hashes": {
-                        "sha1": "ef5f57f0e5d06a2f8bec5c073e01ddb061ad477a",
-                        "md5": "0026e3c88693b6265cbef74fd4ec3ae1"
+                        "sha1": "f1d19fcd63cdb57701811a7f58bc9b281c9295f5",
+                        "md5": "df0ca0939a95db75f42ab3e48e2aa6b7"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 2285901,
-                    "date_published": "2026-09-17T08:23:04.953Z"
+                    "size": 3362385,
+                    "date_published": "2026-12-05T16:28:07.327Z"
                 }
             ]
         },
@@ -10278,7 +10278,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.3.0.jar",
+                    "file_name": "milfcore-0.5.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10286,23 +10286,25 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10030/779/milfcore-0.3.0.jar",
-                    "id": "10030779",
+                    "url": "https://edge.forgecdn.net/files/10078/100/milfcore-0.5.0.jar",
+                    "id": "10078100",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "273e61d54c89701fc263ecd70bbd1cc52f3de858",
-                        "md5": "5f129c66ac833c4489a80dac01a632b3"
+                        "sha1": "0f5cf6c0c0334677db9785d75b921d650b3bd8ad",
+                        "md5": "2bac711aa3470b4825ca0179db4c1d28"
                     },
                     "required_dependencies": [
+                        "1120180",
+                        "694962",
+                        "1579725",
+                        "1816311",
                         "309927",
                         "1082085",
-                        "1579725",
-                        "694962",
-                        "401955",
-                        "580555"
+                        "580555",
+                        "401955"
                     ],
-                    "size": 115562,
-                    "date_published": "2026-12-04T09:19:59.703Z"
+                    "size": 279921,
+                    "date_published": "2026-12-06T05:49:28.813Z"
                 }
             ]
         },
@@ -10362,7 +10364,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
+                    "file_name": "MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10383,18 +10385,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9025/889/MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
-                    "id": "9025889",
+                    "url": "https://edge.forgecdn.net/files/10063/7/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
+                    "id": "10063007",
                     "parent_id": "1570795",
                     "hashes": {
-                        "sha1": "8062c40df67327fa880eafd7991a373035d254a8",
-                        "md5": "94e2eb0b648765428b75d88d9a0e4234"
+                        "sha1": "51d21ab65d21e28b9e937a19033744ed76e8d9d8",
+                        "md5": "1b19ea4a51742700a60aeca388f89905"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 5067871,
-                    "date_published": "2026-10-01T08:31:01.873Z"
+                    "size": 5235385,
+                    "date_published": "2026-12-05T16:28:06.843Z"
                 }
             ]
         },
@@ -10506,7 +10508,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsSoaringStructures-universal-1.21-2.2.0.jar",
+                    "file_name": "MoogsSoaringStructures-universal-1.21-2.3.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10527,18 +10529,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8931/330/MoogsSoaringStructures-universal-1.21-2.2.0.jar",
-                    "id": "8931330",
+                    "url": "https://edge.forgecdn.net/files/10063/568/MoogsSoaringStructures-universal-1.21-2.3.0.jar",
+                    "id": "10063568",
                     "parent_id": "1040210",
                     "hashes": {
-                        "sha1": "1284c673b46a50b0557c2c018f677323484665f6",
-                        "md5": "6abf459ff234f793f12453f7ea1de583"
+                        "sha1": "dda5f34965289917e27882068ae0df436f38a390",
+                        "md5": "a499f51a7482f6d6e67aa9dc097ceedc"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 5022443,
-                    "date_published": "2026-09-20T14:07:44.630Z"
+                    "size": 5073310,
+                    "date_published": "2026-12-05T16:47:14.577Z"
                 }
             ]
         },
@@ -10560,7 +10562,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsTemplesReimagined-universal-1.21-2.0.4.jar",
+                    "file_name": "MoogsTemplesReimagined-universal-1.21-2.1.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10581,18 +10583,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8902/209/MoogsTemplesReimagined-universal-1.21-2.0.4.jar",
-                    "id": "8902209",
+                    "url": "https://edge.forgecdn.net/files/10063/423/MoogsTemplesReimagined-universal-1.21-2.1.0.jar",
+                    "id": "10063423",
                     "parent_id": "1339737",
                     "hashes": {
-                        "sha1": "d4078318221c74265156f470b1ac321f14069b34",
-                        "md5": "8724d8f60d7a8afe7b99950faa4bd6d5"
+                        "sha1": "4dc49be35aed7a7d6ea211736dcb4c2938b91b22",
+                        "md5": "0213d2f2b69587a1d1feb0efaca67d17"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 1709776,
-                    "date_published": "2026-09-17T08:22:59.723Z"
+                    "size": 1785713,
+                    "date_published": "2026-12-05T16:41:18.903Z"
                 }
             ]
         },
@@ -10614,7 +10616,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+                    "file_name": "MoogsVoyagerStructures-universal-1.21-5.2.0.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10635,18 +10637,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8970/306/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
-                    "id": "8970306",
+                    "url": "https://edge.forgecdn.net/files/10069/280/MoogsVoyagerStructures-universal-1.21-5.2.0.jar",
+                    "id": "10069280",
                     "parent_id": "656977",
                     "hashes": {
-                        "sha1": "6759fa57891f731e54f865c13ffa0601a829b76a",
-                        "md5": "17b295cdfc4e49babcc2d59514830760"
+                        "sha1": "7bf523f69cea6374d0d5f44dfc2cfc95cdd1df0a",
+                        "md5": "fc683cae9318cb7baaa3d7bcea1e7f00"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 2234287,
-                    "date_published": "2026-09-25T08:09:49.350Z"
+                    "size": 2346698,
+                    "date_published": "2026-12-05T21:52:11.060Z"
                 }
             ]
         },
@@ -15071,7 +15073,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "SpectralDecorations-1.10.1-1.21.1-neo.jar",
+                    "file_name": "SpectralDecorations-1.12.0-1.21.1-neo.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15079,18 +15081,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9071/776/SpectralDecorations-1.10.1-1.21.1-neo.jar",
-                    "id": "9071776",
+                    "url": "https://edge.forgecdn.net/files/10079/640/SpectralDecorations-1.12.0-1.21.1-neo.jar",
+                    "id": "10079640",
                     "parent_id": "990498",
                     "hashes": {
-                        "sha1": "5cc1f1bd800890e6b790422999912299e3832a52",
-                        "md5": "3d242c7cec05ce2ec0a3e15cada1b8de"
+                        "sha1": "c89fb48cf7cc343fb408d29d5ff32d5632f082fd",
+                        "md5": "e48d88e6922cd20e82f31d078b1d6b1b"
                     },
                     "required_dependencies": [
                         "556967"
                     ],
-                    "size": 1836682,
-                    "date_published": "2026-10-05T18:10:43.460Z"
+                    "size": 1837008,
+                    "date_published": "2026-12-06T07:34:05.773Z"
                 }
             ]
         },
@@ -15109,7 +15111,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "spectrum-1.13.0-1.21.1-neo.jar",
+                    "file_name": "spectrum-1.13.1-1.21.1-neo.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15117,23 +15119,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9914/283/spectrum-1.13.0-1.21.1-neo.jar",
-                    "id": "9914283",
+                    "url": "https://edge.forgecdn.net/files/10079/79/spectrum-1.13.1-1.21.1-neo.jar",
+                    "id": "10079079",
                     "parent_id": "556967",
                     "hashes": {
-                        "sha1": "32f86c9e952b697fd8402fb0b9dd177d54ecd990",
-                        "md5": "40ae7317a3f3a5afc589baa8da2a7950"
+                        "sha1": "789b868bb6fd3d8664abb25c44dd2466f2c4ee92",
+                        "md5": "12a2356dc4095adafcf957576beebec3"
                     },
                     "required_dependencies": [
-                        "309927",
-                        "306612",
                         "538392",
-                        "656526",
                         "348521",
+                        "306612",
+                        "309927",
+                        "656526",
                         "341284"
                     ],
-                    "size": 107281304,
-                    "date_published": "2026-11-29T16:16:19.293Z"
+                    "size": 107314536,
+                    "date_published": "2026-12-06T07:04:49.090Z"
                 }
             ]
         },
