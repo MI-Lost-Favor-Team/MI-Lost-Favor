@@ -1,45 +1,45 @@
 
 
-PlayerEvents.respawned(event => {
-    if(event.isEndConquered()) return
-    let player = event.player
-    let level = event.level
-    if (level.isClientSide()) return
-    let lastGrave = getLastGrave(player)
+// PlayerEvents.respawned(event => {
+//     if(event.isEndConquered()) return
+//     let player = event.player
+//     let level = event.level
+//     if (level.isClientSide()) return
+//     let lastGrave = getLastGrave(player)
 
-    if (lastGrave) {
+//     if (lastGrave) {
 
-        let gravePos = lastGrave.getPos()
-        let graveDim = lastGrave.getWorldRegistryKey().location().toString()
+//         let gravePos = lastGrave.getPos()
+//         let graveDim = lastGrave.getWorldRegistryKey().location().toString()
 
-        let spiritItem = Item.of("milf:bound_spirit")
-        let data = new $CompoundTag()
+//         let spiritItem = Item.of("milf:bound_spirit")
+//         let data = new $CompoundTag()
 
-        let gravePosData = new $CompoundTag()
-        gravePosData.putInt("x", gravePos.x)
-        gravePosData.putInt("y", gravePos.y)
-        gravePosData.putInt("z", gravePos.z)
+//         let gravePosData = new $CompoundTag()
+//         gravePosData.putInt("x", gravePos.x)
+//         gravePosData.putInt("y", gravePos.y)
+//         gravePosData.putInt("z", gravePos.z)
 
-        gravePosData.putString("dimension", graveDim)
+//         gravePosData.putString("dimension", graveDim)
 
-        data.put("gravePos", gravePosData)
-        spiritItem.set($DataComponents.CUSTOM_DATA, data)
+//         data.put("gravePos", gravePosData)
+//         spiritItem.set($DataComponents.CUSTOM_DATA, data)
 
-        player.getInventory().add(spiritItem)
-    }
+//         player.getInventory().add(spiritItem)
+//     }
     
-})
+// })
 
-function getLastGrave(player) {
-    let profile = new $ResolvableProfile(player.getGameProfile())
-    let graves = new $ArrayList($DeathInfoManager.INSTANCE.getBackupData(profile))
+// function getLastGrave(player) {
+//     let profile = new $ResolvableProfile(player.getGameProfile())
+//     let graves = new $ArrayList($DeathInfoManager.INSTANCE.getBackupData(profile))
 
-    graves.removeIf(graveComponent => graveComponent.getStatus() != $GraveStatus.UNCLAIMED)
-    if (graves.isEmpty()) {
-        return null
-    }
+//     graves.removeIf(graveComponent => graveComponent.getStatus() != $GraveStatus.UNCLAIMED)
+//     if (graves.isEmpty()) {
+//         return null
+//     }
 
-    let lastGrave = graves.getLast()
+//     let lastGrave = graves.getLast()
 
-    return lastGrave
-}
+//     return lastGrave
+// }

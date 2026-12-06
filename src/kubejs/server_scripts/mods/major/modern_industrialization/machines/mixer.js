@@ -36,6 +36,21 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
+        energy: 2, time: 100, machine: "modern_industrialization:mixer",
+        inputItems: [
+            [{ item: "ae2:charged_certus_quartz_crystal" }, 1],
+            [{ item: "ae2:certus_quartz_dust" }, 1],
+
+        ],
+        inputFluids: [
+            [{ fluid: "minecraft:water" }, 250]
+        ],
+        outputItems: [
+            [{ item: "ae2:certus_quartz_crystal" }, 2]
+        ]
+    })
+
+    miMachineRecipe(event, {
         energy:2, time:100, machine:"modern_industrialization:mixer",
         inputItems:[
             [{item:"modern_industrialization:salt_dust"}],

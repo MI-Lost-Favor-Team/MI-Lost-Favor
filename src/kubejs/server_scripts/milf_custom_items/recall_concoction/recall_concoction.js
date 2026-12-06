@@ -77,33 +77,33 @@ ServerEvents.tags('block', event => {
 })
 
 
-BlockEvents.rightClicked(event => {
-    if (event.getHand() == "OFF_HAND") return
-    if (event.player.mainHandItem.id != "milf:recall_concoction") return
-    let item = event.getItem()
-    if (event.player.cooldowns.isOnCooldown(item)) return
+// BlockEvents.rightClicked(event => {
+//     if (event.getHand() == "OFF_HAND") return
+//     if (event.player.mainHandItem.id != "milf:recall_concoction") return
+//     let item = event.getItem()
+//     if (event.player.cooldowns.isOnCooldown(item)) return
 
-    if (!event.block.hasTag("milf:recall_concoction_block")) return
+//     if (!event.block.hasTag("milf:recall_concoction_block")) return
 
-    let {player, level} = event
-    let playerPos = player.position()
-    let { x, y, z } = playerPos
+//     let {player, level} = event
+//     let playerPos = player.position()
+//     let { x, y, z } = playerPos
 
-    let data = new $CompoundTag()
+//     let data = new $CompoundTag()
 
-    data.putDouble("x", x)
-    data.putDouble("y", y)
-    data.putDouble("z", z)
+//     data.putDouble("x", x)
+//     data.putDouble("y", y)
+//     data.putDouble("z", z)
 
-    // data.putFloat("xRot", player.xRot)
-    // data.putFloat("yRot", player.yRot)
+//     // data.putFloat("xRot", player.xRot)
+//     // data.putFloat("yRot", player.yRot)
 
-    data.putString("dimension", level.dimension.toString())
+//     data.putString("dimension", level.dimension.toString())
 
-    player.persistentData.put("milf_recall_concoction_return_data", data)
+//     player.persistentData.put("milf_recall_concoction_return_data", data)
 
-    sendImmersiveMessage(Text.translatable("milf.recall_concoction.new_pos"), player, Object.assign({}, DEFAULT_CHUNK_CLAIM_NOTIFICATION_STYLE, { duration: 2.5 }) , event.server)
+//     sendImmersiveMessage(Text.translatable("milf.recall_concoction.new_pos"), player, Object.assign({}, DEFAULT_CHUNK_CLAIM_NOTIFICATION_STYLE, { duration: 2.5 }) , event.server)
 
-    event.cancel(true)
-})
+//     event.cancel(true)
+// })
 

@@ -182,13 +182,33 @@ ItemEvents.modification(event => {
             ]
         },
         silver: {
-            durability: 561,
+            durability: 691,
             items: [
                 "embers:silver_sword",
                 "embers:silver_pickaxe",
                 "embers:silver_axe",
                 "embers:silver_shovel",
                 "embers:silver_hoe"
+            ]
+        },
+        thaumium: {
+            durability: 7001 - 6106,
+            items: [
+                "thaumaturge:thaumium_sword",
+                "thaumaturge:thaumium_pickaxe",
+                "thaumaturge:thaumium_axe",
+                "thaumaturge:thaumium_shovel",
+                "thaumaturge:thaumium_hoe"
+            ]
+        },
+        steel: {
+            durability: 1000 * 1 + 120 * 2 + 13 * 3 + 4 * 5,
+            items: [
+                "immersiveengineering:sword_steel",
+                "immersiveengineering:pickaxe_steel",
+                "immersiveengineering:axe_steel",
+                "immersiveengineering:shovel_steel",
+                "immersiveengineering:hoe_steel"
             ]
         }
     }).forEach(([material, data]) => {

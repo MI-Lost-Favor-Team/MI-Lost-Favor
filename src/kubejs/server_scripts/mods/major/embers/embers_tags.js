@@ -18,6 +18,8 @@ ServerEvents.tags('item', event => {
     event.add("embers:aspectus", "embers:codebreaking_slate")
 
 
+    event.add("embers:augmentables/tools", "#simplyswords:swords")
+
 })
 
 ServerEvents.tags('block', event => {
