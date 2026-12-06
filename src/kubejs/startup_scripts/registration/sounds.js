@@ -9,7 +9,7 @@ StartupEvents.registry('sound_event', event => {
     event.create('milf:reels_tick')
     event.create('milf:coin_spin')
 
-    event.create("milf:whisper")
-    event.create("milf:static")
+    //event.create("milf:whisper")
+    //event.create("milf:static")
     event.create("milf:error")
 })

@@ -138,18 +138,18 @@ createNewItem("fishnets", { itemType: "leggings", material: 'milf:egg', stackSiz
 
 createNewItem('flint_pickaxe', { stackSize: 1, itemType: "pickaxe", tool: { tier: "flint" }, lang: { "ru_ru": "Кремнёвая кирка" } })
 
-createNewItem('ms_s_second_order', {
-    stackSize: 1, itemType: "sword", lang: { "en_us": "Ms S's Second Order", "ru_ru": "Второй приказ мисс S" },
-    use: {
-        animation: "spear",
-        duration: 100000,
-    },
-    tool: {
-        tier: "s_silver", 
-        attackDamageBaseline: 8,
-        speedBaseline: -0.7
-    } 
-})
+// createNewItem('ms_s_second_order', {
+//     stackSize: 1, itemType: "sword", lang: { "en_us": "Ms S's Second Order", "ru_ru": "Второй приказ мисс S" },
+//     use: {
+//         animation: "spear",
+//         duration: 100000,
+//     },
+//     tool: {
+//         tier: "s_silver", 
+//         attackDamageBaseline: 8,
+//         speedBaseline: -0.7
+//     } 
+// })
 
 createNewItem('grappling_gun', {
     stackSize: 1, lang: { "ru_ru": "Крюкомёт" }, use: {
@@ -161,7 +161,7 @@ createNewItem('grappling_gun', {
 createNewItem('zipped_zipline', { stackSize: 19, lang: { "ru_ru": "Свёрнутый зиплайн" } })
 
 //createNewItem('mi_upgrader', { stackSize: 1, lang: { "en_us": "MI Upgrader", "ru_ru": "Улучшатель MI" } })
-createNewItem('mi_replacer', { stackSize: 1, lang: { "en_us": "MI Replacer En Masse", "ru_ru": "Массовый заменитель MI" } })
+//createNewItem('mi_replacer', { stackSize: 1, lang: { "en_us": "MI Replacer En Masse", "ru_ru": "Массовый заменитель MI" } })
 
 createNewItem('pet_rock_on_a_leash', { stackSize: 1, maxDamage:25, lang: { "en_us": "Pet Rock on a Leash", "ru_ru": "Питомец Камень на Поводке" } })
 createNewItem('pet_rock', { stackSize: 1, lang: { "en_us": "Pet Rock", "ru_ru": "Питомец Камень" } })
@@ -305,7 +305,7 @@ createNewItem('noseamination', {
 createNewItem('divine_mint', { stackSize: 1, lang: { "ru_ru": "Божественный монетный двор" } })
 createNewItem('divine_coin', { stackSize: 1, lang: { "ru_ru": "Божественная монета" } })
 
-createNewItem('bound_spirit', { stackSize: 1, lang: { "ru_ru": "Связанный дух" }, food: { nutrition: 4, saturation: 1, alwaysEdible: true } })
+//createNewItem('bound_spirit', { stackSize: 1, lang: { "ru_ru": "Связанный дух" }, food: { nutrition: 4, saturation: 1, alwaysEdible: true } })
 createNewItem('nutmeg', { stackSize: 62, lang: { "ru_ru": "Мускатный орех" } })
 
 createNewItem("bits_mold", { lang: { "en_us": "Bits Mold", "ru_ru": "Форма для фрагментов" } })
