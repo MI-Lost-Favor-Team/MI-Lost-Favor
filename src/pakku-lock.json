@@ -1553,6 +1553,48 @@
             ]
         },
         {
+            "pakku_id": "DabYZU6k2rB2mbFp",
+            "pakku_links": [
+                "MOVpu702G3va74EB"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "ars-numerichud"
+            },
+            "name": {
+                "curseforge": "Ars NumericHUD"
+            },
+            "id": {
+                "curseforge": "1221985"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "arsnumerichud-1.0.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7194/728/arsnumerichud-1.0.2.jar",
+                    "id": "7194728",
+                    "parent_id": "1221985",
+                    "hashes": {
+                        "sha1": "7d0210119042bbf6c4dbc47daf1b696a7a4d5577",
+                        "md5": "ba4df220df7265dde73c02e41360e931"
+                    },
+                    "required_dependencies": [
+                        "401955"
+                    ],
+                    "size": 52666,
+                    "date_published": "2025-11-07T07:48:03.133Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "HJdID5A0KlzZuB1X",
             "pakku_links": [
                 "rUStE5dEwPYo3G57"
@@ -10323,7 +10365,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milf_additions-0.2.1.jar",
+                    "file_name": "milf_additions-0.3.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10331,18 +10373,18 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10033/79/milf_additions-0.2.1.jar",
-                    "id": "10033079",
+                    "url": "https://edge.forgecdn.net/files/10097/992/milf_additions-0.3.0.jar",
+                    "id": "10097992",
                     "parent_id": "1707799",
                     "hashes": {
-                        "sha1": "7f1065a21ff775c5d21f9559756e14bf388fbb4a",
-                        "md5": "bbbdfb774fbe8b93844b6df068caff95"
+                        "sha1": "bced7bb9297c33d820c5827a6de81bef4a578bfc",
+                        "md5": "d31f7665985f82eb9547da49c30c202a"
                     },
                     "required_dependencies": [
                         "405388"
                     ],
-                    "size": 1041239,
-                    "date_published": "2026-12-04T12:44:27.560Z"
+                    "size": 1412806,
+                    "date_published": "2026-12-06T21:33:55.827Z"
                 }
             ]
         },
@@ -11142,16 +11184,16 @@
                         "1.21.1"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9844/460/Modern-Retexturization.zip",
-                    "id": "9844460",
+                    "url": "https://edge.forgecdn.net/files/10097/282/Modern-Retexturization.zip",
+                    "id": "10097282",
                     "parent_id": "1554509",
                     "hashes": {
-                        "sha1": "e852e835d54151d5071553e07278d8e2796fdc9e",
-                        "md5": "71782f78f87b542f24f7e42979885f8b"
+                        "sha1": "7bcbbec543fd724d4069548cce7b3e9cc76e22ea",
+                        "md5": "c1138f8a0e646f3b36dd2603e5c55e58"
                     },
                     "required_dependencies": [],
-                    "size": 1033595,
-                    "date_published": "2026-11-27T09:04:05.883Z"
+                    "size": 1034672,
+                    "date_published": "2026-12-06T21:06:56.470Z"
                 }
             ]
         },
@@ -11206,7 +11248,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modonomicon-1.21.1-neoforge-1.123.2.jar",
+                    "file_name": "modonomicon-1.21.1-neoforge-1.123.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11214,16 +11256,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9915/764/modonomicon-1.21.1-neoforge-1.123.2.jar",
-                    "id": "9915764",
+                    "url": "https://edge.forgecdn.net/files/10095/804/modonomicon-1.21.1-neoforge-1.123.3.jar",
+                    "id": "10095804",
                     "parent_id": "538392",
                     "hashes": {
-                        "sha1": "84d3fdb72ff4abfeb8e06102cc56e1e289f55d1b",
-                        "md5": "b941e722a0874a566521267f30dba51a"
+                        "sha1": "20b6a603f7cb23f81189bee63786220191851a99",
+                        "md5": "3ba487393bd617edf2f5d5fb4b4cd8f0"
                     },
                     "required_dependencies": [],
-                    "size": 2433732,
-                    "date_published": "2026-11-29T17:47:15.353Z"
+                    "size": 2434122,
+                    "date_published": "2026-12-06T20:11:18.363Z"
                 }
             ]
         },
@@ -11389,7 +11431,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "moonlight-1.21.1-3.9.2-neoforge.jar",
+                    "file_name": "moonlight-1.21.1-3.9.3-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11397,16 +11439,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9960/768/moonlight-1.21.1-3.9.2-neoforge.jar",
-                    "id": "9960768",
+                    "url": "https://edge.forgecdn.net/files/10089/577/moonlight-1.21.1-3.9.3-neoforge.jar",
+                    "id": "10089577",
                     "parent_id": "499980",
                     "hashes": {
-                        "sha1": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
-                        "md5": "b2ef100a6ca760cd83881643b4a1e743"
+                        "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
+                        "md5": "70c65745ca86825c3a87af316c4dca65"
                     },
                     "required_dependencies": [],
-                    "size": 2392620,
-                    "date_published": "2026-12-02T02:26:49.817Z"
+                    "size": 2394264,
+                    "date_published": "2026-12-06T15:58:50.403Z"
                 }
             ]
         },
@@ -14881,7 +14923,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14889,18 +14931,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9758/733/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-                    "id": "9758733",
+                    "url": "https://edge.forgecdn.net/files/10094/307/sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
+                    "id": "10094307",
                     "parent_id": "422301",
                     "hashes": {
-                        "sha1": "f6ac97e9792aaa57c6988f12d45c8c06a44f7380",
-                        "md5": "267f2eb49b770e9f6765b01658907769"
+                        "sha1": "b11fae18caad555e9a5c6a64a1533a5049249723",
+                        "md5": "6b98fc16c75549aa956617fe0d2f995a"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 1272053,
-                    "date_published": "2026-11-22T19:28:06.897Z"
+                    "size": 1375359,
+                    "date_published": "2026-12-06T19:26:48.393Z"
                 }
             ]
         },
@@ -14919,7 +14961,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+                    "file_name": "sophisticatedcore-1.21.1-1.5.45.2513.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14927,16 +14969,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9893/448/sophisticatedcore-1.21.1-1.5.44.2506.jar",
-                    "id": "9893448",
+                    "url": "https://edge.forgecdn.net/files/10093/769/sophisticatedcore-1.21.1-1.5.45.2513.jar",
+                    "id": "10093769",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "6dafe753af446add8477b294f6ae47cfbb9a70d0",
-                        "md5": "a5f0a863dc197499fce13a6e14e3a598"
+                        "sha1": "00c7a4681fce5a3c1daf74a7ed2d77599447a60c",
+                        "md5": "165abb5e4d5f6be450c7f61b00e41487"
                     },
                     "required_dependencies": [],
-                    "size": 1857408,
-                    "date_published": "2026-11-29T13:08:18.893Z"
+                    "size": 1881267,
+                    "date_published": "2026-12-06T19:17:28.190Z"
                 }
             ]
         },
@@ -14955,7 +14997,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
+                    "file_name": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14963,18 +15005,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9922/514/sophisticatedstorage-1.21.1-1.6.24.2256.jar",
-                    "id": "9922514",
+                    "url": "https://edge.forgecdn.net/files/10094/567/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+                    "id": "10094567",
                     "parent_id": "619320",
                     "hashes": {
-                        "sha1": "67fe110596f258bfb7c54908e1c6b8e05f48f23f",
-                        "md5": "d07f289b96ddf0c05bbe5c7b3777731d"
+                        "sha1": "5b51cf3b167466bf1a072de7ca68b7058e37c247",
+                        "md5": "127997e9d7b989bdec253ea59a6220a3"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 2115477,
-                    "date_published": "2026-11-30T00:46:19.410Z"
+                    "size": 2118810,
+                    "date_published": "2026-12-06T19:35:14.773Z"
                 }
             ]
         },
