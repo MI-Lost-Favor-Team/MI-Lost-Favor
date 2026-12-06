@@ -8,8 +8,7 @@
   "y": 21.54,
   "deps": {
     "all": [
-      "magic_step_i/anima_caster_tome",
-      "bronze_age/flint_and_steel"
+      "magic_step_i/anima_caster_tome"
     ]
   },
   "tasks": [
