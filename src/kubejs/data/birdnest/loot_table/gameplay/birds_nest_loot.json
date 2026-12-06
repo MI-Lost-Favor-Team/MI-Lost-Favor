@@ -165,17 +165,7 @@
 				},
 				{
 					"type": "item",
-					"name": "minecraft:diamond",
-					"conditions": [
-						{
-							"condition": "random_chance",
-							"chance": 0.04
-						}
-					]
-				},
-				{
-					"type": "item",
-					"name": "minecraft:emerald",
+					"name": "paganbless:runic_charge",
 					"conditions": [
 						{
 							"condition": "random_chance",
@@ -410,25 +400,6 @@
 						{
 							"condition": "random_chance",
 							"chance": 0.50
-						}
-					]
-				},
-				{
-					"type": "item",
-					"name": "minecraft:redstone",
-					"functions": [
-						{
-							"function": "set_count",
-							"count": {
-								"min": 1,
-								"max": 2
-							}
-						}
-					],
-					"conditions": [
-						{
-							"condition": "random_chance",
-							"chance": 0.0625
 						}
 					]
 				},
