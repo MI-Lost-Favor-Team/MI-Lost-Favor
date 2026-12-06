@@ -1,0 +1,21 @@
+{
+  "title": "<lang key=ars_hex.glyph_name.glyph_soul_shatter>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.glyph_soul_shatter.desc>"
+  ],
+  "icon": "ars_hex:glyph_soul_shatter",
+  "x": 139.6,
+  "y": 32.7,
+  "deps": {
+    "all": [
+      "magic_step_ii/spell_turret"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "shape": "star",
+  "size": 1.25
+}
