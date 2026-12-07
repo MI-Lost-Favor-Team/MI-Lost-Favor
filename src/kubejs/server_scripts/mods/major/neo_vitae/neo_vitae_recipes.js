@@ -89,11 +89,41 @@ ServerEvents.recipes(event => {
         return changed
     }
 
+    const vitaeMiDustMetals = [
+        "iron", "gold", "copper", "antimony", "iridium", "lead",
+        "nickel", "platinum", "tin", "titanium", "tungsten", "uranium"
+    ]
+
+    const vitaeOutputKeys = ["output", "outputs", "guaranteed_outputs", "chance_outputs"]
+
+    function patchVitaeDustOutputs(node) {
+        if (Array.isArray(node)) {
+            return node.map(patchVitaeDustOutputs).some(Boolean)
+        }
+        if (!node || typeof node !== "object") return false
+
+        let changed = false
+        vitaeMiDustMetals.forEach(metal => {
+            if (node.id == `neovitae:${metal}_dust`) {
+                node.id = `modern_industrialization:${metal}_dust`
+                changed = true
+            }
+        })
+
+        Object.values(node).forEach(child => {
+            if (patchVitaeDustOutputs(child)) changed = true
+        })
+        return changed
+    }
+
     event.forEachRecipe({ or: [{ mod: "neovitae" }, { mod: "animusnv" }] }, recipe => {
         const json = JSON.parse(recipe.json)
         let changed = false
         vitaeInputKeys.forEach(key => {
             if (patchVitaeIngredients(json[key])) changed = true
+        })
+        vitaeOutputKeys.forEach(key => {
+            if (patchVitaeDustOutputs(json[key])) changed = true
         })
         if (changed) {
             event.remove({ id: recipe.getId() })
