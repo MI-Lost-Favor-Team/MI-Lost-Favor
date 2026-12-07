@@ -77,7 +77,7 @@ function vitaeBuildMaterialRecipes(mat) {
     let gravel = has("gravel") ? vitaeMaterialItemId(mat, "gravel") : null
     let dust = vitaeMaterialDustId(mat)
 
-    let result = { smelting: [], athanor: [], alchemy: [] }
+    let result = { smelting: [], athanor: [], alchemy: [], removed: [] }
 
     if (mat.smelt_to && has("dust") && !vitaeHasExternalDust(mat)) {
         let dustInput = vitaeMaterialItemId(mat, "dust")
@@ -115,8 +115,8 @@ function vitaeBuildMaterialRecipes(mat) {
     if (gravel && dust) {
         athanor(`cutting_fluids/dusts_from_gravel_${name}`, { tag: `c:gravels/${name}` }, vitaeCuttingFluids, dust, 1, null, 0, false)
     }
-    if (dust && mat.ingot_tag) {
-        athanor(`cutting_fluids/dusts_from_ingot_${name}`, { tag: mat.ingot_tag }, vitaeCuttingFluids, dust, 1, null, 0, false)
+    if (mat.ingot_tag) {
+        result.removed.push(`neovitae:athanor/cutting_fluids/dusts_from_ingot_${name}`)
     }
     if (!fragment && dust) {
         if (mat.ore_tag) {
@@ -167,6 +167,7 @@ ServerEvents.recipes(event => {
         event.remove({ id: `neovitae:materials/smelting_${mat.name}_dust` })
         event.remove({ id: `neovitae:materials/blasting_${mat.name}_dust` })
         recipes.athanor.concat(recipes.alchemy).forEach(entry => event.remove({ id: entry.id }))
+        recipes.removed.forEach(id => event.remove({ id: id }))
 
         recipes.smelting.forEach(entry => {
             if (!Item.exists(entry.output)) return
