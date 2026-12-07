@@ -425,6 +425,8 @@ The only solution is to make them less sound.`)
     event.add('advancements.milf.no_pane_no_gain.description', 'Eat a Glass Shard. Dietary fiberglass')
     event.add('advancements.milf.unhealthy_lifestyle.title', 'Unhealthy Lifestyle')
     event.add('advancements.milf.unhealthy_lifestyle.description', 'Die from a Glass Shard. Not part of a balanced diet')
+    event.add('advancements.milf.needle_in_a_haystack.title', 'Needle in a Haystack')
+    event.add('advancements.milf.needle_in_a_haystack.description', 'Make a Needle. Now try not to drop it')
     event.add('death.attack.milf.glass_shard', '%1$s tried to invent a seventh food group')
 })
 

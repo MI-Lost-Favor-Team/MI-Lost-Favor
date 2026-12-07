@@ -1,0 +1,36 @@
+{
+  "parent": "milf:heavy_metal",
+  "display": {
+    "icon": {
+      "id": "milf:needle",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.milf.needle_in_a_haystack.title"
+    },
+    "description": {
+      "translate": "advancements.milf.needle_in_a_haystack.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "needle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "milf:needle"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "needle"
+    ]
+  ]
+}

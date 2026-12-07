@@ -423,5 +423,7 @@ ClientEvents.lang('ru_ru', event => {
     event.add('advancements.milf.no_pane_no_gain.description', 'Съешь осколок стекла. И в рот тоже попало')
     event.add('advancements.milf.unhealthy_lifestyle.title', 'Нездоровый образ жизни')
     event.add('advancements.milf.unhealthy_lifestyle.description', 'Умри от осколка стекла. Сбалансированное питание - это не про тебя')
+    event.add('advancements.milf.needle_in_a_haystack.title', 'Кощеева игла')
+    event.add('advancements.milf.needle_in_a_haystack.description', 'Сделай иглу. Утку, зайца и сундук на дубе ищи сам')
     event.add('death.attack.milf.glass_shard', 'Желудок %1$s не признал стекло группой питания')
 })
