@@ -556,7 +556,23 @@ ServerEvents.recipes(event => {
         event.custom(recipe)
     }
 
+    milfShaped(event, {
+        pattern: [
+            'SPS',
+            'PTP',
+            'SPS'
+        ],
+        key: {
+            P: { item: "modern_industrialization:steel_large_plate" },
+            S: { item: "modern_industrialization:steel_rod" },
+            T: { item: "modern_industrialization:large_tank" },
+        },
+        outputItems: [[{ id: "sophisticatedstorage:tank" }, 1]],
+        removeRecipe: true
+    })
+
     let storageTypes = [
+        "tank",
         "barrel",
         "chest",
         "shulker_box",

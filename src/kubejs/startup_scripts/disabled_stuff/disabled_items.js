@@ -155,12 +155,6 @@ global.disabledItems = [
     new DisabledItemBuilder("sophisticatedbackpacks:inception_upgrade"),
     new DisabledItemBuilder("sophisticatedcore:ender_linker"),
 
-    new DisabledItemBuilder("sophisticatedstorage:tank"),
-    new DisabledItemBuilder("sophisticatedstorage:copper_tank"),
-    new DisabledItemBuilder("sophisticatedstorage:iron_tank"),
-    new DisabledItemBuilder("sophisticatedstorage:gold_tank"),
-    new DisabledItemBuilder("sophisticatedstorage:diamond_tank"),
-    new DisabledItemBuilder("sophisticatedstorage:netherite_tank"),
 
 
     //#endregion
@@ -387,6 +381,12 @@ global.disabledItems = [
     new DisabledItemBuilder("functionalstorage:max_storage_upgrade"),
     new DisabledItemBuilder("functionalstorage:ender_drawer"),
     new DisabledItemBuilder("functionalstorage:armory_cabinet"),
+    new DisabledItemBuilder("functionalstorage:fluid_1"),
+    new DisabledItemBuilder("functionalstorage:fluid_2"),
+    new DisabledItemBuilder("functionalstorage:fluid_4"),
+    new DisabledItemBuilder("functionalstorage:framed_fluid_1"),
+    new DisabledItemBuilder("functionalstorage:framed_fluid_2"),
+    new DisabledItemBuilder("functionalstorage:framed_fluid_4"),
 
     //#endregion
 
