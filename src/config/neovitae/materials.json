@@ -497,5 +497,257 @@
     "generative": true,
     "gen_ore": "",
     "gen_raw": ""
+  },
+  {
+    "name": "azurite",
+    "color": "#302A8D",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_xp": 0.0,
+    "ore_tag": "c:ores/azurite",
+    "raw_tag": "c:raw_materials/azurite",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "blazing_quartz",
+    "color": "#E9622B",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "malum:blazing_quartz",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/blazing_quartz",
+    "ingot_tag": "c:gems/blazing_quartz",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "brilliance",
+    "color": "#5FE6C8",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_xp": 0.0,
+    "ore_tag": "c:ores/brilliance",
+    "raw_tag": "c:raw_materials/brilliance",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "citrine",
+    "color": "#8C4E03",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:citrine_shard",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/citrine",
+    "ingot_tag": "c:gems/citrine",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "cthonic_gold",
+    "color": "#B07A2E",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_xp": 0.0,
+    "ore_tag": "c:ores/cthonic_gold",
+    "raw_tag": "c:raw_materials/cthonic_gold",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "enderitium",
+    "color": "#D5DA94",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "legendary_monsters:enderitium_gem",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/enderitium",
+    "ingot_tag": "c:gems/enderitium",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "etherium",
+    "color": "#D5DA94",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "enigmaticlegacyplus:etherium_ingot",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/etherium",
+    "raw_tag": "c:raw_materials/etherium",
+    "ingot_tag": "c:ingots/etherium",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "malachite",
+    "color": "#23CF89",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:raw_malachite",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/malachite",
+    "raw_tag": "c:raw_materials/malachite",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "moonstone",
+    "color": "#505964",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:moonstone_shard",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/moonstone",
+    "ingot_tag": "c:gems/moonstone",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "onyx",
+    "color": "#0A152F",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:onyx_shard",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/onyx",
+    "ingot_tag": "c:gems/onyx",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "paltaeria",
+    "color": "#009AA1",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:paltaeria_fragments",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/paltaeria",
+    "ingot_tag": "c:gems/paltaeria",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "shimmerstone",
+    "color": "#FFC821",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:shimmerstone_gem",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/shimmerstone",
+    "ingot_tag": "c:gems/shimmerstone",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "soulstone",
+    "color": "#C04FB0",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_xp": 0.0,
+    "ore_tag": "c:ores/soulstone",
+    "raw_tag": "c:raw_materials/soulstone",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "stratine",
+    "color": "#723232",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:stratine_fragments",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/stratine",
+    "ingot_tag": "c:gems/stratine",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
+  },
+  {
+    "name": "topaz",
+    "color": "#005481",
+    "stages": [
+      "fragment",
+      "gravel",
+      "dust"
+    ],
+    "smelt_to": "spectrum:topaz_shard",
+    "smelt_xp": 0.7,
+    "ore_tag": "c:ores/topaz",
+    "ingot_tag": "c:gems/topaz",
+    "dust_yield_from_ore": 3,
+    "generative": true,
+    "gen_ore": "",
+    "gen_raw": ""
   }
 ]
