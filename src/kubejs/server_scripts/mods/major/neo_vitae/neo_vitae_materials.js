@@ -113,7 +113,7 @@ function vitaeBuildMaterialRecipes(mat) {
         athanor(`resonator/gravels_${name}`, { tag: `c:fragments/${name}` }, vitaeResonator, gravel, 1, "neovitae:corrupted_tiny_dust", 0.5, false)
     }
     if (gravel && dust) {
-        athanor(`cutting_fluids/dusts_from_gravel_${name}`, { tag: `c:gravels/${name}` }, vitaeCuttingFluids, dust, 1, null, 0, false)
+        athanor(`cutting_fluids/dusts_from_gravel_${name}`, { tag: `c:ore_gravels/${name}` }, vitaeCuttingFluids, dust, 1, null, 0, false)
     }
     if (mat.ingot_tag) {
         result.removed.push(`neovitae:athanor/cutting_fluids/dusts_from_ingot_${name}`)
@@ -145,7 +145,7 @@ function vitaeBuildMaterialRecipes(mat) {
 function vitaeLoadMaterials() {
     let materials = JSON.parse(String(JsonIO.readString(vitaeMaterialsConfigPath)))
     let seen = {}
-    return materials.concat(vitaeRecipeOnlyMaterials).filter(mat => {
+    return materials.filter(mat => {
         if (!mat.name || !mat.stages || mat.stages.length == 0 || seen[mat.name]) return false
         seen[mat.name] = true
         return true
@@ -155,7 +155,7 @@ function vitaeLoadMaterials() {
 ServerEvents.recipes(event => {
     let materials
     try {
-        materials = vitaeLoadMaterials()
+        materials = vitaeLoadMaterials().concat(vitaeRecipeOnlyMaterials)
     } catch (e) {
         console.error(`[neo_vitae_materials] Could not read ${vitaeMaterialsConfigPath}, Neovitae's generated recipes are left untouched: ${e}`)
         return
@@ -197,6 +197,35 @@ ServerEvents.recipes(event => {
         recipes.alchemy.forEach(entry => {
             patchVitaeIngredients(entry.json.input)
             event.custom(entry.json).id(entry.id)
+        })
+    })
+})
+
+ServerEvents.tags('item', event => {
+    let materials
+    try {
+        materials = vitaeLoadMaterials()
+    } catch (e) {
+        console.error(`[neo_vitae_materials] Could not read ${vitaeMaterialsConfigPath}, material tags are left untouched: ${e}`)
+        return
+    }
+
+    let stagePrefixes = { fragment: "fragments", dust: "dusts" }
+
+    materials.forEach(mat => {
+        Object.keys(stagePrefixes).forEach(stage => {
+            if (mat.stages.indexOf(stage) == -1) return
+            let prefix = stagePrefixes[stage]
+            let names = [mat.name].concat((mat.alias_tags || {})[stage] || [])
+            names.forEach(name => event.add(`c:${prefix}`, `#c:${prefix}/${name}`))
+        })
+
+        if (mat.stages.indexOf("gravel") == -1) return
+        let names = [mat.name].concat((mat.alias_tags || {}).gravel || [])
+        names.forEach(name => {
+            event.remove(`c:gravels/${name}`, vitaeMaterialItemId(mat, "gravel"))
+            event.add(`c:ore_gravels/${name}`, vitaeMaterialItemId(mat, "gravel"))
+            event.add("c:ore_gravels", `#c:ore_gravels/${name}`)
         })
     })
 })
