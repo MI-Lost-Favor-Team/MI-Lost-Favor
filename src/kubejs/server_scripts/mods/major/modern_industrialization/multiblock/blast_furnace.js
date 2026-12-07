@@ -106,7 +106,7 @@ ServerEvents.recipes(event => {
         outputFluids: [
             [{ fluid: "modern_industrialization:hydrogen" }, 70],
         ],
-        removeRecipe: true
+        //removeRecipe: true
     })
 
     miMachineRecipe(event, {
