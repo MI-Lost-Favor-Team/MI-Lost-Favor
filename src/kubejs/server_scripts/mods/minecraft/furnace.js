@@ -6,9 +6,12 @@ ServerEvents.recipes(event => {
 
     remove_by_id.forEach(id => {
         event.remove({type: "minecraft:smelting", id: id})
-        
+
     });
-    
+
+    event.remove({ id: "minecraft:glass" })
+    event.smelting("minecraft:glass", "#minecraft:smelts_to_glass").xp(0.1).id("minecraft:glass")
+
 })
 
 KubeJSTweaks.beforeRecipes(event =>{
