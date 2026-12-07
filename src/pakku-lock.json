@@ -5656,7 +5656,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -5675,16 +5675,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10068/69/EuphoriaPatcher-1.11.4-r5.10.1-neoforge.jar",
-                    "id": "10068069",
+                    "url": "https://edge.forgecdn.net/files/10098/620/EuphoriaPatcher-1.11.5-r5.10.1-neoforge.jar",
+                    "id": "10098620",
                     "parent_id": "915902",
                     "hashes": {
-                        "sha1": "4a29d84c994c888217229bc5af56e5c47fed1293",
-                        "md5": "2dde93dc9b0c8bf8abbbf45106610f2e"
+                        "sha1": "9638380d9594dc4eceb064263d04e97ec9a70622",
+                        "md5": "d5081d6646512304a357ed4328ec8906"
                     },
                     "required_dependencies": [],
-                    "size": 4075829,
-                    "date_published": "2026-12-05T20:41:22.477Z"
+                    "size": 4077010,
+                    "date_published": "2026-12-06T22:03:42.963Z"
                 }
             ]
         },
@@ -15715,7 +15715,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+                    "file_name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -15724,16 +15724,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9689/805/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-                    "id": "9689805",
+                    "url": "https://edge.forgecdn.net/files/10099/424/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+                    "id": "10099424",
                     "parent_id": "454372",
                     "hashes": {
-                        "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
-                        "md5": "551350c9cf4efaa11700be1469559feb"
+                        "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
+                        "md5": "02d0617346904552bb763df6bf3b3206"
                     },
                     "required_dependencies": [],
-                    "size": 593501,
-                    "date_published": "2026-11-18T19:29:56.007Z"
+                    "size": 593897,
+                    "date_published": "2026-12-06T22:41:11.720Z"
                 }
             ]
         },
