@@ -4,11 +4,8 @@
     "color": "#D8AF93",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:iron_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/iron",
     "raw_tag": "c:raw_materials/iron",
     "ingot_tag": "c:ingots/iron",
@@ -22,11 +19,8 @@
     "color": "#FCEE4B",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:gold_ingot",
-    "smelt_xp": 1.0,
     "ore_tag": "c:ores/gold",
     "raw_tag": "c:raw_materials/gold",
     "ingot_tag": "c:ingots/gold",
@@ -40,32 +34,12 @@
     "color": "#E77C56",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:copper_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/copper",
     "raw_tag": "c:raw_materials/copper",
     "ingot_tag": "c:ingots/copper",
     "dust_yield_from_ore": 3,
-    "generative": true,
-    "gen_ore": "",
-    "gen_raw": ""
-  },
-  {
-    "name": "coal",
-    "color": "#404040",
-    "stages": [
-      "dust"
-    ],
-    "smelt_to": "minecraft:coal",
-    "smelt_xp": 0.1,
-    "ore_tag": "c:ores/coal",
-    "dust_yield_from_ore": 6,
-    "extra_input_items": [
-      "minecraft:coal"
-    ],
     "generative": true,
     "gen_ore": "",
     "gen_raw": ""
@@ -154,11 +128,8 @@
     "color": "#695C5C",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:antimony_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/antimony",
     "raw_tag": "c:raw_materials/antimony",
     "ingot_tag": "c:ingots/antimony",
@@ -172,10 +143,8 @@
     "color": "#9E4E00",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_xp": 0.0,
     "ore_tag": "c:ores/bauxite",
     "dust_yield_from_ore": 3,
     "generative": true,
@@ -205,11 +174,8 @@
     "color": "#4AEDD9",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:diamond",
-    "smelt_xp": 1.0,
     "ore_tag": "c:ores/diamond",
     "ingot_tag": "c:gems/diamond",
     "dust_yield_from_ore": 3,
@@ -222,11 +188,8 @@
     "color": "#41F384",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:emerald",
-    "smelt_xp": 1.0,
     "ore_tag": "c:ores/emerald",
     "ingot_tag": "c:gems/emerald",
     "dust_yield_from_ore": 3,
@@ -239,11 +202,8 @@
     "color": "#919291",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:iridium_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/iridium",
     "raw_tag": "c:raw_materials/iridium",
     "ingot_tag": "c:ingots/iridium",
@@ -257,11 +217,8 @@
     "color": "#345EC3",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:lapis_lazuli",
-    "smelt_xp": 0.2,
     "ore_tag": "c:ores/lapis",
     "ingot_tag": "c:gems/lapis",
     "display_name": "Lapis Lazuli",
@@ -275,11 +232,8 @@
     "color": "#463D7A",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:lead_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/lead",
     "raw_tag": "c:raw_materials/lead",
     "ingot_tag": "c:ingots/lead",
@@ -293,11 +247,8 @@
     "color": "#684B44",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:lignite_coal",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/lignite_coal",
     "ingot_tag": "c:gems/lignite_coal",
     "dust_yield_from_ore": 3,
@@ -310,10 +261,8 @@
     "color": "#531152",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_xp": 0.0,
     "ore_tag": "c:ores/monazite",
     "dust_yield_from_ore": 3,
     "generative": true,
@@ -325,11 +274,8 @@
     "color": "#8D8C6D",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:nickel_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/nickel",
     "raw_tag": "c:raw_materials/nickel",
     "ingot_tag": "c:ingots/nickel",
@@ -343,11 +289,8 @@
     "color": "#EDD5A4",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:platinum_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/platinum",
     "raw_tag": "c:raw_materials/platinum",
     "ingot_tag": "c:ingots/platinum",
@@ -361,11 +304,8 @@
     "color": "#EDE6DC",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "minecraft:quartz",
-    "smelt_xp": 0.2,
     "ore_tag": "c:ores/quartz",
     "ingot_tag": "c:gems/quartz",
     "display_name": "Nether Quartz",
@@ -397,10 +337,8 @@
     "color": "#80827F",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_xp": 0.0,
     "ore_tag": "c:ores/salt",
     "dust_yield_from_ore": 3,
     "generative": true,
@@ -412,11 +350,8 @@
     "color": "#9293C4",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:tin_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/tin",
     "raw_tag": "c:raw_materials/tin",
     "ingot_tag": "c:ingots/tin",
@@ -430,11 +365,8 @@
     "color": "#BB44C9",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:titanium_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/titanium",
     "raw_tag": "c:raw_materials/titanium",
     "ingot_tag": "c:ingots/titanium",
@@ -448,11 +380,8 @@
     "color": "#323456",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:tungsten_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/tungsten",
     "raw_tag": "c:raw_materials/tungsten",
     "ingot_tag": "c:ingots/tungsten",
@@ -466,11 +395,8 @@
     "color": "#51B90C",
     "stages": [
       "fragment",
-      "gravel",
-      "dust"
+      "gravel"
     ],
-    "smelt_to": "modern_industrialization:uranium_ingot",
-    "smelt_xp": 0.7,
     "ore_tag": "c:ores/uranium",
     "raw_tag": "c:raw_materials/uranium",
     "ingot_tag": "c:ingots/uranium",

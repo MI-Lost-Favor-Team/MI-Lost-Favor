@@ -8,9 +8,8 @@ ServerEvents.recipes(event => {
         "extended_industrialization:large_electric_furnace"
     ]})
 
-    event.remove({ id: /^neovitae:materials\/(smelting|blasting)_(iron|gold|copper|antimony|iridium|lead|nickel|platinum|tin|titanium|tungsten|uranium)_dust$/ })
-
     event.forEachRecipe({ type: 'minecraft:smelting' }, kubeRecipe => {
+        if (String(kubeRecipe.id).startsWith("neovitae:materials/")) return
         let { originalRecipeResult: result, originalRecipeIngredients: ingredients } = kubeRecipe;
         const hasIngredients = Array.isArray(ingredients) ? ingredients.length > 0 : !!ingredients;
         const hasResult = result && result.item && result.item !== 'minecraft:air' && (result.count === undefined || result.count > 0);
