@@ -181,7 +181,23 @@ ServerEvents.recipes(event => {
             R: {item: "modern_industrialization:redstone_crushed_dust"}
         },
         outputItems: [[{ id: "immersiveengineering:component_electronic" }, 1]],
-        removeRecipe: true
+        removeRecipe: true,
+        compatOff: true
+    })
+
+    miMachineRecipe(event, {
+        energy: 2, time: 200, machine: "modern_industrialization:assembler",
+        inputItems: [
+            [{ item: "modern_industrialization:electrum_wire" }, 2],
+            [{ tag: "c:gems/quartz" }, 1],
+            [{ item: "modern_industrialization:rubber_sheet" }, 2],
+            [{ item: "modern_industrialization:analog_circuit" }, 1],
+            [{ tag: "immersiveengineering:treated_wood_slab" }, 2]
+        ],
+        inputFluids: [
+            [{ fluid: "modern_industrialization:molten_redstone" }, 90]
+        ],
+        outputItems: [[{ item: "immersiveengineering:component_electronic" }, 1]]
     })
 
     milfShaped(event, {
