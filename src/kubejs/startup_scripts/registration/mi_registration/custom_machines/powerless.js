@@ -1,17 +1,21 @@
 registerPowerlessMIMachine('multiblock_packer_3000_safety_regulations_edition', {
     itemsIn: true, itemsOut: true, casing: 'sheetmetal_steel_casing',
-    shape: [['AaBaA', 'abbba', 'CbDbC', 'abbba', 'AaBaA'],
-    ['aAAAa', 'b   b', 'b   b', 'b   b', 'aaBaa'],
-    ['BAAAB', 'b   b', 'D   D', 'b   b', 'BBBBB'],
-    ['aAAAa', 'b   b', 'b   b', 'b   b', 'aaBaa'],
-    ['AaBaA', 'abbba', 'Cb#bC', 'abbba', 'AaBaA']],
+    shape: [['caBac', 'abbba', 'CbDbC', 'abbba', 'AaBaA'],
+    ['aAAAa', 'e   e', 'e   e', 'e   e', 'aaBaa'],
+    ['BAAAB', 'e   e', 'd   E', 'e   e', 'BBBBB'],
+    ['aAAAa', 'e   e', 'e   e', 'e   e', 'aaBaa'],
+    ['caBac', 'abbba', 'Cb#bC', 'abbba', 'AaBaA']],
     shapeKeys: {
-        "A": "immersiveengineering:slab_sheetmetal_steel",
+        "A": { id: "immersiveengineering:slab_sheetmetal_steel", stateProperties: { type: "bottom" } },
+        "c": { id: "immersiveengineering:slab_sheetmetal_steel", stateProperties: { type: "top" } },
         "a": { id: "immersiveengineering:sheetmetal_steel", hatches: MI_HATCHES.ALL },
         "B": "immersiveengineering:steel_scaffolding_standard",
-        "b": "xkdeco:hollow_steel_beam",
+        "b": { id: "xkdeco:hollow_steel_beam", stateProperties: { east: "tall", north: "none", south: "none", up: "false", west: "tall" } },
+        "e": { id: "xkdeco:hollow_steel_beam", stateProperties: { east: "none", north: "tall", south: "tall", up: "false", west: "none" } },
         "C": "immersiveengineering:light_engineering",
-        "D": "immersiveengineering:logic_unit"
+        "D": { id: "immersiveengineering:logic_unit", stateProperties: { facing: "south" } },
+        "E": { id: "immersiveengineering:logic_unit", stateProperties: { facing: "west" } },
+        "d": { id: "immersiveengineering:logic_unit", stateProperties: { facing: "east" } }
     },
     pBar: { x: 54, y: 69, name: 'square' },
     //itemInputSlots: [[20, 35, 2, 1], [20, 53, 1, 1], [74, 35, 2, 1], [92, 53, 1, 1], [20, 107, 2, 1], [20, 89, 1, 1], [74, 107, 2, 1], [92, 89, 1, 1]],
@@ -25,15 +29,30 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
     shape: [['       ', '       ', '   A   ', '       ', '       '],
         [' aBbBa ', ' CcccC ', ' CcccC ', ' CcccC ', ' aBDBa '],
         [' dEeEd ', ' cFFFc ', ' cFFFc ', ' cfffc ', ' dGeGd '],
-        [' begeb ', ' cFHFc ', 'AcFhFcA', ' cfIfc ', ' iegei '],
+        [' begeb ', ' cFHFc ', 'JcFhFcj', ' cfIfc ', ' iegei '],
         [' dEeEd ', ' cFFFc ', ' cFFFc ', ' cfffc ', ' dGeGd '],
         [' aB#Ba ', ' CcccC ', ' CcccC ', ' CcccC ', ' aBbBa '],
-        ['       ', '       ', '   A   ', '       ', '       ']],
+        ['       ', '       ', '   K   ', '       ', '       ']],
     shapeKeys: {
         "A": {
             "id": "abyssal_decor:big_deepbronze_grate",
             "hatches": null,
-            "stateProperties": { face: "wall" }
+            "stateProperties": { face: "wall", facing: "north" }
+        },
+        "J": {
+            "id": "abyssal_decor:big_deepbronze_grate",
+            "hatches": null,
+            "stateProperties": { face: "wall", facing: "west" }
+        },
+        "K": {
+            "id": "abyssal_decor:big_deepbronze_grate",
+            "hatches": null,
+            "stateProperties": { face: "wall", facing: "south" }
+        },
+        "j": {
+            "id": "abyssal_decor:big_deepbronze_grate",
+            "hatches": null,
+            "stateProperties": { face: "wall", facing: "east" }
         },
         "a": {
             "id": "abyssal_decor:riveted_deepbronze",
@@ -86,7 +105,8 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         },
         "G": {
             "id": "xkdeco:factory_vent_fan",
-            "hatches": null
+            "hatches": null,
+            "stateProperties": { facing: "up" }
         },
         "g": {
             "id": "embers:archaic_light",
@@ -95,16 +115,17 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "H": {
             "id": "abyssal_decor:tall_deepbronze_spire",
             "hatches": null,
-            "stateProperties": { face: "floor" }
+            "stateProperties": { face: "floor", facing: "west" }
         },
         "h": {
             "id": "abyssal_decor:seabrass_catalyst",
-            "hatches": null
+            "hatches": null,
+            "stateProperties": { facing: "west" }
         },
         "I": {
             "id": "abyssal_decor:tall_deepbronze_spire",
             "hatches": null,
-            "stateProperties": { face: "ceiling" }
+            "stateProperties": { face: "ceiling", facing: "north" }
         },
         "i": {
             "id": "abyssal_decor:deepbronze_trim",

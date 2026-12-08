@@ -1,19 +1,50 @@
 registerMIMachine('enigma_machine', {
     itemsIn: true, itemsOut: true, fluidsIn: true, casing: 'treated_wood_casing',
     shape: [
-        ['AaA', 'BaB', 'bFb', 'bcb', 'BaB', 'DdD'],
-        ['aEa', 'aea', 'FeF', 'cec', 'aea', 'ddd'],
-        ['AaA', 'B#B', 'bCb', 'bcb', 'BaB', 'DdD']
+        ['AJf', 'BaB', 'bFb', 'bcb', 'BaB', 'DdD'],
+        ['IEi', 'ieI', 'Heh', 'jeK', 'ieI', 'ddd'],
+        ['Gag', 'B#B', 'bCb', 'bkb', 'BJB', 'DdD']
     ],
     shapeKeys: {
         "A": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": { down: "false", up: "false" }
+            "stateProperties": { down: "false", east: "true", north: "false", south: "true", up: "false", west: "false" }
+        },
+        "G": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "true", north: "true", south: "false", up: "false", west: "false" }
+        },
+        "f": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "false", north: "false", south: "true", up: "false", west: "true" }
+        },
+        "g": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "false", north: "true", south: "false", up: "false", west: "true" }
         },
         "a": {
             "id": "immersiveengineering:logic_unit",
-            "hatches": null
+            "hatches": null,
+            "stateProperties": { facing: "south" }
+        },
+        "I": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "west" }
+        },
+        "J": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "north" }
+        },
+        "i": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "east" }
         },
         "B": {
             "id": "immersiveengineering:basic_engineering",
@@ -22,17 +53,32 @@ registerMIMachine('enigma_machine', {
         "b": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": { up: "true" }
+            "stateProperties": { east: "none", north: "none", south: "none", up: "true", west: "none" }
         },
         "C": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": { orientation: "vert_up" }
+            "stateProperties": { facing: "north", orientation: "side_down" }
         },
         "c": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": { orientation: "vert_down" }
+            "stateProperties": { facing: "north", orientation: "vert_down" }
+        },
+        "K": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "east", orientation: "vert_down" }
+        },
+        "j": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "west", orientation: "vert_down" }
+        },
+        "k": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "south", orientation: "vert_down" }
         },
         "D": {
             "id": "immersiveengineering:slab_sheetmetal_steel",
@@ -54,7 +100,17 @@ registerMIMachine('enigma_machine', {
         "F": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": { orientation: "side_down" }
+            "stateProperties": { facing: "north", orientation: "vert_up" }
+        },
+        "H": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "east", orientation: "side_down" }
+        },
+        "h": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "west", orientation: "side_down" }
         }
     },
     pBar: { x: 58, y: 33, name: 'enigma_machine' },
