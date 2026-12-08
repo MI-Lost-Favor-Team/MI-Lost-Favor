@@ -2,7 +2,7 @@
   "default": {
     "minimap": "deny",
     "world_map": "deny",
-    "waypoints": "allow",
+    "waypoints": "deny",
     "coordinates": "allow",
     "mapping": "deny",
     "cave_map": "deny",
@@ -37,7 +37,8 @@
       "set": {
         "minimap": "allow",
         "world_map": "allow",
-        "mapping": "allow"
+        "mapping": "allow",
+        "waypoints": "allow"
       }
     },
     {
@@ -49,7 +50,8 @@
       "set": {
         "minimap": "allow",
         "world_map": "allow",
-        "mapping": "allow"
+        "mapping": "allow",
+        "waypoints": "allow"
       }
     }
   ],
