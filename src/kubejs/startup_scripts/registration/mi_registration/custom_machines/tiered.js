@@ -66,7 +66,7 @@ registerTieredMIMachine('machine_assembler', {
                 "b": {
                     "id": "oritech:machine_extender",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\"}"
+                    "stateProperties": { addon_used: "false" }
                 }
             },
             workstationID: "oritech:machine_extender",
@@ -109,17 +109,17 @@ registerTieredMIMachine('machine_assembler', {
                 "D": {
                     "id": "oritech:machine_ultimate_addon",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\",face:\"floor\"}"
+                    "stateProperties": { addon_used: "false", face: "floor" }
                 },
                 "d": {
                     "id": "oritech:machine_extender",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\"}"
+                    "stateProperties": { addon_used: "false" }
                 },
                 "E": {
                     "id": "oritech:machine_ultimate_addon",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\",face:\"ceiling\"}"
+                    "stateProperties": { addon_used: "false", face: "ceiling" }
                 }
             },
             workstationID: "oritech:machine_ultimate_addon",

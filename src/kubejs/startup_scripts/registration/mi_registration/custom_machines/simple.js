@@ -9,7 +9,7 @@ registerMIMachine('enigma_machine', {
         "A": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"false\",up:\"false\"}"
+            "stateProperties": { down: "false", up: "false" }
         },
         "a": {
             "id": "immersiveengineering:logic_unit",
@@ -22,22 +22,22 @@ registerMIMachine('enigma_machine', {
         "b": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"true\"}"
+            "stateProperties": { up: "true" }
         },
         "C": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"vert_up\"}"
+            "stateProperties": { orientation: "vert_up" }
         },
         "c": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"vert_down\"}"
+            "stateProperties": { orientation: "vert_down" }
         },
         "D": {
             "id": "immersiveengineering:slab_sheetmetal_steel",
             "hatches": null,
-            "stateProperties": "{type:\"bottom\"}"
+            "stateProperties": { type: "bottom" }
         },
         "d": {
             "id": "immersiveengineering:sheetmetal_steel",
@@ -54,7 +54,7 @@ registerMIMachine('enigma_machine', {
         "F": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"side_down\"}"
+            "stateProperties": { orientation: "side_down" }
         }
     },
     pBar: { x: 58, y: 33, name: 'enigma_machine' },
@@ -82,27 +82,27 @@ registerMIMachine('radio_transcriber', {
         "B": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"true\"}"
+            "stateProperties": { up: "true" }
         },
         "b": {
             "id": "immersiveengineering:tesla_coil",
             "hatches": null,
-            "stateProperties": "{multiblockslave:\"false\"}"
+            "stateProperties": { multiblockslave: "false" }
         },
         "C": {
             "id": "immersiveengineering:tesla_coil",
             "hatches": null,
-            "stateProperties": "{multiblockslave:\"true\"}"
+            "stateProperties": { multiblockslave: "true" }
         },
         "c": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"true\"}"
+            "stateProperties": { down: "true", up: "true" }
         },
         "D": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"false\"}"
+            "stateProperties": { up: "false" }
         },
         "d": {
             "id": "modern_industrialization:steel_machine_casing_pipe",
@@ -142,16 +142,16 @@ registerMIMachine('steam_cracker', {
     shapeKeys: {
         "A": "immersiveengineering:steel_scaffolding_grate_top",
         "a": "immersiveengineering:fluid_pipe",
-        "B": "immersiveengineering:slab_steel_scaffolding_grate_top",
+        "B": { id: "immersiveengineering:slab_steel_scaffolding_grate_top", stateProperties: { type: "top" } },
         "b": "immersiveengineering:concrete_tile",
         "C": "immersiveengineering:steel_scaffolding_standard",
         "c": { id: "immersiveengineering:sheetmetal_steel", hatches: ["item_output"] },
         "D": "immersiveengineering:sheetmetal_steel",
-        "d": "xkdeco:hollow_steel_beam",
+        "d": { id: "xkdeco:hollow_steel_beam", stateProperties: { up: "false" } },
         "E": { id: "immersiveengineering:sheetmetal_steel", hatches: ["energy_input"] },
         "e": "immersiveengineering:sheetmetal_aluminum",
         "F": { id: "immersiveengineering:sheetmetal_steel", hatches: ["fluid_output"] },
-        "f": "immersiveengineering:slab_storage_steel",
+        "f": { id: "immersiveengineering:slab_storage_steel", stateProperties: { type: "bottom" } },
         "G": { id: "immersiveengineering:sheetmetal_steel", hatches: ["fluid_input"] },
         "g": "immersiveengineering:radiator",
         "H": "immersiveengineering:light_engineering",
@@ -192,7 +192,7 @@ registerMIMachine('chemical_plant', {
         "B": {
             "id": "immersiveengineering:slab_steel_scaffolding_grate_top",
             "hatches": null,
-            "stateProperties": "{type:\"top\"}"
+            "stateProperties": { type: "top" }
         },
         "b": {
             "id": "immersiveengineering:heavy_engineering",
@@ -205,7 +205,7 @@ registerMIMachine('chemical_plant', {
         "c": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"true\"}"
+            "stateProperties": { down: "true", up: "true" }
         },
         "D": {
             "id": "modern_industrialization:reinforced_steel_machine_casing",
@@ -218,17 +218,17 @@ registerMIMachine('chemical_plant', {
         "E": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"false\"}"
+            "stateProperties": { down: "true", up: "false" }
         },
         "e": {
             "id": "immersiveengineering:slab_sheetmetal_aluminum",
             "hatches": null,
-            "stateProperties": "{type:\"bottom\"}"
+            "stateProperties": { type: "bottom" }
         },
         "F": {
             "id": "immersiveengineering:slab_sheetmetal_aluminum",
             "hatches": null,
-            "stateProperties": "{type:\"double\"}"
+            "stateProperties": { type: "double" }
         },
         "f": {
             "id": "modern_industrialization:reinforced_steel_machine_casing",
@@ -253,7 +253,7 @@ registerMIMachine('chemical_plant', {
         "I": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"false\",up:\"false\"}"
+            "stateProperties": { down: "false", up: "false" }
         },
         "J": {
             "id": "modern_industrialization:invar_machine_casing_pipe",
@@ -329,11 +329,11 @@ registerMIMachine('source_alembic', {
         ['  AAAAAAAAA  ', '    aaaaa    ', '  AAAAAAAAA  ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '   BBBBBBB   ', ' AAAAAAAAAAA ', '             ', '             ', '             ', '     bbb     ', '     bbb     ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '  BBBBBBBBB  ', ' AAAAAAAAAAA ', '             ', '     bbb     ', '    bbbbb    ', '   bbCCCbb   ', '   bbCCCbb   ', '   bb   bb   ', '    bbbbb    ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     ccc     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    cbbbc    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '   b  C  b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '  ccAbbbAcc  ', '  DbbCCCbbD  ', ' cAbCCCCCbAc ', ' DbCCCCCCCbD ', ' DbCCCCCCCbD ', ' DbCCCCCC bD ', ' cAb CCC bAc ', '  Dbb C bbD  ', '  ccAbCbAcc  ', '    Db bD    ', '    DAdAD    ', '     b b     ', '     b b     ', '     b b     ', '     A A     ', '     A A     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    cbbbc    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '  b CCCCC b  ', '   b  CC b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     ccc     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     EEE     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    EbbbE    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '   b  C  b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '  EEAbbbAEE  ', '  DbbCCCbbD  ', ' EAbCCCCCbAE ', ' DbCCCCCCCbD ', ' DbCCCCCCCbD ', ' DbCCCCCC bD ', ' cAb CCC bAc ', '  Dbb C bbD  ', '  ccAbCbAcc  ', '    Db bD    ', '    DAdAD    ', '     b b     ', '     b b     ', '     b b     ', '     A A     ', '     A A     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    EbbbE    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '  b CCCCC b  ', '   b  CC b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     EEE     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '  BBBBBBBBB  ', ' AAAAAAAAAAA ', '             ', '     bbb     ', '    bbbbb    ', '   bbCCCbb   ', '   bbCCCbb   ', '   bb   bb   ', '    bbbbb    ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '   BBBBBBB   ', ' AAAAAAAAAAA ', '             ', '             ', '             ', '     bbb     ', '     bbb     ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         ['  AAAAAAAAA  ', '    aaBaa    ', '  AAAAAAAAA  ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
@@ -345,8 +345,9 @@ registerMIMachine('source_alembic', {
         "B": {id: "ars_nouveau:sourcestone", tag: "ars_nouveau:sourcestones"},
         "b": {id: "spectrum:amethyst_glass", tag: "spectrum:gemstone_glass"},
         "C": {id: "spectrum:amethyst_powder_block", tag: "spectrum:gemstone_powder_blocks"},
-        "c": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs"},
-        "D": "ars_additions:sourcestone_wall",
+        "c": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs", stateProperties: { type: "bottom" }},
+        "E": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs", stateProperties: { type: "top" }},
+        "D": {id: "ars_additions:sourcestone_wall", stateProperties: { up: "true" }},
         "d": {id: "minecraft:campfire", tag:  "minecraft:campfires"},
     },
     pBar: { x: 58, y: 33, name: 'arrow' },

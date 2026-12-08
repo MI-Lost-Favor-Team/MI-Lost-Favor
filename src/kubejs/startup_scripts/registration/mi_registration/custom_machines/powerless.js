@@ -33,7 +33,7 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "A": {
             "id": "abyssal_decor:big_deepbronze_grate",
             "hatches": null,
-            "stateProperties": "{face:\"wall\"}"
+            "stateProperties": { face: "wall" }
         },
         "a": {
             "id": "abyssal_decor:riveted_deepbronze",
@@ -42,17 +42,17 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "B": {
             "id": "abyssal_decor:large_deepbronze_pipe",
             "hatches": null,
-            "stateProperties": "{axis:\"x\"}"
+            "stateProperties": { axis: "x" }
         },
         "b": {
             "id": "abyssal_decor:deepbronze_trim",
             "hatches": null,
-            "stateProperties": "{axis:\"y\"}"
+            "stateProperties": { axis: "y" }
         },
         "C": {
             "id": "abyssal_decor:large_deepbronze_pipe",
             "hatches": null,
-            "stateProperties": "{axis:\"y\"}"
+            "stateProperties": { axis: "y" }
         },
         "c": {
             "id": "ae2:quartz_glass",
@@ -61,12 +61,12 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "D": {
             "id": "abyssal_decor:deepbronze_trim",
             "hatches": null,
-            "stateProperties": "{axis:\"z\"}"
+            "stateProperties": { axis: "z" }
         },
         "d": {
             "id": "abyssal_decor:large_deepbronze_pipe",
             "hatches": null,
-            "stateProperties": "{axis:\"z\"}"
+            "stateProperties": { axis: "z" }
         },
         "E": {
             "id": "minecraft:sand",
@@ -95,7 +95,7 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "H": {
             "id": "abyssal_decor:tall_deepbronze_spire",
             "hatches": null,
-            "stateProperties": "{face:\"floor\"}"
+            "stateProperties": { face: "floor" }
         },
         "h": {
             "id": "abyssal_decor:seabrass_catalyst",
@@ -104,12 +104,12 @@ registerPowerlessMIMachine('deepbronze_fish_farm', {
         "I": {
             "id": "abyssal_decor:tall_deepbronze_spire",
             "hatches": null,
-            "stateProperties": "{face:\"ceiling\"}"
+            "stateProperties": { face: "ceiling" }
         },
         "i": {
             "id": "abyssal_decor:deepbronze_trim",
             "hatches": null,
-            "stateProperties": "{axis:\"x\"}"
+            "stateProperties": { axis: "x" }
         }
     },
     pBar: { x: 77, y: 33, name: "fish" },

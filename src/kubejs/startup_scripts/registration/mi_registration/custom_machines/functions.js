@@ -13,37 +13,48 @@ const machineTiersAll = ["bronze", "steel", "electric"]
 
 let miRecipeRegistry = {}
 
+function stateMeetsRequirements(state, requirements) {
+    try {
+        return Block.withProperties(state, requirements) == state
+    } catch (e) {
+        return false
+    }
+}
+
+function stateIsMemberBlock(state, blockEntry) {
+    if (blockEntry.tag) return state.getTags().anyMatch(tagKey => tagKey.location().toString() == blockEntry.tag)
+    return state.getBlock() == Block.getBlock(blockEntry.id)
+}
+
+function stateRequirementMember(event, blockEntry) {
+    let requirements = blockEntry.stateProperties
+    let requirementsText = Object.keys(requirements).map(name => `${name}=${requirements[name]}`).join(", ")
+    let [namespace, path] = blockEntry.id.split(":")
+
+    let tooltip = [Text.translate(`block.${namespace}.${path}`), Text.gray(`Required state: ${requirementsText}`)]
+    if (blockEntry.tag) tooltip.splice(1, 0, Text.gray(`Any block in #${blockEntry.tag}`))
+
+    return event.memberOfCustom.apply(event, [
+        blockEntry.id,
+        state => Block.withProperties(state, requirements),
+        (state, blockEntity) => stateIsMemberBlock(state, blockEntry) && stateMeetsRequirements(state, requirements),
+        `/^${blockEntry.id}$/`
+    ].concat(tooltip))
+}
+
 function shapeMemberOf(event, blockEntry){
 
+    if (typeof blockEntry == "string") return $SimpleMember.forBlockId(blockEntry)
+
     if (blockEntry.id) {
+        if (blockEntry.stateProperties) return stateRequirementMember(event, blockEntry)
+
         if (blockEntry.tag) {
             return $SimpleMember.forBlockTagId(blockEntry.id, blockEntry.tag)
         }
 
-        if (blockEntry.stateProperties) {
-            let propertiesString = blockEntry.stateProperties
-            let propertiesTag = $TagParser.parseTag(propertiesString)
-
-            let stateCompoundTag = new $CompoundTag()
-
-            stateCompoundTag.putString("Name", blockEntry.id)
-            stateCompoundTag.put("Properties",propertiesTag)
-
-            let blockState = $NbtUtils.readBlockState(
-                $BuiltInRegistries.BLOCK.asLookup(),
-                stateCompoundTag
-            )
-
-            if (blockState.isAir()) return $SimpleMember.forBlockId(blockEntry.id)
-            
-
-            return $SimpleMember.forBlockState(blockState)
-        }
-
         return $SimpleMember.forBlockId(blockEntry.id)
     }
-
-    if (typeof blockEntry == "string") return $SimpleMember.forBlockId(blockEntry)
 
     return $SimpleMember.forBlockId("minecraft:bedrock")
 
