@@ -96,4 +96,23 @@ ServerEvents.recipes(event => {
 
     event.remove({ type: 'minecraft:smelting', input: `modern_industrialization:bronze_dust` })
 
+    const hexerei_herbs_for_drying = [
+        ['belladonna_flowers', 200],
+        ['mandrake_flowers', 200],
+        ['mugwort_flowers', 200],
+        ['mugwort_leaves', 200],
+        ['yellow_dock_flowers', 200],
+        ['yellow_dock_leaves', 200],
+        ['sage', 200],
+        ['sage_bundle', 400],
+    ];
+
+    hexerei_herbs_for_drying.forEach(([herb, time]) => {
+        miMachineRecipe(event, {
+            energy: 2, time: time, machine: "modern_industrialization:mi_furnace",
+            inputItems: [[{ item: `hexerei:${herb}` }, 1]],
+            outputItems: [[{ item: `hexerei:dried_${herb}` }, 1]]
+        })
+    });
+
 })
