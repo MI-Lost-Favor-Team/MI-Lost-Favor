@@ -32,6 +32,15 @@ ItemEvents.modifyTooltips(event => {
     simpleShiftText({ item: "enigmaticlegacyplus:enchantment_transposer", text: "milf.buy_from_goblin_and_wanderer.tooltip", color: "#7C3B94" })
     simpleShiftText({ item: "milf:orb_of_the_forest", text: "milf.orb_of_the_forest.tooltip", color: "#1CC433" })
 
+    const coins = ["bronze", "silver", "gold", "orichalcum", "mithril", "platinum"].map(tier => `devices:${tier}_coin`)
+    const coinHint = Text.translate("milf.press_button").color("#f5c25b")
+        .append(Text.of("Shift ").bold().color("#ffb319"))
+        .append(Text.translate("milf.for_details").color("#f5c25b"))
+    const coinLines = ["header", "loot", "fishing", "bounty", "goblin", "dig_spot"]
+        .map(key => Text.translate(`milf.emi_info.coins.${key}`).color("#f5c25b"))
+    event.add(coins, { shift: false }, coinHint)
+    event.add(coins, { shift: true }, coinLines)
+
     //#region
 
     //#region various changes

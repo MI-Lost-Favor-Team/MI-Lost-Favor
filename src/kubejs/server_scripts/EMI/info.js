@@ -2,6 +2,14 @@ RecipeViewerEvents.addInformation('item', event => {
 	event.add('immersiveengineering:concrete', [
 		Text.translate('milf.emi_info.concrete')
 	])
+	event.add([
+		'devices:bronze_coin',
+		'devices:silver_coin',
+		'devices:gold_coin',
+		'devices:orichalcum_coin',
+		'devices:mithril_coin',
+		'devices:platinum_coin'
+	], ['header', 'loot', 'fishing', 'bounty', 'goblin', 'dig_spot'].map(key => Text.translate(`milf.emi_info.coins.${key}`)))
 	event.add('apotheosis:gem_dust', [
 		Text.translate('milf.emi_info.gem_dust')
 	])
