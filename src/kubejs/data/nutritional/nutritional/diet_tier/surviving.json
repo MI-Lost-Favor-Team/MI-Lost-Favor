@@ -1,0 +1,27 @@
+{
+  "condition": {
+    "per_nutrient": {
+      "nutritional:fruit": {
+        "min": 15.0
+      },
+      "nutritional:grain": {
+        "min": 15.0
+      },
+      "nutritional:protein": {
+        "min": 15.0
+      },
+      "nutritional:vegetable": {
+        "min": 15.0
+      },
+      "nutritional:dairy": {
+        "min": 15.0
+      }
+    }
+  },
+  "display": {
+    "color": "#bdbdbd",
+    "icon": "minecraft:wheat",
+    "name": "tier.nutritional.surviving"
+  },
+  "priority": 50
+}

@@ -1,0 +1,48 @@
+{
+  "attribute_modifiers": [
+    {
+      "amount": -4.0,
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_value"
+    },
+    {
+      "amount": -0.05,
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "add_multiplied_total"
+    },
+    {
+      "amount": -0.25,
+      "attribute": "nutritional:nutrient_absorption",
+      "operation": "add_value"
+    }
+  ],
+  "condition": {
+    "per_nutrient": {
+      "nutritional:fruit": {
+        "max": 15.0
+      },
+      "nutritional:grain": {
+        "max": 15.0
+      },
+      "nutritional:protein": {
+        "max": 15.0
+      },
+      "nutritional:vegetable": {
+        "max": 15.0
+      },
+      "nutritional:dairy": {
+        "max": 15.0
+      }
+    }
+  },
+  "display": {
+    "color": "#7b1f1f",
+    "icon": "minecraft:bone",
+    "name": "tier.nutritional.starving"
+  },
+  "messages": {
+    "enter": "tier.nutritional.starving.enter",
+    "exit": "tier.nutritional.starving.exit"
+  },
+  "priority": 30
+}
