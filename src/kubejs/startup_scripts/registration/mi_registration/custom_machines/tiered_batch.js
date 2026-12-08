@@ -95,7 +95,9 @@ registerTieredMIMachine('electric_coke_oven', {
             recipe: { itemsIn: true, itemsOut: true, fluidsIn: true, fluidsOut: true },
             fromExisting: "modern_industrialization:coke_oven",
             batchsize: 5, costMulti: 1,
-            maxBaseEU: 69
+            maxBaseEU: 69,
+            prevTierCompat: ["electric_coke_oven_cupronickel"]
+
         },
 
         {
@@ -122,9 +124,11 @@ registerTieredMIMachine('electric_coke_oven', {
                 }
             },
             workstationID: "modern_industrialization:coke_oven",
+            recipe: { itemsIn: true, itemsOut: true, fluidsIn: true, fluidsOut: true },
             fromExisting: "modern_industrialization:coke_oven",
             batchsize: 10, costMulti: 0.85,
-            maxBaseEU: 122
+            maxBaseEU: 122,
+            prevTierCompat: ["electric_coke_oven_cupronickel", "electric_coke_oven_carbon"]
         },
 
     ],
