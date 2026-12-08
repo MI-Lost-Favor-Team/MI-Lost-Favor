@@ -1,5 +1,14 @@
 {
   "title": "<lang key=milf.quest.first_steps.lead_2.title>",
+  "description": [
+    "<lang key=milf.quest.first_steps.lead_2.desc>",
+    {
+      "width": 200,
+      "height": 156,
+      "texture": "milf:textures/quest_pic/lead_ore.png",
+      "type": "image"
+    }
+  ],
   "icon": "modern_industrialization:raw_lead",
   "x": 17,
   "y": 21,
