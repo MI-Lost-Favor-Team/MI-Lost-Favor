@@ -26,7 +26,7 @@
     {
       "item": "milf:stone_nose",
       "count": 3,
-      "components": "{\"minecraft:custom_data\":{oreId:\"minecraft:diamond\"}}",
+      "components": "{\"milf:deposit_id\":\"milf:diamond\"}",
       "type": "item"
     }
   ],

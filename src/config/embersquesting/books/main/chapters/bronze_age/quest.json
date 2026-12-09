@@ -29,7 +29,7 @@
     {
       "item": "milf:stone_nose",
       "count": 1,
-      "components": "{\"minecraft:custom_data\":{oreId:\"modern_industrialization:raw_nickel\"}}",
+      "components": "{\"milf:deposit_id\":\"milf:nickel\"}",
       "type": "item"
     }
   ],
