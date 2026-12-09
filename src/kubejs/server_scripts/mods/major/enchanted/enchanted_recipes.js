@@ -74,6 +74,9 @@ ServerEvents.recipes(event => {
 
     pedestalFromRecipe(event, {
         id: "enchanted:fume_funnel",
+        replace: [
+            { from: "minecraft:glowstone", to: "spectrum:shimmerstone_block" }
+        ],
         tier: "basic",
         time: 200,
         experience: 4.0,
