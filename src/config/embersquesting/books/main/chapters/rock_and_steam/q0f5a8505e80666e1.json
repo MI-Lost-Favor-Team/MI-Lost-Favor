@@ -1,7 +1,13 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.q0f5a8505e80666e1.desc>"
+    "<lang key=milf.quest.rock_and_steam.q0f5a8505e80666e1.desc>",
+    {
+      "width": 200,
+      "height": 107,
+      "texture": "milf:textures/quest_pic/everburning_roots.png",
+      "type": "image"
+    }
   ],
   "x": 5,
   "y": 6,
