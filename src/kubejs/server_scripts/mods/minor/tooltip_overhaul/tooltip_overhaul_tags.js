@@ -1,7 +1,7 @@
 ServerEvents.tags('item', event => {
     const themes = {
         dragon: [
-            'amendments:dragon_charge', 'enigmaticlegacyplus:dragon_breath_bow',
+            'enigmaticlegacyplus:dragon_breath_bow',
             'immersiveengineering:bullet_dragons_breath', 'minecraft:dragon_breath', 'minecraft:dragon_head',
             'spectrum:draconic_twinsword', 'spectrum:dragon_talon'
         ],
