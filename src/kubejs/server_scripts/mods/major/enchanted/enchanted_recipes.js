@@ -54,7 +54,7 @@ ServerEvents.recipes(event => {
         amethyst: 8,
         pattern: [
             'eqe',
-            'www',
+            'wow',
             'qrq'
         ],
         key: {
@@ -62,6 +62,7 @@ ServerEvents.recipes(event => {
             w: 'minecraft:iron_bars',
             e: 'spectrum:shimmerstone_gem',
             r: 'paganbless:runic_charge',
+            o: 'milf:bronze_glass'
         },
         result: {
             "id": "enchanted:witch_oven",
