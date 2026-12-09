@@ -369,15 +369,16 @@ ServerEvents.recipes(event => {
         tier: "basic",
         experience: 2.0,
         pattern: [
-            "FSF",
+            "FSA",
             "CBC",
-            "FSF"
+            "ASF"
         ],
         key: {
             S: "spectrum:shimmerstone_gem",
             F: "minecraft:fermented_spider_eye",
             C: "embers:ember_crystal_cluster",
-            B: "minecraft:honey_bottle"
+            B: "minecraft:honey_bottle",
+            A: "enchanted:attuned_stone"
         },
         result: {
             id: "spectrum:bottle_of_fading",
