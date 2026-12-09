@@ -377,7 +377,7 @@ function OreEntryBuilder(oreId, sampleId) {
         oreId: oreId,
         sampleId: sampleId,
         replaceWith: "minecraft:stone",
-        replaceSampleWith: "rocks:rock",
+        replaceSampleWith: "rocks:andesite_rock",
         oreTag: null
     }
 
