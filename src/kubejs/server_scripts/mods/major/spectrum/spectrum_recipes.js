@@ -53,7 +53,25 @@ ServerEvents.recipes(event => {
         inputItems: [
             [{ "item": "milf:mixed_gem_powder" }, 4]
         ],
-        outputItems: [[{ "id": "milf:gem_composite" }, 1]]
+        outputItems: [[{ "id": "milf:gem_composite" }, 1]],
+        compatOff: true
+    })
+
+    miMachineRecipe(event, {
+        energy: 2, time: 100, machine: "modern_industrialization:packer",
+        inputItems: [
+            [{ item: "milf:mixed_gem_powder" }, 4],
+            [{ item: "immersiveengineering:mold_packing_4" }, 1, 0]
+        ],
+        outputItems: [[{ id: "milf:gem_composite" }]]
+    })
+
+    iePressRecipe(event, {
+        inputItems: [[{ item: "milf:mixed_gem_powder" }, 4]],
+        outputItems: [[{ id: "milf:gem_composite" }]],
+        mold: { item: "immersiveengineering:mold_packing_4" },
+        energy: 3200,
+        compatOff: true
     })
 
 
