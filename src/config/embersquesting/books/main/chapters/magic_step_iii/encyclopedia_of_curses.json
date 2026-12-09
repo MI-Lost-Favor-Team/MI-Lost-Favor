@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_iii.encyclopedia_of_curses.desc>"
   ],
   "icon": "dreadful_curses:encyclopedia_of_curses",
-  "x": 14.5,
-  "y": -4,
+  "x": 10,
+  "y": -3.5,
   "deps": {
     "all": [
       "magic_step_iii/q10400ec9fefec45f"

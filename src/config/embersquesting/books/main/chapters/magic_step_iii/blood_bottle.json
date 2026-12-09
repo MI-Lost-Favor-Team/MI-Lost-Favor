@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_iii.blood_bottle.desc>"
   ],
   "icon": "dreadful_curses:blood_bottle",
-  "x": 11.5,
-  "y": -5,
+  "x": 8.5,
+  "y": -0.5,
   "deps": {
     "all": [
       "magic_step_iii/bloodlust"

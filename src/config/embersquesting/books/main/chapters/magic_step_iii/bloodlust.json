@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_iii.bloodlust.desc>"
   ],
   "icon": "dreadful_curses:bloodlust",
-  "x": 13.5,
-  "y": -5,
+  "x": 8.5,
+  "y": -1.5,
   "deps": {
     "all": [
       "magic_step_iii/encyclopedia_of_curses"

@@ -1,0 +1,22 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.cursed_resonance.desc>"
+  ],
+  "icon": "dreadful_curses:cursed_resonance",
+  "x": 10,
+  "y": 0.5,
+  "deps": {
+    "all": [
+      "magic_step_iii/fused_consciousness"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "dreadful_curses:cursed_resonance",
+      "type": "item"
+    }
+  ],
+  "shape": "circle",
+  "lines_in": "hover"
+}

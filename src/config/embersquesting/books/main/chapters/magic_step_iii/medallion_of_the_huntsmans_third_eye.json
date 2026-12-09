@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_iii.medallion_of_the_huntsmans_third_eye.desc>"
   ],
   "icon": "dreadful_curses:medallion_of_the_huntsmans_third_eye",
-  "x": 12.5,
-  "y": -3,
+  "x": 10,
+  "y": -5,
   "deps": {
     "all": [
       "magic_step_iii/encyclopedia_of_curses"

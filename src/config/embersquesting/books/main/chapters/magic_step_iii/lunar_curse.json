@@ -1,0 +1,23 @@
+{
+  "title": "<lang key=milf.quest.magic_step_iii.lunar_curse.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_iii.lunar_curse.desc>"
+  ],
+  "icon": "dreadful_curses:textures/item/geas/lunar_curse.png",
+  "x": 11.5,
+  "y": -1.5,
+  "deps": {
+    "all": [
+      "magic_step_iii/encyclopedia_of_curses"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "milf:geas/lunar_curse",
+      "icon": "dreadful_curses:textures/item/geas/lunar_curse.png",
+      "type": "custom",
+      "title": "Swear the Lunar Curse"
+    }
+  ],
+  "shape": "diamond"
+}
