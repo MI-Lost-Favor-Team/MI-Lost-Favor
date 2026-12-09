@@ -115,7 +115,7 @@
 	#Rows in the shared party stash, 0 turns the stash off. Lowering it hides the extra slots but keeps their items
 	# Default: 3
 	# Range: 0 ~ 6
-	stash_rows = 3
+	stash_rows = 0
 	#Send each player where their online party members are, for the teammate icons and map mods. A party or a player can still turn it off for themselves
 	share_locations = true
 	#Ticks between location updates, lower moves the icons more smoothly but sends more
@@ -290,11 +290,11 @@
 
 		[protection.flags.hostile_spawns]
 			#Enforce this flag at all
-			enabled = true
+			enabled = false
 			#Allowed by default: true or false
 			default = "true"
 			#Parties cannot change this flag
-			locked = false
+			locked = true
 
 		[protection.flags.projectiles]
 			#Enforce this flag at all
@@ -314,7 +314,7 @@
 
 [homes]
 	#Parties can set a home with /party sethome and return with /party home
-	enabled = true
+	enabled = false
 	#Seconds between /party home uses per player
 	# Default: 60
 	# Range: 0 ~ 86400
