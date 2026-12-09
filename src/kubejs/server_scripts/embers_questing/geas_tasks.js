@@ -1,4 +1,4 @@
-const dreadfulGeasa = ['sanguine_curse', 'umbral_curse', 'oath_of_the_monster_hunter']
+const dreadfulGeasa = ['sanguine_curse', 'umbral_curse', 'lunar_curse', 'lycan_curse', 'oath_of_the_monster_hunter']
 
 const malumGeasa = [
     'authority_of_the_gleeful_target', 'authority_of_the_inverted_heart',
