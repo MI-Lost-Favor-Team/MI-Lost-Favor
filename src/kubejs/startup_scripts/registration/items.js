@@ -167,140 +167,140 @@ createNewItem('pet_rock_on_a_leash', { stackSize: 1, maxDamage:25, lang: { "en_u
 createNewItem('pet_rock', { stackSize: 1, lang: { "en_us": "Pet Rock", "ru_ru": "Питомец Камень" } })
 createNewItem('sniffer', { stackSize: 1, lang: { "en_us": "Sniffer", "ru_ru": "Нюхач" } })
 
-createNewItem('stone_nose', {
-    stackSize: 1, lang: { "ru_ru": "Каменный нос" },
-    use: {
-        animation: "bow",
-        duration: 35,
-        conditions(level, player, hand) {
-            if (!level.isClientSide()) player.sendData("milf_stone_nose_start_sound")
-            return true
-        },
-        releaseUsing(itemStack, level, entity, tick) {
-            if (!level.isClientSide()) entity.sendData("milf_stone_nose_sound_interrupted")
-        },
-        finishUsing(itemStack, level, entity) {
+// createNewItem('stone_nose', {
+//     stackSize: 1, lang: { "ru_ru": "Каменный нос" },
+//     use: {
+//         animation: "bow",
+//         duration: 35,
+//         conditions(level, player, hand) {
+//             if (!level.isClientSide()) player.sendData("milf_stone_nose_start_sound")
+//             return true
+//         },
+//         releaseUsing(itemStack, level, entity, tick) {
+//             if (!level.isClientSide()) entity.sendData("milf_stone_nose_sound_interrupted")
+//         },
+//         finishUsing(itemStack, level, entity) {
 
-            let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
-            if (!dataComponent) return itemStack
+//             let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
+//             if (!dataComponent) return itemStack
 
-            let player = entity
-            if (level.isClientSide()) return itemStack
+//             let player = entity
+//             if (level.isClientSide()) return itemStack
 
-            let itemData = dataComponent.copyTag()
-            let oreId = itemData.getString("oreId")
+//             let itemData = dataComponent.copyTag()
+//             let oreId = itemData.getString("oreId")
 
-            let oresToScan = new $ListTag()
-            oresToScan.add($StringTag.valueOf(oreId))
+//             let oresToScan = new $ListTag()
+//             oresToScan.add($StringTag.valueOf(oreId))
 
-            let dataToSend = new $CompoundTag()
-            dataToSend.put("oresToScan", oresToScan)
+//             let dataToSend = new $CompoundTag()
+//             dataToSend.put("oresToScan", oresToScan)
 
-            player.sendData("milf_stone_nose_used", dataToSend)
+//             player.sendData("milf_stone_nose_used", dataToSend)
 
-            player.cooldowns.addCooldown(itemStack, 100)
-            itemStack.shrink(1)
-            return itemStack
+//             player.cooldowns.addCooldown(itemStack, 100)
+//             itemStack.shrink(1)
+//             return itemStack
 
-        }
-    },
-    dynamicName(itemStack){
-        let noseNameComponent = Component.translatable("item.milf.stone_nose")
-        let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
-        if (!dataComponent) return noseNameComponent
+//         }
+//     },
+//     dynamicName(itemStack){
+//         let noseNameComponent = Component.translatable("item.milf.stone_nose")
+//         let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
+//         if (!dataComponent) return noseNameComponent
 
-        let itemData = dataComponent.copyTag()
-        let oreId = itemData.getString("oreId")
+//         let itemData = dataComponent.copyTag()
+//         let oreId = itemData.getString("oreId")
 
-        let oreItem = $BuiltInRegistries.ITEM.get(oreId)
-        let oreNameComponent = oreItem.getName(oreItem.getDefaultInstance())
+//         let oreItem = $BuiltInRegistries.ITEM.get(oreId)
+//         let oreNameComponent = oreItem.getName(oreItem.getDefaultInstance())
 
         
 
-        let noseNameWithOre = Component.ofString("")
-        noseNameWithOre.append(noseNameComponent).append(" ").append(Component.translatable("milf.stone_nose.ore_type", oreNameComponent))
+//         let noseNameWithOre = Component.ofString("")
+//         noseNameWithOre.append(noseNameComponent).append(" ").append(Component.translatable("milf.stone_nose.ore_type", oreNameComponent))
 
-        return noseNameWithOre
-    }
-})
+//         return noseNameWithOre
+//     }
+// })
 
-createNewItem('noseamination', {
-    stackSize: 7+1,
-    use: {
-        animation: "bow",
-        duration: 35,
-        conditions(level, player, hand) {
-            if (!level.isClientSide()) {
-                player.sendData("milf_stone_nose_start_sound")
-            }
-            return true
-        },
-        releaseUsing(itemStack, level, entity, tick) {
-            if (!level.isClientSide()) entity.sendData("milf_stone_nose_sound_interrupted")
-        },
-        finishUsing(itemStack, level, entity) {
+// createNewItem('noseamination', {
+//     stackSize: 7+1,
+//     use: {
+//         animation: "bow",
+//         duration: 35,
+//         conditions(level, player, hand) {
+//             if (!level.isClientSide()) {
+//                 player.sendData("milf_stone_nose_start_sound")
+//             }
+//             return true
+//         },
+//         releaseUsing(itemStack, level, entity, tick) {
+//             if (!level.isClientSide()) entity.sendData("milf_stone_nose_sound_interrupted")
+//         },
+//         finishUsing(itemStack, level, entity) {
 
-            if (level.isClientSide()) return itemStack
+//             if (level.isClientSide()) return itemStack
 
-            let $MiscStorage = Java.loadClass("com.alessandro.astages.engine.server.MiscStorage")
+//             let $MiscStorage = Java.loadClass("com.alessandro.astages.engine.server.MiscStorage")
 
 
-            let stageToOreMap = {
+//             let stageToOreMap = {
 
-                lead_ore: "modern_industrialization:raw_lead",
-                tin_ore: "modern_industrialization:raw_tin",
-                copper_ore: "minecraft:raw_copper",
-                iron_ore: "minecraft:raw_iron",
-                coal_ore: "minecraft:coal",
+//                 lead_ore: "modern_industrialization:raw_lead",
+//                 tin_ore: "modern_industrialization:raw_tin",
+//                 copper_ore: "minecraft:raw_copper",
+//                 iron_ore: "minecraft:raw_iron",
+//                 coal_ore: "minecraft:coal",
 
-                redstone_ore: "minecraft:redstone",
-                lapis_ore: "minecraft:lapis_lazuli",
-                gold_ore: "minecraft:raw_gold",
-                quartz_ore: "modern_industrialization:quartz_crushed_dust",
-                salt_ore: "modern_industrialization:salt_dust",
+//                 redstone_ore: "minecraft:redstone",
+//                 lapis_ore: "minecraft:lapis_lazuli",
+//                 gold_ore: "minecraft:raw_gold",
+//                 quartz_ore: "modern_industrialization:quartz_crushed_dust",
+//                 salt_ore: "modern_industrialization:salt_dust",
 
-                emerald_ore: "minecraft:emerald",
-                diamond_ore: "minecraft:diamond",
-                nickel_ore: "modern_industrialization:raw_nickel",
-                nether_quartz_ore: "minecraft:quartz",
+//                 emerald_ore: "minecraft:emerald",
+//                 diamond_ore: "minecraft:diamond",
+//                 nickel_ore: "modern_industrialization:raw_nickel",
+//                 nether_quartz_ore: "minecraft:quartz",
 
-                antimony_ore: "modern_industrialization:raw_antimony",
-                ancient_debris_ore: "minecraft:netherite_scrap",
-                bauxite_ore: "modern_industrialization:bauxite_dust",
-                uranium_ore: "modern_industrialization:raw_uranium",
-                monazite_ore: "modern_industrialization:monazite_dust",
+//                 antimony_ore: "modern_industrialization:raw_antimony",
+//                 ancient_debris_ore: "minecraft:netherite_scrap",
+//                 bauxite_ore: "modern_industrialization:bauxite_dust",
+//                 uranium_ore: "modern_industrialization:raw_uranium",
+//                 monazite_ore: "modern_industrialization:monazite_dust",
 
-            }
+//             }
 
-            let player = entity
+//             let player = entity
 
-            let oresToScan = new $ListTag()
+//             let oresToScan = new $ListTag()
 
-            let stages = $MiscStorage.ALL_STAGES
+//             let stages = $MiscStorage.ALL_STAGES
 
-            stages.forEach(stage => {
-                if (AStages.playerHasStage(stage, player) && stageToOreMap[stage]) {
-                    oresToScan.add($StringTag.valueOf(stageToOreMap[stage]))
-                }
-            })
+//             stages.forEach(stage => {
+//                 if (AStages.playerHasStage(stage, player) && stageToOreMap[stage]) {
+//                     oresToScan.add($StringTag.valueOf(stageToOreMap[stage]))
+//                 }
+//             })
 
 
             
 
-            let dataToSend = new $CompoundTag()
+//             let dataToSend = new $CompoundTag()
 
-            dataToSend.put("oresToScan", oresToScan)
-            dataToSend.putInt("scan_radius", 249)
+//             dataToSend.put("oresToScan", oresToScan)
+//             dataToSend.putInt("scan_radius", 249)
 
-            player.sendData("milf_stone_nose_used", dataToSend)
+//             player.sendData("milf_stone_nose_used", dataToSend)
 
-            player.cooldowns.addCooldown(itemStack, 200)
-            itemStack.shrink(1)
-            return itemStack
+//             player.cooldowns.addCooldown(itemStack, 200)
+//             itemStack.shrink(1)
+//             return itemStack
 
-        }
-    }
-})
+//         }
+//     }
+// })
 
 createNewItem('divine_mint', { stackSize: 1, lang: { "ru_ru": "Божественный монетный двор" } })
 createNewItem('divine_coin', { stackSize: 1, lang: { "ru_ru": "Божественная монета" } })

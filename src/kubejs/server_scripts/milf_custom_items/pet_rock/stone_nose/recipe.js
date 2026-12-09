@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
                 [{
                     id: "milf:stone_nose",
                     count: 1,
-                    components: { "minecraft:custom_data": { "oreId": entry.oreData.displayItem } }
+                    components: { "milf:deposit_id": `milf:${entry.itemName}` }
                 }],
             ],
 

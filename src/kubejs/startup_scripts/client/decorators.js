@@ -77,35 +77,35 @@ if(Platform.isClientEnvironment()){
 
         }))
 
-        event.register(Item.of("milf:stone_nose"), new JavaAdapter($IItemDecorator, {
-            render(guiGraphics, font, itemStack, x, y) {
+        // event.register(Item.of("milf:stone_nose"), new JavaAdapter($IItemDecorator, {
+        //     render(guiGraphics, font, itemStack, x, y) {
 
-                let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
-                if (!dataComponent) return false
+        //         let dataComponent = itemStack.get($DataComponents.CUSTOM_DATA)
+        //         if (!dataComponent) return false
 
-                let data = dataComponent.copyTag()
+        //         let data = dataComponent.copyTag()
 
-                let pose = guiGraphics.pose()
+        //         let pose = guiGraphics.pose()
 
-                pose.pushPose()
-                pose.translate(-1.5, 1.5, 250)
+        //         pose.pushPose()
+        //         pose.translate(-1.5, 1.5, 250)
 
-                guiGraphics.blit(STONE_NOSE_DECORATOR_TEXTURE, x, y, 0, 0, 16, 16, 16, 16)
+        //         guiGraphics.blit(STONE_NOSE_DECORATOR_TEXTURE, x, y, 0, 0, 16, 16, 16, 16)
 
-                pose.translate(1, -1, 0)
-                pose.translate(x, y + (16 - 16 * STONE_NOSE_DECORATOR_SCALE), -100)
-                pose.scale(STONE_NOSE_DECORATOR_SCALE, STONE_NOSE_DECORATOR_SCALE, 1)
+        //         pose.translate(1, -1, 0)
+        //         pose.translate(x, y + (16 - 16 * STONE_NOSE_DECORATOR_SCALE), -100)
+        //         pose.scale(STONE_NOSE_DECORATOR_SCALE, STONE_NOSE_DECORATOR_SCALE, 1)
 
-                let oreId = data.getString("oreId")
-                let itemToRender = Item.of(oreId)
+        //         let oreId = data.getString("oreId")
+        //         let itemToRender = Item.of(oreId)
 
-                guiGraphics.renderFakeItem(itemToRender, 0, 0)
-                pose.popPose()
-                return false
+        //         guiGraphics.renderFakeItem(itemToRender, 0, 0)
+        //         pose.popPose()
+        //         return false
 
-            }
+        //     }
 
-        }))
+        // }))
     })
 }
 
