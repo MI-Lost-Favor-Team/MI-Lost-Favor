@@ -587,7 +587,7 @@ ServerEvents.recipes(event => {
             "CSC"
         ],
         key: {
-            S: { item: "modern_industrialization:lignite_coal" },
+            S: { item: "modern_industrialization:coal_crushed_dust" },
             C: { item: "minecraft:cobblestone" },
             p: { item: "ytech:pebble" }
         },
