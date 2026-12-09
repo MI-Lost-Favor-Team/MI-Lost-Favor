@@ -21,9 +21,9 @@ let $StructureBlockInfo = Java.loadClass("net.minecraft.world.level.levelgen.str
 let $Mirror = Java.loadClass("net.minecraft.world.level.block.Mirror")
 let $NbtOps = Java.loadClass("net.minecraft.nbt.NbtOps")
 
-let $EmbersServerTeams = Java.loadClass("dev.tysontheember.embersclaims.server.ServerTeams")
-let $EmbersServerClaims = Java.loadClass("dev.tysontheember.embersclaims.server.ServerClaims")
-let $EmbersTeamStore = Java.loadClass("dev.tysontheember.embersclaims.team.TeamStore")
+let $EmbersServerTeams = Java.loadClass("dev.tysontheember.embersteamsandclaims.server.ServerTeams")
+let $EmbersServerClaims = Java.loadClass("dev.tysontheember.embersteamsandclaims.server.ServerClaims")
+let $EmbersTeamStore = Java.loadClass("dev.tysontheember.embersteamsandclaims.team.TeamStore")
 
 let $String = Java.loadClass("java.lang.String")
 

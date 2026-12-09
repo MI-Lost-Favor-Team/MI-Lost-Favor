@@ -18,7 +18,7 @@
     "locked": true,
     "action": {
       "type": "KEY",
-      "name": "embersclaims.key.party",
+      "name": "embersteamsandclaims.key.party",
       "toggle": false,
       "mode": "AUTO"
     }
