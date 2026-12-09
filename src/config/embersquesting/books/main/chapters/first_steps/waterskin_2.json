@@ -13,7 +13,6 @@
   },
   "tasks": [
     {
-      "match_components": "none",
       "item": "milf:waterskin",
       "components": "{\"milf:fluid\":{amount:500,id:\"minecraft:water\"}}",
       "type": "item"
