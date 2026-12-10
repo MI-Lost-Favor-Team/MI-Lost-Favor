@@ -5549,7 +5549,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10144/400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/1014/4400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
                     "id": "10144400",
                     "parent_id": "448233",
                     "hashes": {
@@ -10361,7 +10361,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milf_additions-0.4.0.jar",
+                    "file_name": "milf_additions-0.4.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10369,18 +10369,18 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10168/389/milf_additions-0.4.0.jar",
-                    "id": "10168389",
+                    "url": "https://edge.forgecdn.net/files/10187/922/milf_additions-0.4.1.jar",
+                    "id": "10187922",
                     "parent_id": "1707799",
                     "hashes": {
-                        "sha1": "f351171686096156bd92a27707d61c63f1528314",
-                        "md5": "97c9961b8b1e449a9fbc887321d9fdca"
+                        "sha1": "9ffaa617c36c93365c6de317b895f622ad52a43a",
+                        "md5": "36fdd32b2bfbc6b4b1ff4b5c5c2c845d"
                     },
                     "required_dependencies": [
                         "405388"
                     ],
-                    "size": 1461750,
-                    "date_published": "2026-12-09T16:44:04.010Z"
+                    "size": 1470458,
+                    "date_published": "2026-12-10T12:44:21.060Z"
                 }
             ]
         },
@@ -12055,7 +12055,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10158/121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/1015/8121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
                     "id": "10158121",
                     "parent_id": "433760",
                     "hashes": {
@@ -14648,7 +14648,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10172/942/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/1017/2942/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
                     "id": "10172942",
                     "parent_id": "521480",
                     "hashes": {
@@ -15746,7 +15746,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+                    "file_name": "supplementaries-1.21.1-4.1.5-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15754,18 +15754,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9724/360/supplementaries-1.21.1-4.1.4-neoforge.jar",
-                    "id": "9724360",
+                    "url": "https://edge.forgecdn.net/files/10186/791/supplementaries-1.21.1-4.1.5-neoforge.jar",
+                    "id": "10186791",
                     "parent_id": "412082",
                     "hashes": {
-                        "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
-                        "md5": "795c5dffdcd9118d892670ff09988979"
+                        "sha1": "c6f4f3915c8be64673d58e5915e097817a5aa708",
+                        "md5": "cab99d10269326e7527cc312029cce7b"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 13944698,
-                    "date_published": "2026-11-20T23:17:51.480Z"
+                    "size": 13947311,
+                    "date_published": "2026-12-10T11:23:46.590Z"
                 }
             ]
         },
