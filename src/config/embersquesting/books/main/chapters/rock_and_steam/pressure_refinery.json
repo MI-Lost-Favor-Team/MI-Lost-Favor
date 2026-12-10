@@ -1,7 +1,40 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.pressure_refinery.desc>"
+    "<lang key=milf.quest.rock_and_steam.pressure_refinery.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          " N ",
+          "NNN",
+          " N "
+        ],
+        [
+          " F ",
+          "FGF",
+          " F "
+        ],
+        [
+          "   ",
+          " R ",
+          "   "
+        ],
+        [
+          "   ",
+          " U ",
+          "   "
+        ]
+      ],
+      "key": {
+        "N": "minecraft:netherrack",
+        "F": "minecraft:fire",
+        "G": "minecraft:gold_block",
+        "R": "embers:pressure_refinery[half=lower]",
+        "U": "embers:pressure_refinery[half=upper]"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:pressure_refinery",
   "x": 14,

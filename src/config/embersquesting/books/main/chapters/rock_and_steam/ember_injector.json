@@ -1,7 +1,37 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.ember_injector.desc>"
+    "<lang key=milf.quest.rock_and_steam.ember_injector.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "   ",
+          " u ",
+          "   "
+        ],
+        [
+          " s ",
+          "eXw",
+          " n "
+        ],
+        [
+          "   ",
+          " d ",
+          "   "
+        ]
+      ],
+      "key": {
+        "X": "embers:copper_crystal_seed",
+        "u": "embers:ember_injector[facing=up]",
+        "d": "embers:ember_injector[facing=down]",
+        "s": "embers:ember_injector[facing=south]",
+        "n": "embers:ember_injector[facing=north]",
+        "e": "embers:ember_injector[facing=east]",
+        "w": "embers:ember_injector[facing=west]"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:ember_injector",
   "x": 21.5,

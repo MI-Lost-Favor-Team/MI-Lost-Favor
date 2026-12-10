@@ -1,7 +1,111 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.first_steps.kiln.desc>"
+    "<lang key=milf.quest.first_steps.kiln.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "DDD",
+          "DPD",
+          "DDD"
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ]
+      ],
+      "key": {
+        "D": "minecraft:grass_block",
+        "P": "milf:fire_pit[logs=0,lit=false]"
+      },
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.first_steps.kiln.scene.0>"
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.first_steps.kiln.scene.1>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:fire_pit[logs=2,lit=false]"
+            }
+          ]
+        },
+        {
+          "ticks": 35,
+          "caption": "<lang key=milf.quest.first_steps.kiln.scene.1>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:fire_pit[logs=4,lit=true]"
+            }
+          ]
+        },
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.first_steps.kiln.scene.2>",
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "milf:kiln[facing=south,contains_block=false]"
+            }
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.first_steps.kiln.scene.3>",
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "milf:kiln[facing=south,contains_block=true]"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:fire_pit[logs=0,lit=false]"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "milf:kiln",
   "x": 22,

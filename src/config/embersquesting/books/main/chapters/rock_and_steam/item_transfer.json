@@ -1,7 +1,187 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.item_transfer.desc>"
+    "<lang key=milf.quest.rock_and_steam.item_transfer.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "HPPPPC",
+          "  T T ",
+          "  c c "
+        ]
+      ],
+      "key": {
+        "H": "minecraft:hopper[facing=east]",
+        "P": "embers:item_pipe",
+        "C": "minecraft:chest[facing=south]",
+        "T": "embers:item_transfer[facing=south,filter=true]",
+        "c": "minecraft:chest[facing=south]"
+      },
+      "steps": [
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.0>"
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:iron_ingot",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:iron_ingot",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:iron_ingot",
+              "at": [
+                2.5,
+                1.1,
+                2.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.2>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:gold_ingot",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.2>",
+          "transform": [
+            {
+              "from": "minecraft:gold_ingot",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:gold_ingot",
+              "at": [
+                4.5,
+                1.1,
+                2.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.3>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:cobblestone",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_transfer.scene.3>",
+          "transform": [
+            {
+              "from": "minecraft:cobblestone",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:cobblestone",
+              "at": [
+                5.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "transform": [
+            {
+              "from": "minecraft:iron_ingot",
+              "to": "",
+              "at": [
+                2.5,
+                1.1,
+                2.5
+              ]
+            },
+            {
+              "from": "minecraft:gold_ingot",
+              "to": "",
+              "at": [
+                4.5,
+                1.1,
+                2.5
+              ]
+            },
+            {
+              "from": "minecraft:cobblestone",
+              "to": "",
+              "at": [
+                5.5,
+                1.1,
+                0.5
+              ]
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:item_transfer",
   "x": 1.5,

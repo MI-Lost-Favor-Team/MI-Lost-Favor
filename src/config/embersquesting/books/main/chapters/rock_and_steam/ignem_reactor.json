@@ -1,7 +1,26 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.ignem_reactor.desc>"
+    "<lang key=milf.quest.rock_and_steam.ignem_reactor.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "C K"
+        ],
+        [
+          "cRk"
+        ]
+      ],
+      "key": {
+        "C": "embers:combustion_chamber[connection=bottom]",
+        "c": "embers:combustion_chamber[connection=top_east]",
+        "K": "embers:catalysis_chamber[connection=bottom]",
+        "k": "embers:catalysis_chamber[connection=top_west]",
+        "R": "embers:ignem_reactor"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:ignem_reactor",
   "x": 21.5,

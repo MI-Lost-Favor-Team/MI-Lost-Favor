@@ -1,7 +1,58 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.ember_ejector.desc>"
+    "<lang key=milf.quest.rock_and_steam.ember_ejector.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "C   C"
+        ],
+        [
+          "J   R"
+        ]
+      ],
+      "key": {
+        "C": "embers:copper_cell",
+        "J": "embers:ember_ejector[facing=up]",
+        "R": "embers:ember_receiver[facing=up]"
+      },
+      "steps": [
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_ejector.scene.0>"
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_ejector.scene.1>",
+          "place": [
+            {
+              "pos": [
+                4,
+                1,
+                0
+              ],
+              "block": "embers:ember_funnel[facing=up]"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                4,
+                1,
+                0
+              ],
+              "block": "embers:ember_receiver[facing=up]"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:ember_ejector",
   "x": 8.5,

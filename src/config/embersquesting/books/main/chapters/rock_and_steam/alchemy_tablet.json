@@ -1,7 +1,47 @@
 {
   "title": "<lang key=block.embers.alchemy_tablet>",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.alchemy_tablet.desc>"
+    "<lang key=milf.quest.rock_and_steam.alchemy_tablet.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "P P P",
+          "     ",
+          "P T P",
+          "     ",
+          "P P P"
+        ],
+        [
+          "U U U",
+          "     ",
+          "U   U",
+          "     ",
+          "U U U"
+        ],
+        [
+          "     ",
+          "     ",
+          "     ",
+          "     ",
+          "     "
+        ],
+        [
+          "     ",
+          "     ",
+          "  C  ",
+          "     ",
+          "     "
+        ]
+      ],
+      "key": {
+        "T": "embers:alchemy_tablet",
+        "P": "embers:alchemy_pedestal[half=lower]",
+        "U": "embers:alchemy_pedestal[half=upper]",
+        "C": "embers:beam_cannon[facing=down]"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:alchemy_tablet",
   "x": 8.5,

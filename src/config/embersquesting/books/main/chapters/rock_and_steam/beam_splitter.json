@@ -1,7 +1,45 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.beam_splitter.desc>"
+    "<lang key=milf.quest.rock_and_steam.beam_splitter.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "C B C",
+          "     ",
+          "  C  "
+        ],
+        [
+          "R X R",
+          "     ",
+          "  E  "
+        ]
+      ],
+      "key": {
+        "C": "embers:copper_cell",
+        "B": "embers:caminite_bricks",
+        "R": "embers:ember_receiver[facing=up]",
+        "E": "embers:ember_emitter[facing=up]",
+        "X": "embers:beam_splitter[facing=up,axis=x]"
+      },
+      "steps": [
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.rock_and_steam.beam_splitter.scene.0>"
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.rock_and_steam.beam_splitter.scene.1>"
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.rock_and_steam.beam_splitter.scene.2>"
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:beam_splitter",
   "x": 6.5,

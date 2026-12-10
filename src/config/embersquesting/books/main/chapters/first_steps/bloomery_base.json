@@ -1,7 +1,112 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.first_steps.bloomery_base.desc>"
+    "<lang key=milf.quest.first_steps.bloomery_base.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "DDD",
+          "DDD",
+          "DDD"
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ]
+      ],
+      "key": {
+        "D": "minecraft:grass_block"
+      },
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.first_steps.bloomery_base.scene.0>"
+        },
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.first_steps.bloomery_base.scene.1>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=false]"
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.first_steps.bloomery_base.scene.2>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=true]"
+            }
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.first_steps.bloomery_base.scene.3>",
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "milf:kiln[facing=south,contains_block=false]"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "milf:pot_bellows[facing=east]"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "minecraft:grass_block"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "milf:bloomery_base",
   "x": 34.5,

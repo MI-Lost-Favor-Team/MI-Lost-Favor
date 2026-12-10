@@ -1,7 +1,24 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.automatic_hammer.desc>"
+    "<lang key=milf.quest.rock_and_steam.automatic_hammer.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "A  "
+        ],
+        [
+          " HR"
+        ]
+      ],
+      "key": {
+        "A": "embers:dawnstone_anvil[facing=north]",
+        "H": "embers:automatic_hammer[facing=west]",
+        "R": "architects_palette:unobtanium_block"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:automatic_hammer",
   "x": 18,

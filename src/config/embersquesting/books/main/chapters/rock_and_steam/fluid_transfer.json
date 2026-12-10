@@ -1,7 +1,193 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.fluid_transfer.desc>"
+    "<lang key=milf.quest.rock_and_steam.fluid_transfer.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "VEPPPV",
+          "  T T ",
+          "  v v "
+        ],
+        [
+          " L    ",
+          "      ",
+          "      "
+        ]
+      ],
+      "key": {
+        "V": "embers:fluid_vessel",
+        "v": "embers:fluid_vessel",
+        "E": "embers:fluid_extractor",
+        "L": "minecraft:lever[face=floor,facing=north,powered=true]",
+        "P": "embers:fluid_pipe",
+        "T": "embers:fluid_transfer[facing=south,filter=true]"
+      },
+      "steps": [
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.0>"
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_iron_bucket",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.1>",
+          "transform": [
+            {
+              "from": "embers:molten_iron_bucket",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_iron_bucket",
+              "at": [
+                2.5,
+                1.1,
+                2.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.2>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_gold_bucket",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.2>",
+          "transform": [
+            {
+              "from": "embers:molten_gold_bucket",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_gold_bucket",
+              "at": [
+                4.5,
+                1.1,
+                2.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 25,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.3>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_copper_bucket",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 55,
+          "caption": "<lang key=milf.quest.rock_and_steam.fluid_transfer.scene.3>",
+          "transform": [
+            {
+              "from": "embers:molten_copper_bucket",
+              "to": "",
+              "at": [
+                0.5,
+                1.1,
+                0.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:molten_copper_bucket",
+              "at": [
+                5.5,
+                1.1,
+                0.5
+              ],
+              "particles": "minecraft:happy_villager"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "transform": [
+            {
+              "from": "embers:molten_iron_bucket",
+              "to": "",
+              "at": [
+                2.5,
+                1.1,
+                2.5
+              ]
+            },
+            {
+              "from": "embers:molten_gold_bucket",
+              "to": "",
+              "at": [
+                4.5,
+                1.1,
+                2.5
+              ]
+            },
+            {
+              "from": "embers:molten_copper_bucket",
+              "to": "",
+              "at": [
+                5.5,
+                1.1,
+                0.5
+              ]
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:fluid_transfer",
   "x": 3,

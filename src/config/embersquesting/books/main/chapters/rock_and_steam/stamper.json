@@ -1,7 +1,30 @@
 {
   "title": "<lang key=block.embers.stamper>",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.stamper.desc>"
+    "<lang key=milf.quest.rock_and_steam.stamper.desc>",
+    {
+      "world_preview": true,
+      "layers": [
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          " "
+        ],
+        [
+          "S"
+        ]
+      ],
+      "key": {
+        "B": "embers:bin",
+        "D": "embers:stamp_base",
+        "S": "embers:stamper"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "embers:stamper",
   "x": 5,

@@ -1,7 +1,206 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.item_dropper.desc>"
+    "<lang key=milf.quest.rock_and_steam.item_dropper.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "SSS",
+          "SSS",
+          "SSS"
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ],
+        [
+          "   ",
+          " D ",
+          "   "
+        ],
+        [
+          "   ",
+          " H ",
+          "   "
+        ]
+      ],
+      "key": {
+        "S": "minecraft:smooth_stone",
+        "D": "embers:item_dropper",
+        "H": "minecraft:hopper[facing=down]"
+      },
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.0>"
+        },
+        {
+          "ticks": 20,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:iron_ingot",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:iron_ingot",
+              "to": "",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:iron_ingot",
+              "at": [
+                1.5,
+                2.7,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "ticks": 20,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:coal",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:coal",
+              "to": "",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "minecraft:coal",
+              "at": [
+                1.5,
+                2.7,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "ticks": 20,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:ember_shard",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.1>",
+          "transform": [
+            {
+              "from": "embers:ember_shard",
+              "to": "",
+              "at": [
+                1.5,
+                5.1,
+                1.5
+              ]
+            },
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:ember_shard",
+              "at": [
+                1.5,
+                2.7,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.2>"
+        },
+        {
+          "ticks": 10,
+          "transform": [
+            {
+              "from": "minecraft:iron_ingot",
+              "to": "",
+              "at": [
+                1.5,
+                1.2,
+                1.5
+              ]
+            },
+            {
+              "from": "minecraft:coal",
+              "to": "",
+              "at": [
+                1.5,
+                1.2,
+                1.5
+              ]
+            },
+            {
+              "from": "embers:ember_shard",
+              "to": "",
+              "at": [
+                1.5,
+                1.2,
+                1.5
+              ]
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:item_dropper",
   "x": 3.5,

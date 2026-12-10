@@ -1,7 +1,70 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.first_steps.pot_bellows.desc>"
+    "<lang key=milf.quest.first_steps.pot_bellows.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "DDD",
+          "DPD",
+          "DDD"
+        ],
+        [
+          "   ",
+          " K ",
+          "   "
+        ]
+      ],
+      "key": {
+        "D": "minecraft:grass_block",
+        "P": "milf:fire_pit[logs=4,lit=true]",
+        "K": "milf:kiln[facing=south,contains_block=true]"
+      },
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.first_steps.pot_bellows.scene.0>"
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.first_steps.pot_bellows.scene.1>",
+          "place": [
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "milf:pot_bellows[facing=east]"
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.first_steps.pot_bellows.scene.2>"
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.first_steps.pot_bellows.scene.3>"
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "milf:pot_bellows",
   "x": 30.5,

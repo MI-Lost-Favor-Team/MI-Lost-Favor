@@ -1,7 +1,146 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.first_steps.flint_chisel.desc>"
+    "<lang key=milf.quest.first_steps.flint_chisel.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "GGG",
+          "GGG",
+          "GGG"
+        ],
+        [
+          "   ",
+          " S ",
+          "   "
+        ]
+      ],
+      "key": {
+        "G": "minecraft:grass_block",
+        "S": "minecraft:stone"
+      },
+      "steps": [
+        {
+          "ticks": 150
+        },
+        {
+          "ticks": 45,
+          "remove": [
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "ticks": 25,
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "timeline": {
+        "duration": 220,
+        "mode": "loop",
+        "puppet": {
+          "keys": [
+            {
+              "t": 0,
+              "pos": [
+                1.5,
+                1.0,
+                2.75
+              ],
+              "yaw": 180.0,
+              "pitch": 38.0,
+              "walk": false,
+              "ease": "ease_in_out_sine"
+            },
+            {
+              "t": 220,
+              "pos": [
+                1.5,
+                1.0,
+                2.75
+              ],
+              "yaw": 180.0,
+              "pitch": 38.0,
+              "walk": false,
+              "ease": "ease_in_out_sine"
+            }
+          ],
+          "actions": [
+            {
+              "t": 0,
+              "action": "appear"
+            },
+            {
+              "t": 10,
+              "action": "hold",
+              "item": "milf:flint_chisel"
+            },
+            {
+              "t": 50,
+              "action": "swing",
+              "prompt": "left"
+            },
+            {
+              "t": 70,
+              "action": "swing",
+              "prompt": "left"
+            },
+            {
+              "t": 90,
+              "action": "swing",
+              "prompt": "left"
+            },
+            {
+              "t": 110,
+              "action": "swing",
+              "prompt": "left"
+            },
+            {
+              "t": 130,
+              "action": "swing",
+              "prompt": "left"
+            },
+            {
+              "t": 145,
+              "action": "swing",
+              "prompt": "left"
+            }
+          ]
+        },
+        "captions": [
+          {
+            "t": 0,
+            "until": 45,
+            "text": "<lang key=milf.quest.first_steps.flint_chisel.scene.0>"
+          },
+          {
+            "t": 45,
+            "until": 150,
+            "text": "<lang key=milf.quest.first_steps.flint_chisel.scene.1>"
+          },
+          {
+            "t": 150,
+            "until": 220,
+            "text": "<lang key=milf.quest.first_steps.flint_chisel.scene.2>"
+          }
+        ]
+      },
+      "type": "scene"
+    }
   ],
   "icon": "milf:flint_chisel",
   "x": 18,

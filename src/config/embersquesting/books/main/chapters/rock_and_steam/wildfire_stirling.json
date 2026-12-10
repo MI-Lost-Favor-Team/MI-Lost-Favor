@@ -1,7 +1,149 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.wildfire_stirling.desc>"
+    "<lang key=milf.quest.rock_and_steam.wildfire_stirling.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "   M   "
+        ],
+        [
+          "   U   "
+        ]
+      ],
+      "key": {
+        "M": "embers:melter[half=lower]",
+        "U": "embers:melter[half=upper]"
+      },
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.rock_and_steam.wildfire_stirling.scene.0>"
+        },
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.rock_and_steam.wildfire_stirling.scene.1>",
+          "place": [
+            {
+              "pos": [
+                4,
+                0,
+                0
+              ],
+              "block": "embers:wildfire_stirling[facing=east]"
+            }
+          ]
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.wildfire_stirling.scene.2>",
+          "place": [
+            {
+              "pos": [
+                5,
+                0,
+                0
+              ],
+              "block": "embers:fluid_pipe"
+            },
+            {
+              "pos": [
+                6,
+                0,
+                0
+              ],
+              "block": "embers:fluid_pipe"
+            }
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.rock_and_steam.wildfire_stirling.scene.3>",
+          "place": [
+            {
+              "pos": [
+                2,
+                0,
+                0
+              ],
+              "block": "embers:wildfire_stirling[facing=west]"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                0
+              ],
+              "block": "embers:fluid_pipe"
+            },
+            {
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "block": "embers:fluid_pipe"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                4,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                5,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                6,
+                0,
+                0
+              ],
+              "block": "minecraft:air"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:wildfire_stirling",
   "x": 32.5,

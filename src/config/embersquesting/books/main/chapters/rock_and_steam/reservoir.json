@@ -1,7 +1,506 @@
 {
   "title": "<lang key=block.embers.reservoir>",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.reservoir.desc>"
+    "<lang key=milf.quest.rock_and_steam.reservoir.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "123",
+          "4R5",
+          "678"
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ],
+        [
+          "   ",
+          "   ",
+          "   "
+        ]
+      ],
+      "key": {
+        "R": "embers:reservoir",
+        "1": "embers:reservoir_edge[edge=northwest]",
+        "2": "embers:reservoir_edge[edge=north]",
+        "3": "embers:reservoir_edge[edge=northeast]",
+        "4": "embers:reservoir_edge[edge=west]",
+        "5": "embers:reservoir_edge[edge=east]",
+        "6": "embers:reservoir_edge[edge=southwest]",
+        "7": "embers:reservoir_edge[edge=south]",
+        "8": "embers:reservoir_edge[edge=southeast]"
+      },
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.rock_and_steam.reservoir.scene.0>"
+        },
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.rock_and_steam.reservoir.scene.1>",
+          "place": [
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "embers:caminite_ring"
+            },
+            {
+              "pos": [
+                0,
+                1,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=northwest]"
+            },
+            {
+              "pos": [
+                1,
+                1,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=north]"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=northeast]"
+            },
+            {
+              "pos": [
+                0,
+                1,
+                1
+              ],
+              "block": "embers:caminite_ring_edge[edge=west]"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "embers:caminite_ring_edge[edge=east]"
+            },
+            {
+              "pos": [
+                0,
+                1,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=southwest]"
+            },
+            {
+              "pos": [
+                1,
+                1,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=south]"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=southeast]"
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "caption": "<lang key=milf.quest.rock_and_steam.reservoir.scene.2>",
+          "place": [
+            {
+              "pos": [
+                1,
+                2,
+                1
+              ],
+              "block": "embers:caminite_ring"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=northwest]"
+            },
+            {
+              "pos": [
+                1,
+                2,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=north]"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                0
+              ],
+              "block": "embers:caminite_ring_edge[edge=northeast]"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                1
+              ],
+              "block": "embers:caminite_ring_edge[edge=west]"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                1
+              ],
+              "block": "embers:caminite_ring_edge[edge=east]"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=southwest]"
+            },
+            {
+              "pos": [
+                1,
+                2,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=south]"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                2
+              ],
+              "block": "embers:caminite_ring_edge[edge=southeast]"
+            }
+          ]
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.reservoir.scene.3>",
+          "place": [
+            {
+              "pos": [
+                1,
+                3,
+                1
+              ],
+              "block": "embers:caminite_valve"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                0
+              ],
+              "block": "embers:caminite_valve_edge[edge=northwest]"
+            },
+            {
+              "pos": [
+                1,
+                3,
+                0
+              ],
+              "block": "embers:caminite_valve_edge[edge=north]"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                0
+              ],
+              "block": "embers:caminite_valve_edge[edge=northeast]"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                1
+              ],
+              "block": "embers:caminite_valve_edge[edge=west]"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                1
+              ],
+              "block": "embers:caminite_valve_edge[edge=east]"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                2
+              ],
+              "block": "embers:caminite_valve_edge[edge=southwest]"
+            },
+            {
+              "pos": [
+                1,
+                3,
+                2
+              ],
+              "block": "embers:caminite_valve_edge[edge=south]"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                2
+              ],
+              "block": "embers:caminite_valve_edge[edge=southeast]"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                0,
+                1,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                1,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                1,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                1,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                1,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                2,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                2,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                2,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                2,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                2,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                0,
+                3,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                3,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                3,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                1,
+                3,
+                2
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                0
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                1
+              ],
+              "block": "minecraft:air"
+            },
+            {
+              "pos": [
+                2,
+                3,
+                2
+              ],
+              "block": "minecraft:air"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:reservoir",
   "x": 27,

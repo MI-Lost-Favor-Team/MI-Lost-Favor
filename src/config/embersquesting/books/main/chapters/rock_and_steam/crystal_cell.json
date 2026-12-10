@@ -1,7 +1,104 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.rock_and_steam.crystal_cell.desc>"
+    "<lang key=milf.quest.rock_and_steam.crystal_cell.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "   ",
+          " P ",
+          " P ",
+          " H "
+        ],
+        [
+          "123",
+          "4C5",
+          "678",
+          "   "
+        ]
+      ],
+      "key": {
+        "H": "minecraft:hopper[facing=north]",
+        "P": "embers:item_pipe",
+        "C": "embers:crystal_cell",
+        "1": "embers:crystal_cell_edge[edge=northwest]",
+        "2": "embers:crystal_cell_edge[edge=north]",
+        "3": "embers:crystal_cell_edge[edge=northeast]",
+        "4": "embers:crystal_cell_edge[edge=west]",
+        "5": "embers:crystal_cell_edge[edge=east]",
+        "6": "embers:crystal_cell_edge[edge=southwest]",
+        "7": "embers:crystal_cell_edge[edge=south]",
+        "8": "embers:crystal_cell_edge[edge=southeast]"
+      },
+      "steps": [
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.crystal_cell.scene.0>"
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.crystal_cell.scene.1>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:ember_crystal",
+              "at": [
+                1.5,
+                1.1,
+                3.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.crystal_cell.scene.2>",
+          "transform": [
+            {
+              "from": "minecraft:barrier",
+              "to": "embers:ember_shard",
+              "at": [
+                1.5,
+                1.1,
+                3.5
+              ],
+              "particles": "minecraft:poof"
+            }
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.rock_and_steam.crystal_cell.scene.3>"
+        },
+        {
+          "ticks": 10,
+          "transform": [
+            {
+              "from": "embers:ember_crystal",
+              "to": "",
+              "at": [
+                1.5,
+                1.1,
+                3.5
+              ]
+            },
+            {
+              "from": "embers:ember_shard",
+              "to": "",
+              "at": [
+                1.5,
+                1.1,
+                3.5
+              ]
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "embers:crystal_cell",
   "x": 17,

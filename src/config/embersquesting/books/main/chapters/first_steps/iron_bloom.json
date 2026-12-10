@@ -1,7 +1,100 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.first_steps.iron_bloom.desc>"
+    "<lang key=milf.quest.first_steps.iron_bloom.desc>",
+    {
+      "world_preview": true,
+      "loop": true,
+      "layers": [
+        [
+          "DDD",
+          "DBD",
+          "DDD"
+        ],
+        [
+          "   ",
+          " K ",
+          "   "
+        ]
+      ],
+      "key": {
+        "D": "minecraft:grass_block",
+        "B": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{},{},{id:\"minecraft:coal\",count:4}]}",
+        "K": "milf:kiln[facing=south,contains_block=false]"
+      },
+      "steps": [
+        {
+          "ticks": 30,
+          "caption": "<lang key=milf.quest.first_steps.iron_bloom.scene.0>",
+          "place": [
+            {
+              "pos": [
+                2,
+                1,
+                1
+              ],
+              "block": "milf:pot_bellows[facing=east]"
+            }
+          ]
+        },
+        {
+          "ticks": 60,
+          "caption": "<lang key=milf.quest.first_steps.iron_bloom.scene.0>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{id:\"milf:crushed_iron\",count:2},{id:\"minecraft:charcoal\",count:2},{id:\"minecraft:coal\",count:4}]}"
+            }
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.first_steps.iron_bloom.scene.1>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=true]{isLit:1b,items:[{id:\"milf:crushed_iron\",count:2},{id:\"minecraft:charcoal\",count:2},{id:\"minecraft:coal\",count:4}]}"
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "caption": "<lang key=milf.quest.first_steps.iron_bloom.scene.2>",
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{id:\"milf:iron_bloom\",count:1},{},{}]}"
+            }
+          ]
+        },
+        {
+          "ticks": 10,
+          "place": [
+            {
+              "pos": [
+                1,
+                0,
+                1
+              ],
+              "block": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{},{},{id:\"minecraft:coal\",count:4}]}"
+            }
+          ]
+        }
+      ],
+      "type": "scene"
+    }
   ],
   "icon": "milf:iron_bloom",
   "x": 35.5,
