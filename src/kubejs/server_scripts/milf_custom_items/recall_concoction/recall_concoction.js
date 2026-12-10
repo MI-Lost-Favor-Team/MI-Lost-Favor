@@ -73,7 +73,7 @@ ServerEvents.tags('block', event => {
         "minecraft:white_bed"
     ]    
 
-    event.add('milf:recall_concoction_block', MILF_RECALL_CONCOCTION_BLOCKS)
+    event.add('milf:recall_concoction_blocks', MILF_RECALL_CONCOCTION_BLOCKS)
 })
 
 
