@@ -120,3 +120,6 @@ let $ScanNode = Java.loadClass("com.leclowndu93150.thaumaturge.content.research.
 let $ScannedBlock = Java.loadClass("com.leclowndu93150.thaumaturge.api.research.scan.ScannedBlock")
 let $ThaumometerItem = Java.loadClass("com.leclowndu93150.thaumaturge.content.item.ThaumometerItem")
 let $IGPortalDataManager = Java.loadClass("net.conczin.immersive_gateways.data.PortalDataManager")
+
+let $DevicesPouchHandler = Java.loadClass("com.epoxidd.devices.common.attachments.PouchHandler")
+let $DevicesPouchItem = Java.loadClass("com.epoxidd.devices.common.items.PouchItem")

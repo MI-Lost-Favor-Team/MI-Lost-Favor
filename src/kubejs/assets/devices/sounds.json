@@ -1,0 +1,9 @@
+{
+    "coins_clinking": {
+        "sounds": [
+            "devices:coins1",
+            "devices:coins2",
+            "devices:coins3"
+        ]
+    }
+}
