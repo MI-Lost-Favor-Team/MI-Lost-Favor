@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.pot_bellows.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -48,19 +47,6 @@
         {
           "ticks": 80,
           "caption": "<lang key=milf.quest.first_steps.pot_bellows.scene.3>"
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                2,
-                1,
-                1
-              ],
-              "block": "minecraft:air"
-            }
-          ]
         }
       ],
       "type": "scene"

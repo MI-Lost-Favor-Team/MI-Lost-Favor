@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.iron_bloom.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -76,19 +75,6 @@
                 1
               ],
               "block": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{id:\"milf:iron_bloom\",count:1},{},{}]}"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                1,
-                0,
-                1
-              ],
-              "block": "milf:bloomery_base[fire_pit_part=false,lit=false]{isLit:0b,items:[{},{},{id:\"minecraft:coal\",count:4}]}"
             }
           ]
         }

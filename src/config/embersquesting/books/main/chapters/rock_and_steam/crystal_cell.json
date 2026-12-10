@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.crystal_cell.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -72,29 +71,6 @@
         {
           "ticks": 90,
           "caption": "<lang key=milf.quest.rock_and_steam.crystal_cell.scene.3>"
-        },
-        {
-          "ticks": 10,
-          "transform": [
-            {
-              "from": "embers:ember_crystal",
-              "to": "",
-              "at": [
-                1.5,
-                1.1,
-                3.5
-              ]
-            },
-            {
-              "from": "embers:ember_shard",
-              "to": "",
-              "at": [
-                1.5,
-                1.1,
-                3.5
-              ]
-            }
-          ]
         }
       ],
       "type": "scene"

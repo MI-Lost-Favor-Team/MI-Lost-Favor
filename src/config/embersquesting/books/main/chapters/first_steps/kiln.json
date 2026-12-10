@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.kiln.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -79,27 +78,6 @@
                 1
               ],
               "block": "milf:kiln[facing=south,contains_block=true]"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                1,
-                1,
-                1
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                1,
-                0,
-                1
-              ],
-              "block": "milf:fire_pit[logs=0,lit=false]"
             }
           ]
         }

@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.fluid_transfer.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -150,38 +149,6 @@
                 0.5
               ],
               "particles": "minecraft:happy_villager"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "transform": [
-            {
-              "from": "embers:molten_iron_bucket",
-              "to": "",
-              "at": [
-                2.5,
-                1.1,
-                2.5
-              ]
-            },
-            {
-              "from": "embers:molten_gold_bucket",
-              "to": "",
-              "at": [
-                4.5,
-                1.1,
-                2.5
-              ]
-            },
-            {
-              "from": "embers:molten_copper_bucket",
-              "to": "",
-              "at": [
-                5.5,
-                1.1,
-                0.5
-              ]
             }
           ]
         }

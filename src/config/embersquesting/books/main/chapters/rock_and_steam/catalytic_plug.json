@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.catalytic_plug.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -85,59 +84,6 @@
                 0
               ],
               "block": "embers:fluid_pipe"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                0,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                1,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                2,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                4,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                5,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                6,
-                0,
-                0
-              ],
-              "block": "minecraft:air"
             }
           ]
         }

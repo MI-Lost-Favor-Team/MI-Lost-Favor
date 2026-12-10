@@ -3,22 +3,103 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.ignem_reactor.desc>",
     {
-      "world_preview": true,
+      "loop": true,
       "layers": [
-        [
-          "C K"
-        ],
-        [
-          "cRk"
-        ]
+        ["     ", "     ", "     ", " B D ", "     ", "     ", "     "],
+        ["     ", "     ", "     ", " CAE ", "     ", "     ", "     "],
+        ["     ", "     ", "     ", "     ", "     ", "     ", "     "]
       ],
       "key": {
-        "C": "embers:combustion_chamber[connection=bottom]",
-        "c": "embers:combustion_chamber[connection=top_east]",
-        "K": "embers:catalysis_chamber[connection=bottom]",
-        "k": "embers:catalysis_chamber[connection=top_west]",
-        "R": "embers:ignem_reactor"
+        "A": "embers:ignem_reactor",
+        "B": "embers:combustion_chamber[connection=bottom]",
+        "D": "embers:catalysis_chamber[connection=bottom]",
+        "C": "embers:combustion_chamber[connection=top_east]",
+        "E": "embers:catalysis_chamber[connection=top_west]"
       },
+      "steps": [
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.ignem_reactor.scene.0>",
+          "place": [{"pos": [1, 2, 3], "block": "minecraft:air"}, {"pos": [3, 2, 3], "block": "minecraft:air"}]
+        },
+        {
+          "ticks": 70,
+          "caption": "<lang key=milf.quest.rock_and_steam.ignem_reactor.scene.1>",
+          "place": [
+            {"pos": [2, 1, 2], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [2, 1, 4], "block": "embers:heat_exchanger[facing=north]"}
+          ]
+        },
+        {
+          "ticks": 90,
+          "caption": "<lang key=milf.quest.rock_and_steam.ignem_reactor.scene.2>",
+          "place": [
+            {"pos": [3, 1, 2], "block": "embers:mechanical_core[facing=east]"},
+            {"pos": [1, 1, 4], "block": "embers:mechanical_core[facing=west]"},
+            {"pos": [3, 1, 4], "block": "embers:mechanical_core[facing=west]"},
+            {"pos": [1, 1, 2], "block": "embers:mechanical_core[facing=east]"},
+            {"pos": [3, 1, 1], "block": "embers:mechanical_core[facing=north]"},
+            {"pos": [1, 1, 5], "block": "embers:mechanical_core[facing=south]"},
+            {"pos": [2, 1, 2], "block": "embers:mechanical_core[facing=south]"},
+            {"pos": [2, 1, 4], "block": "embers:mechanical_core[facing=north]"},
+            {"pos": [3, 1, 5], "block": "embers:mechanical_core[facing=south]"},
+            {"pos": [1, 1, 1], "block": "embers:mechanical_core[facing=north]"},
+            {"pos": [4, 1, 2], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [4, 1, 1], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [2, 1, 1], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [3, 1, 0], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [0, 1, 2], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [0, 1, 1], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [1, 1, 0], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [4, 1, 4], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [4, 1, 5], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [2, 1, 5], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [3, 1, 6], "block": "embers:heat_exchanger[facing=north]"},
+            {"pos": [0, 1, 4], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [0, 1, 5], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [1, 1, 6], "block": "embers:heat_exchanger[facing=north]"}
+          ]
+        },
+        {
+          "ticks": 100,
+          "caption": "<lang key=milf.quest.rock_and_steam.ignem_reactor.scene.3>",
+          "place": [
+            {"pos": [2, 2, 2], "block": "embers:mechanical_core[facing=up]"},
+            {"pos": [2, 2, 4], "block": "embers:mechanical_core[facing=up]"},
+            {"pos": [2, 2, 5], "block": "embers:mechanical_core[facing=north]"},
+            {"pos": [2, 2, 1], "block": "embers:mechanical_core[facing=south]"},
+            {"pos": [3, 2, 2], "block": "embers:mechanical_core[facing=up]"},
+            {"pos": [1, 2, 4], "block": "embers:mechanical_core[facing=up]"},
+            {"pos": [2, 0, 5], "block": "embers:mechanical_core[facing=north]"},
+            {"pos": [2, 0, 1], "block": "embers:mechanical_core[facing=south]"},
+            {"pos": [2, 0, 4], "block": "embers:mechanical_core[facing=down]"},
+            {"pos": [2, 0, 2], "block": "embers:mechanical_core[facing=down]"},
+            {"pos": [4, 2, 2], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [3, 2, 3], "block": "embers:heat_exchanger[facing=north]"},
+            {"pos": [3, 2, 1], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [1, 2, 2], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [1, 2, 1], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [2, 2, 0], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [3, 0, 2], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [1, 0, 2], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [3, 0, 1], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [1, 0, 1], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [2, 0, 0], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [0, 2, 4], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [1, 2, 5], "block": "embers:heat_exchanger[facing=north]"},
+            {"pos": [1, 2, 3], "block": "embers:heat_exchanger[facing=south]"},
+            {"pos": [3, 2, 4], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [3, 2, 5], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [2, 2, 6], "block": "embers:heat_exchanger[facing=north]"},
+            {"pos": [3, 0, 4], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [1, 0, 4], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [3, 0, 5], "block": "embers:heat_exchanger[facing=west]"},
+            {"pos": [1, 0, 5], "block": "embers:heat_exchanger[facing=east]"},
+            {"pos": [2, 0, 6], "block": "embers:heat_exchanger[facing=north]"}
+          ]
+        },
+        {"ticks": 120, "caption": "<lang key=milf.quest.rock_and_steam.ignem_reactor.scene.4>"}
+      ],
       "type": "scene"
     }
   ],
@@ -26,18 +107,9 @@
   "x": 21.5,
   "y": 28,
   "deps": {
-    "all": [
-      "rock_and_steam/wildfire_core",
-      "rock_and_steam/combustion_chamber",
-      "rock_and_steam/catalysis_chamber"
-    ]
+    "all": ["rock_and_steam/wildfire_core", "rock_and_steam/combustion_chamber", "rock_and_steam/catalysis_chamber"]
   },
-  "tasks": [
-    {
-      "item": "embers:ignem_reactor",
-      "type": "item"
-    }
-  ],
+  "tasks": [{"item": "embers:ignem_reactor", "type": "item"}],
   "shape": "heart",
   "size": 1.5
 }

@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.ember_ejector.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -34,19 +33,6 @@
                 0
               ],
               "block": "embers:ember_funnel[facing=up]"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                4,
-                1,
-                0
-              ],
-              "block": "embers:ember_receiver[facing=up]"
             }
           ]
         }

@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.bloomery_base.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -72,35 +71,6 @@
                 1
               ],
               "block": "milf:pot_bellows[facing=east]"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                1,
-                1,
-                1
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                2,
-                1,
-                1
-              ],
-              "block": "minecraft:air"
-            },
-            {
-              "pos": [
-                1,
-                0,
-                1
-              ],
-              "block": "minecraft:grass_block"
             }
           ]
         }

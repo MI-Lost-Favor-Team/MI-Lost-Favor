@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.item_dropper.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -165,38 +164,6 @@
         {
           "ticks": 40,
           "caption": "<lang key=milf.quest.rock_and_steam.item_dropper.scene.2>"
-        },
-        {
-          "ticks": 10,
-          "transform": [
-            {
-              "from": "minecraft:iron_ingot",
-              "to": "",
-              "at": [
-                1.5,
-                1.2,
-                1.5
-              ]
-            },
-            {
-              "from": "minecraft:coal",
-              "to": "",
-              "at": [
-                1.5,
-                1.2,
-                1.5
-              ]
-            },
-            {
-              "from": "embers:ember_shard",
-              "to": "",
-              "at": [
-                1.5,
-                1.2,
-                1.5
-              ]
-            }
-          ]
         }
       ],
       "type": "scene"

@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.ember_funnel.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -39,19 +38,6 @@
         {
           "ticks": 90,
           "caption": "<lang key=milf.quest.rock_and_steam.ember_funnel.scene.2>"
-        },
-        {
-          "ticks": 10,
-          "place": [
-            {
-              "pos": [
-                2,
-                1,
-                0
-              ],
-              "block": "minecraft:air"
-            }
-          ]
         }
       ],
       "type": "scene"

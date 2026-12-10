@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.item_transfer.desc>",
     {
-      "world_preview": true,
       "loop": true,
       "layers": [
         [
@@ -144,38 +143,6 @@
                 0.5
               ],
               "particles": "minecraft:happy_villager"
-            }
-          ]
-        },
-        {
-          "ticks": 10,
-          "transform": [
-            {
-              "from": "minecraft:iron_ingot",
-              "to": "",
-              "at": [
-                2.5,
-                1.1,
-                2.5
-              ]
-            },
-            {
-              "from": "minecraft:gold_ingot",
-              "to": "",
-              "at": [
-                4.5,
-                1.1,
-                2.5
-              ]
-            },
-            {
-              "from": "minecraft:cobblestone",
-              "to": "",
-              "at": [
-                5.5,
-                1.1,
-                0.5
-              ]
             }
           ]
         }
