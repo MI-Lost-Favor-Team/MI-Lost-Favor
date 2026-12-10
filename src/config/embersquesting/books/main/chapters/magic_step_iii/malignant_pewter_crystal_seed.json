@@ -1,0 +1,21 @@
+{
+  "title": "",
+  "icon": "malum:malignant_pewter_nugget",
+  "x": 21,
+  "deps": {
+    "all": [
+      "magic_step_iii/malignant_pewter_ingot"
+    ]
+  },
+  "aliases": [
+    "magic_step_ii/malignant_pewter_crystal_seed"
+  ],
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:13334190,metal:\"malignant_pewter\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

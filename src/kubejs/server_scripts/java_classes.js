@@ -123,3 +123,5 @@ let $IGPortalDataManager = Java.loadClass("net.conczin.immersive_gateways.data.P
 
 let $DevicesPouchHandler = Java.loadClass("com.epoxidd.devices.common.attachments.PouchHandler")
 let $DevicesPouchItem = Java.loadClass("com.epoxidd.devices.common.items.PouchItem")
+
+let $DynamicMetalSeeds = Java.loadClass("com.rekindled.embers.util.DynamicMetalSeeds")

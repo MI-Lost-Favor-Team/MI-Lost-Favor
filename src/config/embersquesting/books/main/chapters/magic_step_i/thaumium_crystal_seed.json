@@ -1,0 +1,23 @@
+{
+  "title": "",
+  "icon": "thaumaturge:nugget_thaumium",
+  "x": 108,
+  "y": 20,
+  "deps": {
+    "all": [
+      "magic_step_i/ingot_thaumium"
+    ]
+  },
+  "aliases": [
+    "first_steps/thaumium_crystal_seed",
+    "magic_step_ii/thaumium_crystal_seed"
+  ],
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:14710683,metal:\"thaumium\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

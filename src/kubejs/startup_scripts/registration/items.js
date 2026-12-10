@@ -337,3 +337,9 @@ createNewItem('soul_of_the_helpless', { lang: { "ru_ru": "Душа беспом�
 
 createNewItem('question_mark', { stackSize: 109, lang: { "ru_ru": "Знак вопроса" } })
 createNewItem('milf_item', { stackSize: 109, lang: { "ru_ru": "Предмет MI:LF" } })
+
+createNewItem('soul_aspectus', { lang: { "en_us": "Soul Aspectus", "ru_ru": "Аспект души" } })
+createNewItem('arcane_aspectus', { lang: { "en_us": "Arcane Aspectus", "ru_ru": "Арканный аспект" } })
+createNewItem('occult_aspectus', { lang: { "en_us": "Occult Aspectus", "ru_ru": "Оккультный аспект" } })
+createNewItem('prismatic_aspectus', { lang: { "en_us": "Prismatic Aspectus", "ru_ru": "Призматический аспект" } })
+createNewItem('oblivion_aspectus', { lang: { "en_us": "Oblivion Aspectus", "ru_ru": "Аспект забвения" } })

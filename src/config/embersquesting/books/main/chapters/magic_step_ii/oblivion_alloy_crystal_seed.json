@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "modern_industrialization:oblivion_alloy_nugget",
+  "x": 111.78125,
+  "y": 19.9375,
+  "deps": {
+    "all": [
+      "magic_step_ii/oblivion_alloy_ingot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:10672502,metal:\"oblivion_alloy\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

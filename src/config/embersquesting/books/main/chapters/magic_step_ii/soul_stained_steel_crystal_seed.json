@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "malum:soul_stained_steel_nugget",
+  "x": 96.5,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/soul_stained_steel_ingot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:11851121,metal:\"soul_stained_steel\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

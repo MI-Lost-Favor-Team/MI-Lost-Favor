@@ -1699,6 +1699,159 @@ ServerEvents.recipes(event => {
 
     })
 
+    event.remove({ id: "embers:alchemy/dynamic_crystal_seed" })
+
+    const basicDynamicSeeds = [
+        { metal: "annealed_copper", parts: ["plate", "wire"], aspects: { copper: 4, dawnstone: 2 } },
+        { metal: "antimony", parts: [], aspects: { lead: 3, silver: 3 } },
+        { metal: "battery_alloy", parts: ["plate", "curved_plate"], aspects: { lead: 4, silver: 2 } },
+        { metal: "beryllium", parts: ["plate"], aspects: { silver: 4, iron: 2 } },
+        { metal: "brass", parts: ["plate"], aspects: { copper: 3, dawnstone: 3 } },
+        { metal: "bronze", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, silver: 3 } },
+        { metal: "chromium", parts: ["plate"], aspects: { iron: 3, silver: 3 } },
+        { metal: "constantan", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, iron: 3 } },
+        { metal: "cupronickel", parts: ["plate", "wire"], aspects: { copper: 4, iron: 2 } },
+        { metal: "electrum", parts: ["plate", "wire"], aspects: { silver: 4, dawnstone: 2 } },
+        { metal: "invar", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, silver: 1 } },
+        { metal: "kanthal", parts: ["plate", "wire"], aspects: { iron: 3, dawnstone: 3 } },
+        { metal: "silicon", parts: ["plate"], aspects: { silver: 2, copper: 2, dawnstone: 2 } },
+        { metal: "stainless_steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 4, silver: 2 } },
+        { metal: "steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, lead: 1 } },
+    ]
+
+    const partTags = { plate: "plates", rod: "rods", bolt: "bolts", gear: "gears" }
+
+    basicDynamicSeeds.forEach(seed => {
+        let inputs = [{ tag: `c:nuggets/${seed.metal}` }, { tag: `c:ingots/${seed.metal}` }]
+        seed.parts.forEach(part => inputs.push(partTags[part]
+            ? { tag: `c:${partTags[part]}/${seed.metal}` }
+            : { item: `modern_industrialization:${seed.metal}_${part}` }))
+        while (inputs.length < (seed.noBlock ? 6 : 5)) inputs.push({ tag: `c:ingots/${seed.metal}` })
+        if (!seed.noBlock) inputs.push({ tag: `c:storage_blocks/${seed.metal}` })
+
+        let aspects = []
+        Object.keys(seed.aspects).forEach(aspect => {
+            for (let i = 0; i < seed.aspects[aspect]; i++) aspects.push([{ item: `embers:${aspect}_aspectus` }])
+        })
+
+        embersAlchemyRecipe(event, {
+            inputItems: inputs.map(input => [input]),
+            aspects: aspects,
+            outputItems: [
+                [{
+                    id: "embers:dynamic_crystal_seed",
+                    components: { "minecraft:custom_data": `{metal:"${seed.metal}",color:${$DynamicMetalSeeds.colorFor(seed.metal)}}` }
+                }],
+            ],
+            tablet: { item: "embers:ancient_motive_core" },
+        })
+    })
+
+    const dynamicSeeds = [
+        {
+            metal: "pure_malachite",
+            inputs: ["modern_industrialization:pure_malachite_nugget", "spectrum:pure_malachite", "spectrum:pure_malachite", "spectrum:pure_malachite_block"],
+            aspects: ["milf:prismatic", "copper", "copper", "iron"],
+        },
+        {
+            metal: "pure_azurite",
+            inputs: ["modern_industrialization:pure_azurite_nugget", "spectrum:pure_azurite", "spectrum:pure_azurite", "spectrum:pure_azurite_block"],
+            aspects: ["milf:prismatic", "copper", "silver", "silver"],
+        },
+        {
+            metal: "pure_bloodstone",
+            inputs: ["modern_industrialization:pure_bloodstone_nugget", "spectrum:pure_bloodstone", "spectrum:pure_bloodstone", "spectrum:pure_bloodstone_block"],
+            aspects: ["milf:prismatic", "iron", "iron", "lead"],
+        },
+        {
+            metal: "arcane_gold",
+            inputs: ["eidolon_repraised:arcane_gold_nugget", "eidolon_repraised:arcane_gold_ingot", "eidolon_repraised:arcane_gold_ingot", "eidolon_repraised:arcane_gold_block"],
+            aspects: ["milf:occult", "dawnstone", "dawnstone", "silver"],
+        },
+        {
+            metal: "pewter",
+            inputs: ["eidolon_repraised:pewter_nugget", "eidolon_repraised:pewter_ingot", "eidolon_repraised:pewter_ingot", "eidolon_repraised:pewter_block"],
+            aspects: ["milf:occult", "lead", "silver", "silver"],
+        },
+        {
+            metal: "oblivion_alloy",
+            inputs: ["modern_industrialization:oblivion_alloy_nugget", "modern_industrialization:oblivion_alloy_ingot", "modern_industrialization:oblivion_alloy_plate", "modern_industrialization:oblivion_alloy_rod", "modern_industrialization:oblivion_alloy_bolt", "modern_industrialization:oblivion_alloy_large_plate"],
+            aspects: ["milf:oblivion", "milf:oblivion", "lead", "iron", "dawnstone", "dawnstone"],
+        },
+        {
+            metal: "thaumium",
+            inputs: ["thaumaturge:nugget_thaumium", "thaumaturge:ingot_thaumium", "modern_industrialization:thaumium_plate", "thaumaturge:metal_thaumium"],
+            aspects: ["milf:arcane", "iron", "iron", "copper"],
+        },
+        {
+            metal: "void_metal",
+            inputs: ["thaumaturge:nugget_void", "thaumaturge:ingot_void", "thaumaturge:ingot_void", "thaumaturge:metal_void"],
+            aspects: ["milf:arcane", "lead", "lead", "iron"],
+        },
+        {
+            metal: "malignant_pewter",
+            inputs: ["malum:malignant_pewter_nugget", "malum:malignant_pewter_ingot", "malum:malignant_pewter_plating", "malum:block_of_malignant_pewter"],
+            aspects: ["milf:soul", "lead", "lead", "iron"],
+        },
+        {
+            metal: "hallowed_gold",
+            inputs: ["malum:hallowed_gold_nugget", "malum:hallowed_gold_ingot", "malum:hallowed_gold_ingot", "malum:block_of_hallowed_gold"],
+            aspects: ["milf:soul", "dawnstone", "silver", "silver"],
+        },
+        {
+            metal: "soul_stained_steel",
+            inputs: ["malum:soul_stained_steel_nugget", "malum:soul_stained_steel_ingot", "malum:soul_stained_steel_plating", "malum:block_of_soul_stained_steel"],
+            aspects: ["milf:soul", "iron", "iron", "lead"],
+        },
+    ]
+
+    dynamicSeeds.forEach(seed => embersAlchemyRecipe(event, {
+        inputItems: seed.inputs.map(id => [{ item: id }]),
+        aspects: seed.aspects.map(aspect => [{ item: aspect.includes(":") ? `${aspect}_aspectus` : `embers:${aspect}_aspectus` }]),
+        outputItems: [
+            [{
+                id: "embers:dynamic_crystal_seed",
+                components: { "minecraft:custom_data": `{metal:"${seed.metal}",color:${$DynamicMetalSeeds.colorFor(seed.metal)}}` }
+            }],
+        ],
+        tablet: { item: "embers:ancient_motive_core" },
+    }))
+
+    const customAspects = [
+        {
+            id: "milf:soul_aspectus",
+            inputs: ["malum:soul_stained_steel_plating", "malum:malignant_pewter_plating", "malum:hallowed_gold_ingot", "embers:iron_aspectus"],
+            aspects: ["embers:lead_aspectus", "embers:dawnstone_aspectus", "embers:intelligent_apparatus"],
+        },
+        {
+            id: "milf:arcane_aspectus",
+            inputs: ["modern_industrialization:thaumium_plate", "thaumaturge:ingot_void", "embers:copper_aspectus"],
+            aspects: ["embers:silver_aspectus", "embers:dawnstone_aspectus", "embers:intelligent_apparatus"],
+        },
+        {
+            id: "milf:occult_aspectus",
+            inputs: ["eidolon_repraised:pewter_ingot", "eidolon_repraised:arcane_gold_ingot", "embers:lead_aspectus"],
+            aspects: ["embers:silver_aspectus", "embers:dawnstone_aspectus", "embers:intelligent_apparatus"],
+        },
+        {
+            id: "milf:prismatic_aspectus",
+            inputs: ["spectrum:pure_malachite", "spectrum:pure_azurite", "spectrum:pure_bloodstone", "embers:copper_aspectus"],
+            aspects: ["embers:silver_aspectus", "embers:dawnstone_aspectus", "embers:intelligent_apparatus"],
+        },
+        {
+            id: "milf:oblivion_aspectus",
+            inputs: ["modern_industrialization:oblivion_alloy_plate", "modern_industrialization:oblivion_alloy_rod", "embers:silver_aspectus"],
+            aspects: ["embers:lead_aspectus", "embers:dawnstone_aspectus", "embers:intelligent_apparatus"],
+        },
+    ]
+
+    customAspects.forEach(aspect => embersAlchemyRecipe(event, {
+        inputItems: aspect.inputs.map(id => [{ item: id }]),
+        aspects: aspect.aspects.map(id => [{ item: id }]),
+        outputItems: [[{ id: aspect.id }]],
+        tablet: { item: "embers:ember_crystal" },
+    }))
+
     embersAlchemyRecipe(event, {
         inputItems: [
             [{ item: "embers:ember_crystal_cluster" }],

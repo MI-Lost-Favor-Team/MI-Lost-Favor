@@ -25,6 +25,5 @@
       "type": "item"
     }
   ],
-  "shape": "circle",
-  "lines_out": "hover"
+  "shape": "circle"
 }

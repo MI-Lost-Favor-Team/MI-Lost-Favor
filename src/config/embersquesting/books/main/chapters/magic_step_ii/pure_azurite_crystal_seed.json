@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "modern_industrialization:pure_azurite_nugget",
+  "x": 59.5,
+  "y": 23.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/pure_azurite"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:14259296,metal:\"pure_azurite\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

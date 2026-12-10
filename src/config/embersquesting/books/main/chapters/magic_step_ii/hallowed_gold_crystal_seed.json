@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "malum:hallowed_gold_nugget",
+  "x": 100.5,
+  "y": 10,
+  "deps": {
+    "all": [
+      "magic_step_ii/hallowed_gold_ingot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:14985844,metal:\"hallowed_gold\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

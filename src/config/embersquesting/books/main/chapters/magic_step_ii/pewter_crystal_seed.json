@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "eidolon_repraised:pewter_nugget",
+  "x": 62.5,
+  "y": 20,
+  "deps": {
+    "all": [
+      "magic_step_ii/pewter_blend"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:13199563,metal:\"pewter\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

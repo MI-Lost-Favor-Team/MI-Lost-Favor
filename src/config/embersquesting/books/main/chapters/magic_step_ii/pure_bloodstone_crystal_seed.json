@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "icon": "modern_industrialization:pure_bloodstone_nugget",
+  "x": 41.8125,
+  "y": 11.5,
+  "deps": {
+    "all": [
+      "magic_step_ii/pure_bloodstone"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:5820553,metal:\"pure_bloodstone\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

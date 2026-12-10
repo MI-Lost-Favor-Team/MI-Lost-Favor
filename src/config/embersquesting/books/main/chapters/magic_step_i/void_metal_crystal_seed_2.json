@@ -1,0 +1,23 @@
+{
+  "title": "",
+  "icon": "thaumaturge:nugget_void",
+  "x": 115,
+  "y": 14,
+  "deps": {
+    "all": [
+      "magic_step_i/ingot_void"
+    ]
+  },
+  "aliases": [
+    "magic_step_i/void_metal_crystal_seed",
+    "magic_step_ii/void_metal_crystal_seed"
+  ],
+  "tasks": [
+    {
+      "item": "embers:dynamic_crystal_seed",
+      "components": "{\"minecraft:custom_data\":{color:8878050,metal:\"void_metal\"}}",
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}
