@@ -79,6 +79,31 @@ if args.version:
     if code != 0:
         fail("could not set the version in pakku.json")
 
+FORGECDN_PREFIX = "https://edge.forgecdn.net/files/"
+
+
+def fix_forgecdn_urls(lock_path):
+    text = lock_path.read_bytes().decode("utf-8")
+    fixed = []
+    for project in json.loads(text).get("projects", []):
+        for file in project.get("files", []):
+            url, file_id = file.get("url") or "", str(file.get("id") or "")
+            if file.get("type") != "curseforge" or not url.startswith(FORGECDN_PREFIX) or not file_id.isdigit():
+                continue
+            head, tail = divmod(int(file_id), 1000)
+            parts = url[len(FORGECDN_PREFIX):].split("/", 2)
+            if len(parts) == 3 and parts[0].isdigit() and parts[1].isdigit() and (int(parts[0]), int(parts[1])) == (head, tail):
+                continue
+            correct = f"{FORGECDN_PREFIX}{head}/{tail}/{file['file_name']}"
+            if url != correct:
+                text = text.replace(json.dumps(url, ensure_ascii=False), json.dumps(correct, ensure_ascii=False))
+                fixed.append(file["file_name"])
+    if fixed:
+        lock_path.write_bytes(text.encode("utf-8"))
+        print(f"Fixed forgecdn urls in {lock_path.name}: {', '.join(fixed)}")
+
+
+fix_forgecdn_urls(SRC / "pakku-lock.json")
 pakku_config = read_json(SRC / "pakku.json")
 pakku_lock = read_json(SRC / "pakku-lock.json")
 modpack_version = pakku_config["version"]
