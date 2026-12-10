@@ -444,7 +444,7 @@ ServerEvents.recipes(event => {
     });
 
     customThaumInfusion(event, {
-        catalyst: 'enigmaticlegacyplus:spellcore',
+        catalyst: 'embers:ancient_motive_core',
         components: 
         [
             "spectrum:moonstone_powder_block",
