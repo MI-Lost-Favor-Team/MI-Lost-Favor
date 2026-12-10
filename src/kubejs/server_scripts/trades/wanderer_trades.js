@@ -12,7 +12,7 @@ MoreJS.wandererTrades(event => {
     event.addTrade(
         2,
         [
-            TradeItem.of("devices:orichalcum_coin", 2, 50),
+            TradeItem.of("devices:gold_coin", 16, 64),
             Item.of("minecraft:book", 1)],
         "enigmaticlegacyplus:enchantment_transposer"
     ).transform((offer) => {

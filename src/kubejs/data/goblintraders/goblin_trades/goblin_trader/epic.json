@@ -648,8 +648,8 @@
         "id": "enigmaticlegacyplus:enchantment_transposer"
       },
       "payment_item": {
-        "count": { "min": 2, "max": 16 },
-        "id": "devices:orichalcum_coin"
+        "count": { "min": 12, "max": 48 },
+        "id": "devices:gold_coin"
       },
       "secondary_payment_item": {
         "count": 1,

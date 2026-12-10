@@ -90,10 +90,10 @@
       },
       "payment_item": {
         "count": {
-          "max": 24,
-          "min": 4
+          "max": 64,
+          "min": 16
         },
-        "id": "devices:orichalcum_coin"
+        "id": "devices:gold_coin"
       },
       "secondary_payment_item": {
         "count": 1,
