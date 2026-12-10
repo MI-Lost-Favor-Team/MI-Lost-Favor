@@ -342,7 +342,11 @@ ServerEvents.tags("entity_type", event => {
         'neovitae:daemonium_doloris',
         'spectrum:monstrosity',
         'goblintraders:goblin_trader',
-        'goblintraders:vein_goblin_trader'
+        'goblintraders:vein_goblin_trader',
+        'rottencreatures:immortal',
+        'rottencreatures:dead_beard',
+        'grimoireofgaia:chest',
+        'artifacts:mimic'
     ]
     event.add("ars_nouveau:drygmy_blacklist", jarBlacklist)
     event.add("ars_nouveau:jar_blacklist", jarBlacklist)
