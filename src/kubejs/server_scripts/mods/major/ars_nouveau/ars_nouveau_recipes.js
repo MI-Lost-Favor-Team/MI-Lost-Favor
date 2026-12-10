@@ -151,7 +151,7 @@ ServerEvents.recipes(event => {
     const crabNearby = { entity: "ars_nouveau:alakarkinos", relative: "all", range: 8, count: 1 }
 
     miMachineRecipe(event, {
-        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        energy: 8, time: 200, machine: "modern_industrialization:sifting_sanctum",
         inputItems: [
             [{ item: "milf:smoldering_gem_composite" }, 1]
         ],
@@ -169,7 +169,7 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
-        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        energy: 8, time: 200, machine: "modern_industrialization:sifting_sanctum",
         inputItems: [
             [{ item: "milf:chthonic_gem_composite" }, 1]
         ],
@@ -186,7 +186,7 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
-        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        energy: 8, time: 200, machine: "modern_industrialization:sifting_sanctum",
         inputItems: [
             [{ item: "milf:brilliant_gem_composite" }, 1]
         ],
@@ -204,7 +204,7 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
-        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        energy: 8, time: 200, machine: "modern_industrialization:sifting_sanctum",
         inputItems: [
             [{ item: "milf:vitreous_gem_composite" }, 1]
         ],
@@ -222,7 +222,7 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {
-        energy: 1, time: 200, machine: "modern_industrialization:sifting_sanctum",
+        energy: 8, time: 200, machine: "modern_industrialization:sifting_sanctum",
         inputItems: [
             [{ item: "milf:tidal_gem_composite" }, 1]
         ],

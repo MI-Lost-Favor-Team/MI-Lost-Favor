@@ -207,6 +207,7 @@ function registerPowerlessMIMachine(id, args){
 
 function registerBatchMIMachine(id, args){
     let extraArgs = [args.batchsize || 8, args.costMulti || 1]
+    if (!args.steam && args.multiblockTier) extraArgs.push(true)
     registerMIMultiblock(MITweaksMachineEvents, "registerBatchMultiblocks", id, args,
         (event, isSteam) => isSteam ? event.steamStandalone : event.electricStandalone,
         extraArgs

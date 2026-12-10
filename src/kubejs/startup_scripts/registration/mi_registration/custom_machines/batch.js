@@ -49,3 +49,24 @@
 //     mainCasing: 'steel_plated_bricks', mainOverlays: 'coke_oven', frontOverlay: true,
 //     batchsize: 8, costMulti: 0.75
 // })
+registerBatchMIMachine('sifting_sanctum', {
+    itemsIn: true, itemsOut: true, fluidsIn: true, casing: 'sourcestone_machine_casing',
+    shape: [[' AAA ', 'ABBBA', 'ABBBA', 'ABBBA', ' AAA '],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACcCA'],
+            ['AbbbA', 'B   B', 'B   B', 'B   B', 'ACCCA'],
+            [' A#A ', 'ABBBA', 'ABBBA', 'ABBBA', ' AAA ']],
+    shapeKeys: {
+        "A": { id: "ars_nouveau:sourcestone", hatches: MI_HATCHES.ITEM.concat(MI_HATCHES.INPUT.FLUID, MI_HATCHES.INPUT.ENERGY) },
+        "B": { id: "malum:earthen_spirited_glass", tag: "milf:spirited_glass" },
+        "b": "chipped:tiny_brick_bordered_sandstone",
+        "C": { id: "ars_nouveau:sourcestone_large_bricks", tag: "ars_nouveau:purple_bricks" },
+        "c": "malum:block_of_brilliance"
+    },
+    pBar: { x: 66, y: 35, name: 'arrow' },
+    itemInputSlots: [[40, 25, 1, 1]],
+    fluidInputSlots: [[40, 47, 1, 1]],
+    itemOutputSlots: [[96, 27, 3, 2]],
+    mainCasing: 'sourcestone_machine_casing', mainOverlays: 'blast_furnace', frontOverlay: true,
+    batchsize: 1, costMulti: 1, multiblockTier: true
+})
