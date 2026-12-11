@@ -1471,6 +1471,722 @@
       "priority": 11
     },
     {
+      "id": "milf_relics_astral_satchel",
+      "texture": "milf:textures/gui/tooltip/relics/astral_satchel.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#AA6B2E",
+        "#A2652B",
+        "#9B6028"
+      ],
+      "dividerLineColor": "#A4E4FF",
+      "backgroundColor": -267313863,
+      "items": [
+        "relics:astral_satchel"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_chef_hat",
+      "texture": "milf:textures/gui/tooltip/relics/chef_hat.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#714F40",
+        "#5D3D2F",
+        "#4A2C1E"
+      ],
+      "dividerLineColor": "#DBDBDB",
+      "backgroundColor": -266793466,
+      "items": [
+        "relics:chef_hat"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_chorus_staff",
+      "texture": "milf:textures/gui/tooltip/relics/chorus_staff.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#3C1230",
+        "#482F28",
+        "#544D20"
+      ],
+      "dividerLineColor": "#B345CB",
+      "backgroundColor": -266796270,
+      "specialEffect": "galaxy",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "galaxy": {
+          "colors": [
+            "#B8A8FF",
+            "#FF9AD8",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "items": [
+        "relics:chorus_staff"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_clot_of_time",
+      "texture": "milf:textures/gui/tooltip/relics/clot_of_time.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#480085",
+        "#390065",
+        "#2B0046"
+      ],
+      "dividerLineColor": "#50FFFF",
+      "backgroundColor": -267384788,
+      "items": [
+        "relics:clot_of_time"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_cut_glass_boot",
+      "texture": "milf:textures/gui/tooltip/relics/cut_glass_boot.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#62EBD9",
+        "#62EBD9",
+        "#62EBD9"
+      ],
+      "dividerLineColor": "#15A5FE",
+      "backgroundColor": -268168163,
+      "items": [
+        "relics:cut_glass_boot"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_experience_disperser",
+      "texture": "milf:textures/gui/tooltip/relics/experience_disperser.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#714F40",
+        "#5D3D2F",
+        "#4A2C1E"
+      ],
+      "dividerLineColor": "#DBDBDB",
+      "backgroundColor": -266793466,
+      "items": [
+        "relics:experience_disperser"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ghostly_mantle",
+      "texture": "milf:textures/gui/tooltip/relics/ghostly_mantle.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#09B5CF",
+        "#3C8CCC",
+        "#7064C9"
+      ],
+      "dividerLineColor": "#E9E7EC",
+      "backgroundColor": -267188178,
+      "specialEffect": "wisps",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "wisps": {
+          "colors": [
+            "#7FF0F0",
+            "#9C7CFF",
+            "#E0FFFF"
+          ]
+        }
+      },
+      "items": [
+        "relics:ghostly_mantle"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_glitchy_mantle",
+      "texture": "milf:textures/gui/tooltip/relics/glitchy_mantle.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#334152",
+        "#253140",
+        "#17222F"
+      ],
+      "dividerLineColor": "#7BF20B",
+      "backgroundColor": -267840246,
+      "items": [
+        "relics:glitchy_mantle"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_hunting_belt",
+      "texture": "milf:textures/gui/tooltip/relics/hunting_belt.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#764535",
+        "#824D38",
+        "#8F563B"
+      ],
+      "dividerLineColor": "#25BAA2",
+      "backgroundColor": -267319288,
+      "items": [
+        "relics:hunting_belt"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_jellyfish_necklace",
+      "texture": "milf:textures/gui/tooltip/relics/jellyfish_necklace.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#00BAFF",
+        "#00A5D4",
+        "#0090A9"
+      ],
+      "dividerLineColor": "#44B6FC",
+      "backgroundColor": -268037354,
+      "specialEffect": "bubbles",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "bubbles": {
+          "colors": [
+            "#BFF0FF",
+            "#7FD0E8",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "items": [
+        "relics:jellyfish_necklace"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_kinetic_belt",
+      "texture": "milf:textures/gui/tooltip/relics/kinetic_belt.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#BAA8A8",
+        "#BAA8A8",
+        "#BAA8A8"
+      ],
+      "dividerLineColor": "#E23FD1",
+      "backgroundColor": -266659816,
+      "items": [
+        "relics:kinetic_belt"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_leafy_mantle",
+      "texture": "milf:textures/gui/tooltip/relics/leafy_mantle.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#4E7A34",
+        "#416531",
+        "#34502F"
+      ],
+      "dividerLineColor": "#0D9C2F",
+      "backgroundColor": -267775993,
+      "items": [
+        "relics:leafy_mantle"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_midnight_mantle",
+      "texture": "milf:textures/gui/tooltip/relics/midnight_mantle.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#EF9B53",
+        "#F1C771",
+        "#F3F38F"
+      ],
+      "dividerLineColor": "#B74ACC",
+      "backgroundColor": -266991844,
+      "specialEffect": "galaxy",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "galaxy": {
+          "colors": [
+            "#B8A8FF",
+            "#FF9AD8",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "items": [
+        "relics:midnight_mantle"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_piglin_mask",
+      "texture": "milf:textures/gui/tooltip/relics/piglin_mask.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#A10707",
+        "#C12B0D",
+        "#E25014"
+      ],
+      "dividerLineColor": "#CA2A0A",
+      "backgroundColor": -267452159,
+      "items": [
+        "relics:piglin_mask"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_reflective_necklace",
+      "texture": "milf:textures/gui/tooltip/relics/reflective_necklace.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#00BAFF",
+        "#00A5D4",
+        "#0090A9"
+      ],
+      "dividerLineColor": "#3BBBFB",
+      "backgroundColor": -268103402,
+      "items": [
+        "relics:reflective_necklace"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_rider_flute",
+      "texture": "milf:textures/gui/tooltip/relics/rider_flute.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#D36F22",
+        "#C55713",
+        "#B84005"
+      ],
+      "dividerLineColor": "#F8A432",
+      "backgroundColor": -265155581,
+      "items": [
+        "relics:rider_flute"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ring_of_the_seven_deadly_sins",
+      "texture": "milf:textures/gui/tooltip/relics/ring_of_the_seven_deadly_sins.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#451F1C",
+        "#451F1C",
+        "#451F1C"
+      ],
+      "dividerLineColor": "#B61033",
+      "backgroundColor": -267255808,
+      "items": [
+        "relics:ring_of_the_seven_deadly_sins"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_roller_skate",
+      "texture": "milf:textures/gui/tooltip/relics/roller_skate.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#2F3232",
+        "#90742D",
+        "#F1B629"
+      ],
+      "dividerLineColor": "#C43730",
+      "backgroundColor": -267447790,
+      "items": [
+        "relics:roller_skate"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_shield_of_retaliation",
+      "texture": "milf:textures/gui/tooltip/relics/shield_of_retaliation.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#A20101",
+        "#790002",
+        "#510004"
+      ],
+      "dividerLineColor": "#E42500",
+      "backgroundColor": -264762868,
+      "items": [
+        "relics:shield_of_retaliation"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_sphere_of_self_sacrifice",
+      "texture": "milf:textures/gui/tooltip/relics/sphere_of_self_sacrifice.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#22101D",
+        "#1E1026",
+        "#1B1030"
+      ],
+      "dividerLineColor": "#AE1F3E",
+      "backgroundColor": -267580908,
+      "specialEffect": "ripples",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "ripples": {
+          "colors": [
+            "#E0283A",
+            "#8A0F1C",
+            "#3D0509"
+          ]
+        }
+      },
+      "items": [
+        "relics:sphere_of_self_sacrifice"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_springy_boot",
+      "texture": "milf:textures/gui/tooltip/relics/springy_boot.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#94B920",
+        "#729918",
+        "#517910"
+      ],
+      "dividerLineColor": "#F8E120",
+      "backgroundColor": -267775993,
+      "items": [
+        "relics:springy_boot"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_architects_staff",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/architects_staff.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FFFF8A",
+        "#9B6E77",
+        "#360F17"
+      ],
+      "dividerLineColor": "#FFFF8A",
+      "items": [
+        "reliquified_ars_nouveau:architects_staff"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_archmage_glove",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/archmage_glove.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FAFBD2",
+        "#85543C",
+        "#31080F"
+      ],
+      "dividerLineColor": "#FAFBD2",
+      "items": [
+        "reliquified_ars_nouveau:archmage_glove"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_ballistarian_bracer",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/ballistarian_bracer.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FFFBC5",
+        "#BE7C2C",
+        "#7C2A01"
+      ],
+      "dividerLineColor": "#FFFBC5",
+      "items": [
+        "reliquified_ars_nouveau:ballistarian_bracer"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_cloak_of_concealment",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/cloak_of_concealment.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FBFAD2",
+        "#107087",
+        "#4B1109"
+      ],
+      "dividerLineColor": "#FBFAD2",
+      "items": [
+        "reliquified_ars_nouveau:cloak_of_concealment"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_emblem_of_assault",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/emblem_of_assault.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FAFBD2",
+        "#F980E2",
+        "#60030D"
+      ],
+      "dividerLineColor": "#FAFBD2",
+      "items": [
+        "reliquified_ars_nouveau:emblem_of_assault"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_emblem_of_defense",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/emblem_of_defense.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FAFBD2",
+        "#F980E2",
+        "#60030D"
+      ],
+      "dividerLineColor": "#FAFBD2",
+      "items": [
+        "reliquified_ars_nouveau:emblem_of_defense"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_emblem_of_devotion",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/emblem_of_devotion.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FFFFFF",
+        "#F980E2",
+        "#60030D"
+      ],
+      "dividerLineColor": "#FFFFFF",
+      "items": [
+        "reliquified_ars_nouveau:emblem_of_devotion"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_flaming_bracer",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/flaming_bracer.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FBFAD2",
+        "#C36202",
+        "#4B1109"
+      ],
+      "dividerLineColor": "#FBFAD2",
+      "items": [
+        "reliquified_ars_nouveau:flaming_bracer"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_horn_of_the_wild_hunter",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/horn_of_the_wild_hunter.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#E9EAE4",
+        "#607080",
+        "#010306"
+      ],
+      "dividerLineColor": "#E9EAE4",
+      "items": [
+        "reliquified_ars_nouveau:horn_of_the_wild_hunter"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_illusionists_mantle",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/illusionists_mantle.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#F6BE3D",
+        "#37223D",
+        "#000000"
+      ],
+      "dividerLineColor": "#F6BE3D",
+      "items": [
+        "reliquified_ars_nouveau:illusionists_mantle"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_mana_ring",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/mana_ring.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FAFBD2",
+        "#634471",
+        "#0F061A"
+      ],
+      "dividerLineColor": "#FAFBD2",
+      "items": [
+        "reliquified_ars_nouveau:mana_ring"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_quantum_bubble",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/quantum_bubble.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#87F2EF",
+        "#107087",
+        "#241A1C"
+      ],
+      "dividerLineColor": "#87F2EF",
+      "items": [
+        "reliquified_ars_nouveau:quantum_bubble"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_ring_of_last_will",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/ring_of_last_will.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#ECDCDE",
+        "#5B4648",
+        "#000000"
+      ],
+      "dividerLineColor": "#ECDCDE",
+      "items": [
+        "reliquified_ars_nouveau:ring_of_last_will"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_ring_of_thrift",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/ring_of_thrift.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FAFBD2",
+        "#AB5E06",
+        "#60030D"
+      ],
+      "dividerLineColor": "#FAFBD2",
+      "items": [
+        "reliquified_ars_nouveau:ring_of_thrift"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_spiked_cloak",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/spiked_cloak.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#55DFD2",
+        "#126951",
+        "#000000"
+      ],
+      "dividerLineColor": "#55DFD2",
+      "items": [
+        "reliquified_ars_nouveau:spiked_cloak"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_staff_of_the_spectral_walker",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/staff_of_the_spectral_walker.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#A1F6FF",
+        "#107087",
+        "#000000"
+      ],
+      "dividerLineColor": "#A1F6FF",
+      "items": [
+        "reliquified_ars_nouveau:staff_of_the_spectral_walker"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_whirling_broom",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/whirling_broom.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#72AE15",
+        "#814A27",
+        "#000000"
+      ],
+      "dividerLineColor": "#72AE15",
+      "items": [
+        "reliquified_ars_nouveau:whirling_broom"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_whirlisprig_petals",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/whirlisprig_petals.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#E1FAC3",
+        "#266E0E",
+        "#060201"
+      ],
+      "dividerLineColor": "#E1FAC3",
+      "items": [
+        "reliquified_ars_nouveau:whirlisprig_petals"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "milf_relics_ars_wing_of_the_wild_stalker",
+      "texture": "milf:textures/gui/tooltip/reliquified_ars_nouveau/wing_of_the_wild_stalker.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FD7461",
+        "#422D28",
+        "#000000"
+      ],
+      "dividerLineColor": "#FD7461",
+      "items": [
+        "reliquified_ars_nouveau:wing_of_the_wild_stalker"
+      ],
+      "priority": 40
+    },
+    {
       "id": "milf_relic",
       "texture": "tooltipoverhaul:textures/overlay/king_frame.png",
       "gradientType": "custom",
