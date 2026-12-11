@@ -28,6 +28,22 @@ ServerEvents.recipes(event => {
         ]
     })
 
+    customPedestalCraftShapeless(event, {
+        tier: "basic",
+        time: 200,
+        experience: 4.0,
+        ingredients: [
+            { item: "spectrum:topaz_shard" },
+            { item: "minecraft:amethyst_shard" },
+            { item: "spectrum:citrine_shard" },
+            { item: "embers:archaic_circuit" }
+        ],
+        result: { id: "spectrum:pedestal_all_basic", count: 1 },
+        advancement: "spectrum:unlocks/blocks/cmy_pedestal",
+        yield_upgrades: true,
+        removeRecipeId: "spectrum:pedestal/tier1/pedestal_all_basic"
+    })
+
     customPestleAndMortarCraft(event, {
         ingredients: [
             { item: 'spectrum:citrine_powder' },

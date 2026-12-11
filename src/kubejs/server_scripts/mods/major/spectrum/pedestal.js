@@ -43,10 +43,12 @@ const customPedestalCraftShapeless = (event, args) => {
     "experience": args.experience || 0.0,
     "ingredients": args.ingredients || [],
     "result": args.result,
-    "required_advancement": args.advancement
+    "required_advancement": args.advancement,
+    "disable_yield_upgrades": args.yield_upgrades || false
   });
   if(args.removeRecipe){event.remove({output: args.result.id})}
   if(args.removeRecipeType){event.remove({output: args.result.id, type: args.removeRecipeType})}
+  if(args.removeRecipeId){event.remove({id: args.removeRecipeId})}
 };
 
 

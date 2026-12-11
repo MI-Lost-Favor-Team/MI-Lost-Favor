@@ -201,7 +201,7 @@ ServerEvents.recipes(event => {
             w: 'paganbless:runic_charge',
             e: 'spectrum:shimmerstone_gem',
             r: 'crittersandcompanions:silk',
-            t: 'minecraft:smooth_stone_slab'
+            t: 'embers:superheater'
         },
         result: {
             "id": "enchanted:kettle",

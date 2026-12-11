@@ -339,7 +339,7 @@ ServerEvents.recipes(event => {
     customThaumArcaneCraft(event, {
         pattern: [
             " R ",
-            "EQE",
+            "ETE",
             "QWQ"
         ],
         key: {
@@ -347,6 +347,7 @@ ServerEvents.recipes(event => {
             W: { item: "spectrum:onyx_shard" },
             E: { item: "modern_industrialization:diamond_plate" },
             R: { tag: "apothic_enchanting:tomes" },
+            T: {item: "embers:eldritch_insignia"}
         },
         crystals: { ordo: 1, terra: 1, ignis: 5 },
         vis: 20,
