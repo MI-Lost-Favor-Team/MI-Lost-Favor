@@ -7313,51 +7313,6 @@
             ]
         },
         {
-            "pakku_id": "xDX7cj24Io2AiMCe",
-            "pakku_links": [
-                "9S68rWdjBzQ8W2TZ",
-                "OaI618Hjm0lcEerM"
-            ],
-            "type": "MOD",
-            "slug": {
-                "curseforge": "golem-overhaul"
-            },
-            "name": {
-                "curseforge": "Golem Overhaul"
-            },
-            "id": {
-                "curseforge": "618752"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "golemoverhaul-neoforge-1.21.1-1.1.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8521/968/golemoverhaul-neoforge-1.21.1-1.1.1.jar",
-                    "id": "8521968",
-                    "parent_id": "618752",
-                    "hashes": {
-                        "sha1": "797235253e2477822c8b18e3e9f4643dc9d8e634",
-                        "md5": "62004cd6e9682f2a84c8bd4375f49bfe"
-                    },
-                    "required_dependencies": [
-                        "388172",
-                        "419699",
-                        "714059",
-                        "570073"
-                    ],
-                    "size": 1036924,
-                    "date_published": "2026-07-27T18:20:49.070Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "JWBgfLXBcJwDfuCe",
             "type": "MOD",
             "slug": {
