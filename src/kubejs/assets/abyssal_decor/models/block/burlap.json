@@ -1,0 +1,13 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "abyssal_decor:block/burlap",
+    "particle": "abyssal_decor:block/burlap"
+  },
+  "connections": {
+    "type": "is_same_block"
+  },
+  "render_type": "solid"
+}
