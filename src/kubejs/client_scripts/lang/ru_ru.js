@@ -9,6 +9,8 @@ ClientEvents.lang('ru_ru', event => {
     event.add('milf.text.curios.already_equipped', 'У вас уже надето: ')
     event.add('effect.milf.atlas_bearer', 'Носитель атласа')
     event.add('effect.milf.atlas_bearer.description', '<keyword>Атлас</keyword> в слоте безделушки держит открытыми <magic>миникарту</magic> и <magic>карту мира</magic>. Исчезает, как только Атлас снят')
+    event.add('effect.milf.source_attuned', 'Созвучие Истоку')
+    event.add('effect.milf.source_attuned.description', 'Рацион, богатый <magic>Истоком</magic>, расширяет <keyword>запас маны</keyword>. На втором уровне ещё и ускоряет <positive>восстановление маны</positive>')
     event.add('milf.tooltip.enchanted_book.max_level', '<magic>Макс. уровень</magic>:')
     event.add('milf.atlas.node.type.normal', 'Узел ауры')
     event.add('milf.atlas.node.type.unstable', 'Нестабильный узел')

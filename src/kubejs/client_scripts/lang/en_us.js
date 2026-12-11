@@ -9,6 +9,8 @@ ClientEvents.lang('en_us', event => {
     event.add('milf.text.curios.already_equipped', 'You already have equipped: ')
     event.add('effect.milf.atlas_bearer', 'Atlas Bearer')
     event.add('effect.milf.atlas_bearer.description', 'The <keyword>Atlas</keyword> in your curio slot keeps the <magic>minimap</magic> and <magic>world map</magic> open. Fades as soon as the Atlas is taken off')
+    event.add('effect.milf.source_attuned', 'Source Attuned')
+    event.add('effect.milf.source_attuned.description', 'A diet rich in <magic>Source</magic> expands your <keyword>mana pool</keyword>. At level II it also speeds up <positive>mana regeneration</positive>')
     event.add('milf.tooltip.enchanted_book.max_level', '<magic>Max lvl</magic>:')
     event.add('milf.atlas.node.type.normal', 'Aura Node')
     event.add('milf.atlas.node.type.unstable', 'Unstable Node')
