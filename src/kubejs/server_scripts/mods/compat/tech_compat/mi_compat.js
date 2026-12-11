@@ -107,20 +107,24 @@ ServerEvents.recipes(event => {
     event.remove({ type: 'immersiveengineering:crusher', output: "minecraft:coal" })
     event.remove({ type: 'immersiveengineering:crusher', output: "minecraft:diamond" })
 
+    let crusherRemoveOutputs = []
+    let crusherRemoveInputs = []
     event.forEachRecipe({ type: 'modern_industrialization:macerator', not : {output: "#milf:nocompat"}}, r => {
         const rjson = JSON.parse(r.json)
         if(!Array.isArray(rjson.item_inputs)){rjson.item_inputs = [rjson.item_inputs]}
         if(!Array.isArray(rjson.item_outputs)){rjson.item_outputs = [rjson.item_outputs]}
         crusherAndPulverizer((rjson.item_inputs)[0], rjson.item_outputs, rjson.duration * rjson.eu * 10)
 
-        rjson.item_outputs.forEach(output =>{            
-            event.remove({ type: 'immersiveengineering:crusher', output:output?.item || `#${output?.tag}`})
+        rjson.item_outputs.forEach(output =>{
+            crusherRemoveOutputs.push(output?.item || `#${output?.tag}`)
         })
 
-        rjson.item_inputs.forEach(input =>{            
-            event.remove({ type: 'immersiveengineering:crusher', input:input?.item ||  `#${input?.tag}`})
+        rjson.item_inputs.forEach(input =>{
+            crusherRemoveInputs.push(input?.item ||  `#${input?.tag}`)
         })
     })
+    if (crusherRemoveOutputs.length) event.remove({ type: 'immersiveengineering:crusher', output: crusherRemoveOutputs })
+    if (crusherRemoveInputs.length) event.remove({ type: 'immersiveengineering:crusher', input: crusherRemoveInputs })
 
     //#endregion
 
@@ -181,10 +185,12 @@ ServerEvents.recipes(event => {
         pressCompatRecipe(input, output, 'immersiveengineering:mold_gear', (rjson.duration * rjson.eu * 12))
     })
 
+    let pressRemoveOutputs = []
     event.forEachRecipe({ type: 'modern_industrialization:wiremill', not : {output: "#milf:nocompat"}, output:"#c:wires"}, r => {
-        const rjson = JSON.parse(r.json)        
-        event.remove({ output: (rjson.item_outputs)[0].item, type: "immersiveengineering:metal_press" })
+        const rjson = JSON.parse(r.json)
+        pressRemoveOutputs.push((rjson.item_outputs)[0].item)
     })
+    if (pressRemoveOutputs.length) event.remove({ type: "immersiveengineering:metal_press", output: pressRemoveOutputs })
     event.forEachRecipe({ type: 'modern_industrialization:unpacker', not : {output: "#milf:nocompat"}, output:["#c:ingots","#c:nuggets","#c:tiny_dusts"]}, r => {
         const rjson = JSON.parse(r.json)
         pressCompatRecipe((rjson.item_inputs)[0], (rjson.item_outputs)[0], 'immersiveengineering:mold_unpacking', (rjson.duration * rjson.eu * 6))

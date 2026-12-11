@@ -96,7 +96,7 @@ ServerEvents.recipes(event => {
             if (patchVitaeIngredients(json[key])) changed = true
         })
         if (changed) {
-            event.remove({ id: recipe.getId() })
+            recipe.remove()
             event.custom(json).id(recipe.getId())
         }
     })

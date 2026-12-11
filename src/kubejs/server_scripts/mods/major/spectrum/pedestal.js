@@ -132,7 +132,7 @@ const pedestalFromRecipe = (event, args) => {
         return;
       }
 
-      event.remove({ id: recipe.getId() });
+      recipe.remove();
     });
   }
 };

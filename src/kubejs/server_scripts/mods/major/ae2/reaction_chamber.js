@@ -88,8 +88,10 @@ ServerEvents.recipes(event => {
         ["megacells:sky_bronze_ingot", 4], ["minecraft:lava", 1000], 4444
     )
 
+    let removeOutputs = []
     event.forEachRecipe({output:craft_removal_list}, r => {
-        event.remove({output: r.getOriginalRecipeResult()})
+        removeOutputs.push(r.getOriginalRecipeResult())
     })
+    if (removeOutputs.length) event.remove({output: removeOutputs})
 
 })

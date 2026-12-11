@@ -418,7 +418,7 @@ ServerEvents.recipes(event => {
             return item
         })
         if (changed) {
-            event.remove({ id: recipe.getId() })
+            recipe.remove()
             event.custom(json)
         }
     })

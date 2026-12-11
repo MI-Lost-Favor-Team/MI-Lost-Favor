@@ -14,8 +14,8 @@ function yTechShaped ( event, args) {
             outputItems: [[{ item: recipe.result.id }, recipe.result.count]]
         })
     }
-    if (args.removeRecipe) { event.remove({ output: args.outputItems[0][0].id }) }
-    if (args.removeRecipeType) { event.remove({ output: args.outputItems[0][0].id, type: args.removeRecipeType }) }
+    if (args.removeRecipe) { queueOrRemove(event, args.removeQueue, { output: args.outputItems[0][0].id }) }
+    if (args.removeRecipeType) { queueOrRemove(event, args.removeQueue, { output: args.outputItems[0][0].id, type: args.removeRecipeType }) }
     event.custom(recipe)
 }
 
@@ -51,8 +51,8 @@ function yTechShapeless(/**@type {$RecipesKubeEvent_}*/ event, args) {
             outputItems: [[{ item: recipe.result.id }, recipe.result.count]]
         })
     }
-    if (args.removeRecipe) { event.remove({ output: args.outputItems[0][0].id }) }
-    if (args.removeRecipeType) { event.remove({ output: args.outputItems[0][0].id, type: args.removeRecipeType }) }
+    if (args.removeRecipe) { queueOrRemove(event, args.removeQueue, { output: args.outputItems[0][0].id }) }
+    if (args.removeRecipeType) { queueOrRemove(event, args.removeQueue, { output: args.outputItems[0][0].id, type: args.removeRecipeType }) }
     event.custom(recipe)
 }
 

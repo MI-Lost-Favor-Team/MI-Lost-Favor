@@ -72,7 +72,7 @@ const arcaneFromRecipe = (event, args) => {
                 result: rJSON.result,
                 id: `thaumaturge:arcane_workbench/${recipeId.replace(':', '/')}`
             })
-            event.remove({ id: recipeId })
+            recipe.remove()
         })
     })
 }
@@ -277,7 +277,7 @@ ServerEvents.recipes(event => {
             if (patchThaumIngredients(thaumJson[key])) thaumChanged = true
         })
         if (thaumChanged) {
-            event.remove({ id: recipe.getId() })
+            recipe.remove()
             // keep the id: Thaumonomicon pages link recipes by id
             event.custom(thaumJson).id(recipe.getId())
         }

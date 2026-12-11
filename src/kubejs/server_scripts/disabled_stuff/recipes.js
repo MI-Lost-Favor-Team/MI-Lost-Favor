@@ -1,5 +1,7 @@
 ServerEvents.recipes(event => {
     let itemEntries = global.disabledItems
+    let removeOutputs = []
+    let removeInputs = []
 
     itemEntries.forEach(entry => {
         let itemId = entry.id
@@ -27,8 +29,8 @@ ServerEvents.recipes(event => {
         }
 
         if (replaceWithId == null){
-            event.remove({ output: itemId })
-            event.remove({ input: itemId })
+            removeOutputs.push(itemId)
+            removeInputs.push(itemId)
         } else {
             let isInput = false
             let isOutput = false
@@ -47,16 +49,16 @@ ServerEvents.recipes(event => {
             })
 
             if (isOutput && !isInput){
-                event.remove({ input: itemId })
+                removeInputs.push(itemId)
             }
 
             if (!isOutput && isInput) {
-                event.remove({ output: itemId })
+                removeOutputs.push(itemId)
             }
 
             if (!isOutput && !isInput){
-                event.remove({ input: itemId })
-                event.remove({ output: itemId })
+                removeInputs.push(itemId)
+                removeOutputs.push(itemId)
             }
 
         }
@@ -73,8 +75,8 @@ ServerEvents.recipes(event => {
         let bucket = fluid.getFluid().bucket
 
         if (bucket){
-            event.remove({ output: bucket.getId() })
-            event.remove({ input: bucket.getId() })
+            removeOutputs.push(bucket.getId())
+            removeInputs.push(bucket.getId())
         }
         
 
@@ -115,6 +117,8 @@ ServerEvents.recipes(event => {
             }
 
         }
-    })    
+    })
 
+    if (removeOutputs.length) event.remove({ output: removeOutputs })
+    if (removeInputs.length) event.remove({ input: removeInputs })
 })

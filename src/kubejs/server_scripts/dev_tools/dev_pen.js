@@ -113,6 +113,7 @@ ItemEvents.firstRightClicked("milf:dev_pen", event => {
     }
     devPenState++
     devPenState %= 3
+    sendDevPenBox(event.player, "dev", devPenState, devPenAABB)
 
     function getStateStringFromId(id){
         return `{Name:\"${id}\"}`

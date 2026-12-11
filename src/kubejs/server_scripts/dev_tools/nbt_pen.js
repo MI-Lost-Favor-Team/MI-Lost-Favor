@@ -44,6 +44,7 @@ ItemEvents.firstRightClicked("milf:nbt_pen", event => {
     }
     nbtPenModeState ++
     nbtPenModeState %= 3
+    sendDevPenBox(event.player, "nbt", nbtPenModeState, nbtPenAabb)
     return
 })
 

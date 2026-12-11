@@ -1,5 +1,7 @@
 ServerEvents.recipes(event => {
 
+    let woodRemoveQueue = []
+    let woodRemovedResults = {}
     let plankToSlab = {}
 
     let hexereiWood = {
@@ -14,11 +16,14 @@ ServerEvents.recipes(event => {
 
         let ingredients = rJSON.ingredients
         let result = rJSON.result        
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
 
         yTechShapeless(event, {
             outputItems: [[{id:result.id}, 1]],
             inputItems:[ingredients, [{tag:"minecraft:axes"}]],
             category:"building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shapeless",
             compatOff:true
         })
@@ -27,6 +32,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{id:result.id}, 3]],
             inputItems:[ingredients, [{item:"ytech:lead_saw"}]],
             category:"building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shapeless",
             compatOff:true
         })
@@ -35,6 +41,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{ id: result.id }, 4]],
             inputItems: [ingredients, [{ item: "ytech:bronze_saw" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shapeless",
             compatOff: true
         })
@@ -43,6 +50,7 @@ ServerEvents.recipes(event => {
             inputItems:[ingredients],
             outputItems:[[{id:result.id}, 2]],
             tool: {tag : "minecraft:axes"},
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"ytech:chopping",
             compatOff:true
         })
@@ -51,16 +59,20 @@ ServerEvents.recipes(event => {
             inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
             inputItems: [ingredients],
             outputItems: [[{item:result.id}, 6]],
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"modern_industrialization:cutting_machine",
         })
         
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     Object.entries(hexereiWood).forEach(([logTag, planks]) =>{
         yTechShapeless(event, {
             outputItems: [[{ id: planks }, 1]],
             inputItems: [[{tag: logTag}], [{ tag: "minecraft:axes" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shapeless",
             compatOff: true
         })
@@ -69,6 +81,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{ id: planks }, 3]],
             inputItems: [[{ tag: logTag }], [{ item: "ytech:lead_saw" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shapeless",
             compatOff: true
         })
@@ -77,6 +90,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{ id: planks }, 4]],
             inputItems: [[{ tag: logTag }], [{ item: "ytech:bronze_saw" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shapeless",
             compatOff: true
         })
@@ -85,6 +99,7 @@ ServerEvents.recipes(event => {
             inputItems: [[{ tag: logTag }]],
             outputItems: [[{ id: planks }, 2]],
             tool: { tag: "minecraft:axes" },
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "ytech:chopping",
             compatOff: true
         })
@@ -94,14 +109,19 @@ ServerEvents.recipes(event => {
             inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
             inputItems: [[{ tag: logTag }]],
             outputItems: [[{ item: planks }, 6]],
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "modern_industrialization:cutting_machine",
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shaped', input: '#minecraft:planks', output: '#minecraft:slabs'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
 
@@ -109,6 +129,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{id:result.id}, 1]],
             inputItems:[[input, 1], [{tag:"minecraft:axes"}]],
             category:"building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped",
             compatOff:true
         })        
@@ -123,6 +144,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{id:result.id}, 2]],
             inputItems:[[input, 1], [{tag:"c:saws"}]],
             category:"building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped",
             compatOff:true
         })
@@ -131,11 +153,14 @@ ServerEvents.recipes(event => {
             inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
             inputItems: [[input, 1]],
             outputItems: [[{item:result.id}, 2]],
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"modern_industrialization:cutting_machine",
         })
         
         plankToSlab[input.item] = result.id
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     Object.entries({
         "immersiveengineering:treated_wood_horizontal": "immersiveengineering:slab_treated_wood_horizontal",
@@ -149,6 +174,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{ id: slabId }, 1]],
             inputItems: [[{item: planksId}, 1], [{ tag: "minecraft:axes" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shaped",
             compatOff: true
         })
@@ -164,6 +190,7 @@ ServerEvents.recipes(event => {
             outputItems: [[{ id: slabId }, 2]],
             inputItems: [[{ item: planksId }, 1], [{ tag: "c:saws" }]],
             category: "building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "crafting_shaped",
             compatOff: true
         })
@@ -173,11 +200,14 @@ ServerEvents.recipes(event => {
             inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
             inputItems: [[{ item: planksId }, 1]],
             outputItems: [[{ item: slabId }, 2]],
+            removeQueue: woodRemoveQueue,
             removeRecipeType: "modern_industrialization:cutting_machine",
         })
 
 
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     let addedVanillaWoodTypes = new $HashSet()
 
@@ -189,7 +219,7 @@ ServerEvents.recipes(event => {
         })[0]
 
         
-        if (!addedVanillaWoodTypes.contains(input.item)){
+        if (!woodRemovedResults[result.id] && !addedVanillaWoodTypes.contains(input.item)){
             ytechChoppingCraft(event, {
                 inputItems: [[input, 1]],
                 outputItems: [[{ id: result.id }, 2]],
@@ -201,6 +231,7 @@ ServerEvents.recipes(event => {
                 outputItems: [[{ id: result.id }, 1]],
                 inputItems: [[input, 1], [{ tag: "minecraft:axes" }]],
                 category: "building",
+                removeQueue: woodRemoveQueue,
                 removeRecipeType: "ytech:remaining_shapeless_crafting",
                 compatOff: true
             })
@@ -209,14 +240,18 @@ ServerEvents.recipes(event => {
                 outputItems: [[{ id: result.id }, 2]],
                 inputItems: [[input, 1], [{ tag: "c:saws" }]],
                 category: "building",
+                removeQueue: woodRemoveQueue,
                 removeRecipeType: "ytech:remaining_shapeless_crafting",
                 compatOff: true
             })
 
             addedVanillaWoodTypes.add(input.item)
+            woodRemovedResults[result.id] = true
         }
 
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     addedVanillaWoodTypes = new $HashSet()
 
@@ -235,12 +270,13 @@ ServerEvents.recipes(event => {
         input.tag = input.item + "s"
         delete input.item
 
-        if (!addedVanillaWoodTypes.contains(input.item)) {
+        if (!woodRemovedResults[result.id] && !addedVanillaWoodTypes.contains(input.item)) {
 
             yTechShapeless(event, {
                 outputItems: [[{ id: result.id }, 3]],
                 inputItems: [[input, 1], [{ item: "ytech:lead_saw" }]],
                 category: "building",
+                removeQueue: woodRemoveQueue,
                 removeRecipeType: "ytech:remaining_shapeless_crafting",
                 compatOff: true
             })
@@ -249,6 +285,7 @@ ServerEvents.recipes(event => {
                 outputItems: [[{ id: result.id }, 4]],
                 inputItems: [[input, 1], [{ item: "ytech:bronze_saw" }]],
                 category: "building",
+                removeQueue: woodRemoveQueue,
                 removeRecipeType: "ytech:remaining_shapeless_crafting",
                 compatOff: true
             })
@@ -261,9 +298,12 @@ ServerEvents.recipes(event => {
             })
 
             addedVanillaWoodTypes.add(input.tag)
+            woodRemovedResults[result.id] = true
         }
 
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({ type: 'ytech:remaining_shaped_crafting', input: '#minecraft:planks', output: '#minecraft:stairs' }, recipe => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
@@ -286,6 +326,8 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
 
@@ -302,6 +344,7 @@ ServerEvents.recipes(event => {
             },
             outputItems: [[{id:result.id}, 2]],
             compatOff:true,
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped"
             //removeRecipeType:"minecraft:crafting_shaped"
         })
@@ -316,11 +359,15 @@ ServerEvents.recipes(event => {
 
 
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shaped', input: '#minecraft:planks', output: '#minecraft:fence_gates'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         //console.log(rJSON);
         let input
         Object.values(rJSON.key).forEach(value =>{
@@ -350,15 +397,20 @@ ServerEvents.recipes(event => {
             },
             outputItems: [[{id:result.id}, 2]],
             compatOff:true,
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped"
             //removeRecipeType:"minecraft:crafting_shaped"
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shaped', input: '#minecraft:planks', output: '#minecraft:wooden_pressure_plates'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
         
@@ -373,15 +425,20 @@ ServerEvents.recipes(event => {
             },
             outputItems: [[{id:result.id}, 1]],
             compatOff:true,
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped"
             //removeRecipeType:"minecraft:crafting_shaped"
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shaped', input: '#minecraft:planks', output: '#minecraft:doors'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
         
@@ -397,15 +454,20 @@ ServerEvents.recipes(event => {
             },
             outputItems: [[{id:result.id}, 1]],
             compatOff:true,
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped"
             //removeRecipeType:"minecraft:crafting_shaped"
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shaped', input: '#minecraft:planks', output: '#minecraft:trapdoors'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
         
@@ -421,27 +483,37 @@ ServerEvents.recipes(event => {
             },
             outputItems: [[{id:result.id}, 2]],
             compatOff:true,
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shaped"
             //removeRecipeType:"minecraft:crafting_shaped"
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     event.forEachRecipe({type: 'minecraft:crafting_shapeless', input: '#minecraft:planks', output: '#minecraft:buttons'}, recipe =>{
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let ingredients = rJSON.ingredients
         let result = rJSON.result
+        if (woodRemovedResults[result.id]) return
+        woodRemovedResults[result.id] = true
                 
         yTechShapeless(event, {
             outputItems: [[{id:result.id}, 1]],
             inputItems:[ingredients, [{item:"ytech:wooden_bolt"}]],
             category:"building",
+            removeQueue: woodRemoveQueue,
             removeRecipeType:"crafting_shapeless",
             compatOff:true
         })
     })
+    flushRemoveQueue(event, woodRemoveQueue)
+    woodRemovedResults = {}
 
     const types = ["ytech:remaining_shaped_crafting", "ytech:remaining_shapeless_crafting"];
+    let toolFreeSeen = {}
+    let toolFreeRemoveOutputs = []
 
     types.forEach(type => {
         event.forEachRecipe({
@@ -461,6 +533,11 @@ ServerEvents.recipes(event => {
         }, recipe => {
             //console.log(recipe.originalRecipeResult.id);
 
+            let resultId = String(recipe.originalRecipeResult.id)
+            if (toolFreeSeen[resultId]) return
+            toolFreeSeen[resultId] = true
+            toolFreeRemoveOutputs.push(resultId)
+
             const originalJson = JSON.parse(recipe.json);
 
             for (const key in originalJson.key) {
@@ -475,10 +552,10 @@ ServerEvents.recipes(event => {
                     .filter(i => !(i.tag && ["c:files", "c:hammers", "c:saws"].includes(i.tag)));
             }
 
-            event.remove({ output: recipe.originalRecipeResult.id });
             event.custom(originalJson);
         });
     });
+    if (toolFreeRemoveOutputs.length) event.remove({ output: toolFreeRemoveOutputs })
 
     const logsToTagsTypes = ["ytech:remaining_shaped_crafting", "ytech:remaining_shapeless_crafting", "ytech:chopping"]
 
@@ -510,7 +587,7 @@ ServerEvents.recipes(event => {
                     })
             }
 
-            event.remove({ id: recipe.getId(), type: type })
+            recipe.remove()
             event.custom(originalJson)
         })
 
@@ -546,7 +623,7 @@ ServerEvents.recipes(event => {
                 originalJson.ingredient = { tag: originalJson.ingredient.item + "s"}
             }
 
-            event.remove({ id: recipe.getId(), type: type })
+            recipe.remove()
             event.custom(originalJson)
         })
     })

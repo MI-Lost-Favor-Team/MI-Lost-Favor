@@ -35,9 +35,28 @@ function milfShaped(event, args){
             outputItems:[[{item:recipe.result.id}, recipe.result.count]]
         })
     }
-    if(args.removeRecipe){event.remove({output: args.outputItems[0][0].id})}
-    if(args.removeRecipeType){event.remove({output: args.outputItems[0][0].id, type: args.removeRecipeType})}
+    if(args.removeRecipe){queueOrRemove(event, args.removeQueue, {output: args.outputItems[0][0].id})}
+    if(args.removeRecipeType){queueOrRemove(event, args.removeQueue, {output: args.outputItems[0][0].id, type: args.removeRecipeType})}
     event.custom(recipe)
+}
+
+function queueOrRemove(event, queue, filter) {
+    if (queue) queue.push(filter)
+    else event.remove(filter)
+}
+
+function flushRemoveQueue(event, queue) {
+    let groups = {}
+    queue.forEach(filter => {
+        let key = filter.type ? String(filter.type) : ""
+        if (!groups[key]) groups[key] = []
+        groups[key].push(filter.output)
+    })
+    Object.keys(groups).forEach(type => {
+        if (type) event.remove({ type: type, output: groups[type] })
+        else event.remove({ output: groups[type] })
+    })
+    queue.length = 0
 }
 
 function milfShapedCustom(event, args) {

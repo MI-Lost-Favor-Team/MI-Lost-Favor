@@ -234,8 +234,10 @@ ServerEvents.recipes(event => {
         ["advanced_ae:quantum_upgrade_base",1], ["advanced_ae:quantum_infusion_source", 500]
     );
 
+    let removeOutputs = []
     event.forEachRecipe({output:craft_removal_list}, r => {
-        event.remove({output: r.getOriginalRecipeResult()})
+        removeOutputs.push(r.getOriginalRecipeResult())
     })
+    if (removeOutputs.length) event.remove({output: removeOutputs})
 
 })

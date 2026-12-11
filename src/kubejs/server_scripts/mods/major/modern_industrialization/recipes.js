@@ -110,7 +110,7 @@ function miMachineRecipe(event, args){
     }
     if(args.removeRecipeType){
         outputs.forEach((out) => {
-            event.remove({ output: out[0].item, type: args.removeRecipeType })
+            queueOrRemove(event, args.removeQueue, { output: out[0].item, type: args.removeRecipeType })
             miRemovedRecipesMap.computeIfAbsent(out[0].item, _ => { return new $HashSet() }).add(args.removeRecipeType)
             //miRemovedRecipesMap.add(out[0].item)
         })
@@ -1891,7 +1891,13 @@ ServerEvents.recipes(event => {
         removeRecipe:true
     })
 
+    let fineWireSeen = {}
+    let fineWireRemoveOutputs = []
     event.forEachRecipe({ output: /.*fine_wire/, type: "modern_industrialization:wiremill" }, r => {
+        let resultId = String(r.originalRecipeResult.id)
+        if (fineWireSeen[resultId]) return
+        fineWireSeen[resultId] = true
+        fineWireRemoveOutputs.push(resultId)
         let inputItems = JSON.parse(r.originalJson).item_inputs.map(item => [item])
 
         yTechShapeless(event, {
@@ -1907,9 +1913,8 @@ ServerEvents.recipes(event => {
                 [{ item: r.originalRecipeResult.id }, 2]
             ]
         })
-        
-        event.remove({ output: r.originalRecipeResult.id })
     })
+    if (fineWireRemoveOutputs.length) event.remove({ output: fineWireRemoveOutputs })
 
 
     ieBottlingMachineRecipe(event, {
