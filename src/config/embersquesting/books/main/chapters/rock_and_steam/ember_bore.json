@@ -3,6 +3,76 @@
   "description": [
     "<lang key=milf.quest.rock_and_steam.ember_bore.desc>",
     {
+      "steps": [
+        {
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.0>",
+          "ticks": 60
+        },
+        {
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.1>",
+          "ticks": 60,
+          "place": [
+            {
+              "pos": [
+                1,
+                3,
+                1
+              ],
+              "block": "embers:item_extractor"
+            }
+          ]
+        },
+        {
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.2>",
+          "ticks": 50,
+          "place": [
+            {
+              "pos": [
+                2,
+                3,
+                1
+              ],
+              "block": "minecraft:chest[facing=west]"
+            }
+          ]
+        },
+        {
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.3>",
+          "ticks": 80,
+          "place": [
+            {
+              "pos": [
+                1,
+                3,
+                0
+              ],
+              "block": "minecraft:lever[face=wall,facing=north,powered=true]"
+            }
+          ]
+        },
+        {
+          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.4>",
+          "ticks": 100,
+          "place": [
+            {
+              "pos": [
+                0,
+                3,
+                1
+              ],
+              "block": "embers:mechanical_core[facing=up]"
+            },
+            {
+              "pos": [
+                0,
+                4,
+                1
+              ],
+              "block": "minecraft:hopper[facing=down]"
+            }
+          ]
+        }
+      ],
       "layers": [
         [
           "BBB",
@@ -31,89 +101,18 @@
         ]
       ],
       "key": {
-        "B": "minecraft:bedrock",
         "O": "embers:ember_bore[axis=x]",
-        "1": "embers:ember_bore_edge[axis=x,edge=northwest]",
-        "2": "embers:ember_bore_edge[axis=x,edge=north]",
-        "3": "embers:ember_bore_edge[axis=x,edge=northeast]",
         "4": "embers:ember_bore_edge[axis=x,edge=west]",
         "5": "embers:ember_bore_edge[axis=x,edge=east]",
-        "6": "embers:ember_bore_edge[axis=x,edge=southwest]",
         "7": "embers:ember_bore_edge[axis=x,edge=south]",
-        "8": "embers:ember_bore_edge[axis=x,edge=southeast]"
+        "6": "embers:ember_bore_edge[axis=x,edge=southwest]",
+        "3": "embers:ember_bore_edge[axis=x,edge=northeast]",
+        "1": "embers:ember_bore_edge[axis=x,edge=northwest]",
+        "2": "embers:ember_bore_edge[axis=x,edge=north]",
+        "8": "embers:ember_bore_edge[axis=x,edge=southeast]",
+        "B": "minecraft:bedrock"
       },
-      "type": "scene",
-      "loop": true,
-      "steps": [
-        {
-          "ticks": 60,
-          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.0>"
-        },
-        {
-          "ticks": 60,
-          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.1>",
-          "place": [
-            {
-              "pos": [
-                1,
-                3,
-                1
-              ],
-              "block": "embers:item_extractor"
-            }
-          ]
-        },
-        {
-          "ticks": 50,
-          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.2>",
-          "place": [
-            {
-              "pos": [
-                2,
-                3,
-                1
-              ],
-              "block": "minecraft:chest[facing=west]"
-            }
-          ]
-        },
-        {
-          "ticks": 80,
-          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.3>",
-          "place": [
-            {
-              "pos": [
-                1,
-                3,
-                0
-              ],
-              "block": "minecraft:lever[face=wall,facing=north,powered=true]"
-            }
-          ]
-        },
-        {
-          "ticks": 100,
-          "caption": "<lang key=milf.quest.rock_and_steam.ember_bore.scene.4>",
-          "place": [
-            {
-              "pos": [
-                0,
-                3,
-                1
-              ],
-              "block": "embers:mechanical_core[facing=up]"
-            },
-            {
-              "pos": [
-                0,
-                4,
-                1
-              ],
-              "block": "minecraft:hopper[facing=down]"
-            }
-          ]
-        }
-      ]
+      "type": "scene"
     }
   ],
   "icon": "embers:ember_bore",
@@ -127,6 +126,13 @@
   "tasks": [
     {
       "item": "embers:ember_bore",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "#elevatorid:elevators",
+      "bonus": 1,
       "type": "item"
     }
   ],
