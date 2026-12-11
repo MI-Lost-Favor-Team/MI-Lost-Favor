@@ -348,44 +348,6 @@
             ]
         },
         {
-            "pakku_id": "C3qBwjiu2v9xQ6Oi",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "advanced-worldgen-info"
-            },
-            "name": {
-                "curseforge": "Advanced Worldgen Info (AWI)"
-            },
-            "id": {
-                "curseforge": "1661937"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "AdvancedWorldgenInfo-neoforge-1.21.1-1.3.3.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9817/277/AdvancedWorldgenInfo-neoforge-1.21.1-1.3.3.jar",
-                    "id": "9817277",
-                    "parent_id": "1661937",
-                    "hashes": {
-                        "sha1": "de357c681813af39419d0cc2d05905111c3bab4f",
-                        "md5": "4906476df06d96762e4a17976eab20fe"
-                    },
-                    "required_dependencies": [
-                        "1661923"
-                    ],
-                    "size": 504480,
-                    "date_published": "2026-11-25T21:09:44.917Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "ThiRrrgaHwgpo2RY",
             "pakku_links": [
                 "KNVtK90ISb1Sxsum",
