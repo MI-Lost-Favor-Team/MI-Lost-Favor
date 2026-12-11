@@ -15,7 +15,7 @@ ServerEvents.tags('item', event => {
         'minecraft:music_disc_11'
     ])
 
-    event.add("minecraft:campfires" ['minecraft:campfire', 'minecraft:soul_campfire', 'netherexp:ancient_campfire', 'risus:joyflame_campfire', 'dungeonsdelight:living_campfire'])
+    event.add("minecraft:campfires", ['minecraft:campfire', 'minecraft:soul_campfire', 'netherexp:ancient_campfire', 'risus:joyflame_campfire', 'dungeonsdelight:living_campfire'])
 
 
 
