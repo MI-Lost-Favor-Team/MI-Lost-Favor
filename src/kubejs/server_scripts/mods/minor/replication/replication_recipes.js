@@ -1,5 +1,5 @@
-ServerEvents.recipes(event => {
+// ServerEvents.recipes(event => {
     
-    event.remove({mod: "replication"})
+//     event.remove({mod: "replication"})
     
-})
+// })

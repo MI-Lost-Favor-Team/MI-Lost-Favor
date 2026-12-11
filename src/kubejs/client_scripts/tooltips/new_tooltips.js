@@ -92,12 +92,12 @@ ItemEvents.modifyTooltips(event => {
 
 
     //#region WIP items tooltip
-    const wip_tooltip = [
-        /replication:.*/,
-    ]
-    wip_tooltip.forEach(element => {
-        event.add(element, Text.of(textAnimatorString("[Work in progress]", "glitch")).color("#CC4D4D"))
-    });
+    // const wip_tooltip = [
+    //     /replication:.*/,
+    // ]
+    // wip_tooltip.forEach(element => {
+    //     event.add(element, Text.of(textAnimatorString("[Work in progress]", "glitch")).color("#CC4D4D"))
+    // });
     //#region
 
     //#region Malum Esoteric Reaping

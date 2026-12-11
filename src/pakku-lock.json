@@ -617,42 +617,6 @@
             ]
         },
         {
-            "pakku_id": "4vN0bcSx7eq55F6T",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "another-config-manager"
-            },
-            "name": {
-                "curseforge": "Another Config Manager"
-            },
-            "id": {
-                "curseforge": "1719301"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9838/143/another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar",
-                    "id": "9838143",
-                    "parent_id": "1719301",
-                    "hashes": {
-                        "sha1": "1ebb9a9c857e66159046c4d15d2bc0edb612c88d",
-                        "md5": "3527bc603f3bc5e13cfad1c5bbaf8650"
-                    },
-                    "required_dependencies": [],
-                    "size": 217440,
-                    "date_published": "2026-11-26T23:36:23.213Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "kaE55PStuEIWTbZA",
             "type": "MOD",
             "slug": {
@@ -8341,44 +8305,6 @@
             ]
         },
         {
-            "pakku_id": "XqhsR60XSSL7jX8d",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "iskanderts-library"
-            },
-            "name": {
-                "curseforge": "Iskandert's Library"
-            },
-            "id": {
-                "curseforge": "1516512"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "iska_lib-1.14.0.2.0-neoforge-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9693/49/iska_lib-1.14.0.2.0-neoforge-1.21.1.jar",
-                    "id": "9693049",
-                    "parent_id": "1516512",
-                    "hashes": {
-                        "sha1": "f4342fa351da41d7396d914bd79735807e628710",
-                        "md5": "246cdedd17358acd6f6fe92ecd533574"
-                    },
-                    "required_dependencies": [
-                        "1719301"
-                    ],
-                    "size": 564324,
-                    "date_published": "2026-11-18T23:45:06.640Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "CEHunv01C0CZvOWh",
             "type": "MOD",
             "slug": {
@@ -13588,87 +13514,6 @@
                     ],
                     "size": 735913,
                     "date_published": "2026-12-02T04:13:33.097Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "vuUDT1tuwySDXYRp",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "replication"
-            },
-            "name": {
-                "curseforge": "Replication"
-            },
-            "id": {
-                "curseforge": "638351"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "Replication-1.21.1-1.2.8.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9629/335/Replication-1.21.1-1.2.8.jar",
-                    "id": "9629335",
-                    "parent_id": "638351",
-                    "hashes": {
-                        "sha1": "59232e7ac1e970ee59acfcfe293e43d9e4dbbd98",
-                        "md5": "1897b3ab182aca4d020f59da6b0911e1"
-                    },
-                    "required_dependencies": [
-                        "287342"
-                    ],
-                    "size": 842409,
-                    "date_published": "2026-11-15T13:34:30.657Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "zrQYyJbpR6UvrmTY",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "replication-ae2-bridge"
-            },
-            "name": {
-                "curseforge": "Replication AE2 Bridge"
-            },
-            "id": {
-                "curseforge": "1264781"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "rep_ae2_bridge-3.2.0.4.0-neoforge-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10025/726/rep_ae2_bridge-3.2.0.4.0-neoforge-1.21.1.jar",
-                    "id": "10025726",
-                    "parent_id": "1264781",
-                    "hashes": {
-                        "sha1": "b401c2f861e5f15b0c4547659e2106dc954d3139",
-                        "md5": "45446e5cd545361a8e13a8e4abe2c6af"
-                    },
-                    "required_dependencies": [
-                        "1719301",
-                        "287342",
-                        "1173950",
-                        "638351",
-                        "1516512",
-                        "223794"
-                    ],
-                    "size": 613151,
-                    "date_published": "2026-12-04T02:07:45.163Z"
                 }
             ]
         },
