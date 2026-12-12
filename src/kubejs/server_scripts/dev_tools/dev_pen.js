@@ -76,7 +76,11 @@ ItemEvents.firstRightClicked("milf:dev_pen", event => {
                 }
 
                 if (stateTag.contains("Properties")) {
-                    blockEntry.stateProperties = stateTag.getCompound("Properties").getAsString()
+                    let propertiesTag = stateTag.getCompound("Properties")
+                    blockEntry.stateProperties = {}
+                    for (let propertyName of propertiesTag.getAllKeys()) {
+                        blockEntry.stateProperties[propertyName] = propertiesTag.getString(propertyName)
+                    }
                 }
                 
 

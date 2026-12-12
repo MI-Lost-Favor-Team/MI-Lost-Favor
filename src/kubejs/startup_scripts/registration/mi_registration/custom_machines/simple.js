@@ -1,19 +1,50 @@
 registerMIMachine('enigma_machine', {
     itemsIn: true, itemsOut: true, fluidsIn: true, casing: 'treated_wood_casing',
     shape: [
-        ['AaA', 'BaB', 'bFb', 'bcb', 'BaB', 'DdD'],
-        ['aEa', 'aea', 'FeF', 'cec', 'aea', 'ddd'],
-        ['AaA', 'B#B', 'bCb', 'bcb', 'BaB', 'DdD']
+        ['AJf', 'BaB', 'bFb', 'bcb', 'BaB', 'DdD'],
+        ['IEi', 'ieI', 'Heh', 'jeK', 'ieI', 'ddd'],
+        ['Gag', 'B#B', 'bCb', 'bkb', 'BJB', 'DdD']
     ],
     shapeKeys: {
         "A": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"false\",up:\"false\"}"
+            "stateProperties": { down: "false", east: "true", north: "false", south: "true", up: "false", west: "false" }
+        },
+        "G": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "true", north: "true", south: "false", up: "false", west: "false" }
+        },
+        "f": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "false", north: "false", south: "true", up: "false", west: "true" }
+        },
+        "g": {
+            "id": "xkdeco:air_duct",
+            "hatches": null,
+            "stateProperties": { down: "false", east: "false", north: "true", south: "false", up: "false", west: "true" }
         },
         "a": {
             "id": "immersiveengineering:logic_unit",
-            "hatches": null
+            "hatches": null,
+            "stateProperties": { facing: "south" }
+        },
+        "I": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "west" }
+        },
+        "J": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "north" }
+        },
+        "i": {
+            "id": "immersiveengineering:logic_unit",
+            "hatches": null,
+            "stateProperties": { facing: "east" }
         },
         "B": {
             "id": "immersiveengineering:basic_engineering",
@@ -22,22 +53,37 @@ registerMIMachine('enigma_machine', {
         "b": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"true\"}"
+            "stateProperties": { east: "none", north: "none", south: "none", up: "true", west: "none" }
         },
         "C": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"vert_up\"}"
+            "stateProperties": { facing: "north", orientation: "side_down" }
         },
         "c": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"vert_down\"}"
+            "stateProperties": { facing: "north", orientation: "vert_down" }
+        },
+        "K": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "east", orientation: "vert_down" }
+        },
+        "j": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "west", orientation: "vert_down" }
+        },
+        "k": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "south", orientation: "vert_down" }
         },
         "D": {
             "id": "immersiveengineering:slab_sheetmetal_steel",
             "hatches": null,
-            "stateProperties": "{type:\"bottom\"}"
+            "stateProperties": { type: "bottom" }
         },
         "d": {
             "id": "immersiveengineering:sheetmetal_steel",
@@ -54,7 +100,17 @@ registerMIMachine('enigma_machine', {
         "F": {
             "id": "immersiveengineering:steel_wallmount",
             "hatches": null,
-            "stateProperties": "{orientation:\"side_down\"}"
+            "stateProperties": { facing: "north", orientation: "vert_up" }
+        },
+        "H": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "east", orientation: "side_down" }
+        },
+        "h": {
+            "id": "immersiveengineering:steel_wallmount",
+            "hatches": null,
+            "stateProperties": { facing: "west", orientation: "side_down" }
         }
     },
     pBar: { x: 58, y: 33, name: 'enigma_machine' },
@@ -82,27 +138,27 @@ registerMIMachine('radio_transcriber', {
         "B": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"true\"}"
+            "stateProperties": { up: "true" }
         },
         "b": {
             "id": "immersiveengineering:tesla_coil",
             "hatches": null,
-            "stateProperties": "{multiblockslave:\"false\"}"
+            "stateProperties": { multiblockslave: "false" }
         },
         "C": {
             "id": "immersiveengineering:tesla_coil",
             "hatches": null,
-            "stateProperties": "{multiblockslave:\"true\"}"
+            "stateProperties": { multiblockslave: "true" }
         },
         "c": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"true\"}"
+            "stateProperties": { down: "true", up: "true" }
         },
         "D": {
             "id": "xkdeco:hollow_steel_beam",
             "hatches": null,
-            "stateProperties": "{up:\"false\"}"
+            "stateProperties": { up: "false" }
         },
         "d": {
             "id": "modern_industrialization:steel_machine_casing_pipe",
@@ -142,16 +198,16 @@ registerMIMachine('steam_cracker', {
     shapeKeys: {
         "A": "immersiveengineering:steel_scaffolding_grate_top",
         "a": "immersiveengineering:fluid_pipe",
-        "B": "immersiveengineering:slab_steel_scaffolding_grate_top",
+        "B": { id: "immersiveengineering:slab_steel_scaffolding_grate_top", stateProperties: { type: "top" } },
         "b": "immersiveengineering:concrete_tile",
         "C": "immersiveengineering:steel_scaffolding_standard",
         "c": { id: "immersiveengineering:sheetmetal_steel", hatches: ["item_output"] },
         "D": "immersiveengineering:sheetmetal_steel",
-        "d": "xkdeco:hollow_steel_beam",
+        "d": { id: "xkdeco:hollow_steel_beam", stateProperties: { up: "false" } },
         "E": { id: "immersiveengineering:sheetmetal_steel", hatches: ["energy_input"] },
         "e": "immersiveengineering:sheetmetal_aluminum",
         "F": { id: "immersiveengineering:sheetmetal_steel", hatches: ["fluid_output"] },
-        "f": "immersiveengineering:slab_storage_steel",
+        "f": { id: "immersiveengineering:slab_storage_steel", stateProperties: { type: "bottom" } },
         "G": { id: "immersiveengineering:sheetmetal_steel", hatches: ["fluid_input"] },
         "g": "immersiveengineering:radiator",
         "H": "immersiveengineering:light_engineering",
@@ -192,7 +248,7 @@ registerMIMachine('chemical_plant', {
         "B": {
             "id": "immersiveengineering:slab_steel_scaffolding_grate_top",
             "hatches": null,
-            "stateProperties": "{type:\"top\"}"
+            "stateProperties": { type: "top" }
         },
         "b": {
             "id": "immersiveengineering:heavy_engineering",
@@ -205,7 +261,7 @@ registerMIMachine('chemical_plant', {
         "c": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"true\"}"
+            "stateProperties": { down: "true", up: "true" }
         },
         "D": {
             "id": "modern_industrialization:reinforced_steel_machine_casing",
@@ -218,17 +274,17 @@ registerMIMachine('chemical_plant', {
         "E": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"true\",up:\"false\"}"
+            "stateProperties": { down: "true", up: "false" }
         },
         "e": {
             "id": "immersiveengineering:slab_sheetmetal_aluminum",
             "hatches": null,
-            "stateProperties": "{type:\"bottom\"}"
+            "stateProperties": { type: "bottom" }
         },
         "F": {
             "id": "immersiveengineering:slab_sheetmetal_aluminum",
             "hatches": null,
-            "stateProperties": "{type:\"double\"}"
+            "stateProperties": { type: "double" }
         },
         "f": {
             "id": "modern_industrialization:reinforced_steel_machine_casing",
@@ -253,7 +309,7 @@ registerMIMachine('chemical_plant', {
         "I": {
             "id": "xkdeco:air_duct",
             "hatches": null,
-            "stateProperties": "{down:\"false\",up:\"false\"}"
+            "stateProperties": { down: "false", up: "false" }
         },
         "J": {
             "id": "modern_industrialization:invar_machine_casing_pipe",
@@ -329,11 +385,11 @@ registerMIMachine('source_alembic', {
         ['  AAAAAAAAA  ', '    aaaaa    ', '  AAAAAAAAA  ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '   BBBBBBB   ', ' AAAAAAAAAAA ', '             ', '             ', '             ', '     bbb     ', '     bbb     ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '  BBBBBBBBB  ', ' AAAAAAAAAAA ', '             ', '     bbb     ', '    bbbbb    ', '   bbCCCbb   ', '   bbCCCbb   ', '   bb   bb   ', '    bbbbb    ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     ccc     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    cbbbc    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '   b  C  b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '  ccAbbbAcc  ', '  DbbCCCbbD  ', ' cAbCCCCCbAc ', ' DbCCCCCCCbD ', ' DbCCCCCCCbD ', ' DbCCCCCC bD ', ' cAb CCC bAc ', '  Dbb C bbD  ', '  ccAbCbAcc  ', '    Db bD    ', '    DAdAD    ', '     b b     ', '     b b     ', '     b b     ', '     A A     ', '     A A     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    cbbbc    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '  b CCCCC b  ', '   b  CC b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
-        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     ccc     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     EEE     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    EbbbE    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '   b  C  b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '  EEAbbbAEE  ', '  DbbCCCbbD  ', ' EAbCCCCCbAE ', ' DbCCCCCCCbD ', ' DbCCCCCCCbD ', ' DbCCCCCC bD ', ' cAb CCC bAc ', '  Dbb C bbD  ', '  ccAbCbAcc  ', '    Db bD    ', '    DAdAD    ', '     b b     ', '     b b     ', '     b b     ', '     A A     ', '     A A     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '    EbbbE    ', '   bbCCCbb   ', '   bCCCCCb   ', '  bCCCCCCCb  ', '  bCCCCCC b  ', '  b CCCCC b  ', '   b  CC b   ', '   bb   bb   ', '     bbb     ', '     bbb     ', '     AAA     ', '     bbb     ', '     bbb     ', '     bbb     ', '     bAb     ', '     DAD     '],
+        ['AAAAAAAAAAAAA', ' aBBBBBBBBBa ', 'AAAAAAAAAAAAA', '     EEE     ', '    bbbbb    ', '   bCCCCCb   ', '   bCCCCCb   ', '   bCCCCCb   ', '   b CCC b   ', '   b     b   ', '    bbbbb    ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '  BBBBBBBBB  ', ' AAAAAAAAAAA ', '             ', '     bbb     ', '    bbbbb    ', '   bbCCCbb   ', '   bbCCCbb   ', '   bb   bb   ', '    bbbbb    ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         [' AAAAAAAAAAA ', '   BBBBBBB   ', ' AAAAAAAAAAA ', '             ', '             ', '             ', '     bbb     ', '     bbb     ', '     bbb     ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
         ['  AAAAAAAAA  ', '    aaBaa    ', '  AAAAAAAAA  ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             '],
@@ -345,8 +401,9 @@ registerMIMachine('source_alembic', {
         "B": {id: "ars_nouveau:sourcestone", tag: "ars_nouveau:sourcestones"},
         "b": {id: "spectrum:amethyst_glass", tag: "spectrum:gemstone_glass"},
         "C": {id: "spectrum:amethyst_powder_block", tag: "spectrum:gemstone_powder_blocks"},
-        "c": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs"},
-        "D": "ars_additions:sourcestone_wall",
+        "c": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs", stateProperties: { type: "bottom" }},
+        "E": {id: "ars_nouveau:sourcestone_large_bricks_slab", tag: "ars_nouveau:purple_brick_slabs", stateProperties: { type: "top" }},
+        "D": {id: "ars_additions:sourcestone_wall", stateProperties: { up: "true" }},
         "d": {id: "minecraft:campfire", tag:  "minecraft:campfires"},
     },
     pBar: { x: 58, y: 33, name: 'arrow' },
