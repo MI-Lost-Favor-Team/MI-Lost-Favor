@@ -369,7 +369,7 @@ const samplesData = [
     {
         sampleLang: { "en_us": `Bauxite ${en_usOreSample}`, "ru_ru": `Бокситовый ${ru_ruOreSample}` },
         bedrockSampleLang: { "en_us": `${en_usBedrock} Bauxite ${en_usOreSample}` },
-        itemName: "bauxite", directory: "modern_industrialization", bedrockTexture: "modern_industrialization:block/bauxite_block",
+        itemName: "bauxite", depositName: "aluminum", directory: "modern_industrialization", bedrockTexture: "modern_industrialization:block/bauxite_block",
         oreData: {
             deepslate: "modern_industrialization:deepslate_bauxite_ore",
             normal: "modern_industrialization:bauxite_ore",
@@ -409,7 +409,7 @@ const samplesData = [
     { 
         sampleLang: { "en_us": `Ancient Debris Sample`, "ru_ru": `${ru_ruOreSample} Древних Осколков` }, 
         bedrockSampleLang: { "en_us": `${en_usBedrock} Ancient Debris Sample`},
-        itemName: "ancient_debris", directory: "minecraft", uniqueBase: "minecraft:block/netherrack", 
+        itemName: "ancient_debris", depositName: "nether_gold", directory: "minecraft", uniqueBase: "minecraft:block/netherrack", 
         uniqueOre: "minecraft:block/ancient_debris_top", bedrockTexture: "minecraft:block/ancient_debris_top",
         oreData: {
             normal: "minecraft:ancient_debris",
