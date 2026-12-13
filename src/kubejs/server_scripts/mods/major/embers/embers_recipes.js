@@ -174,7 +174,11 @@ ServerEvents.recipes(event => {
         },
         "modern_industrialization:dawnstone_dust": {
             fluid: "embers:molten_dawnstone",
+        },
+        "modern_industrialization:silver_dust": {
+            fluid: "embers:molten_silver",
         }
+
 
     },([dust, data]) => {
 
