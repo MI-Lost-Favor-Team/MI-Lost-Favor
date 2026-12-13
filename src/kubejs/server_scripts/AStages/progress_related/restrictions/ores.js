@@ -38,7 +38,8 @@ Object.entries({
             "minecraft:raw_iron": "farmersdelight:rope"
         },
         replace: [{
-            "minecraft:raw_iron_block": "chipped:smooth_raw_iron_block_column"
+            "minecraft:raw_iron_block": "chipped:smooth_raw_iron_block_column",
+            "projectvibrantjourneys:ferrous_gravel": "minecraft:gravel"
         }],
         withDeepslate: true
     },
@@ -87,7 +88,9 @@ Object.entries({
     "gold_ore": {
         oreId: "minecraft:gold_ore",
         replace: [{
-            "minecraft:raw_gold_block": "architects_palette:chiseled_gold_ore_bricks"
+            "minecraft:raw_gold_block": "architects_palette:chiseled_gold_ore_bricks",
+            "projectvibrantjourneys:gilded_gravel": "minecraft:gravel",
+            "projectvibrantjourneys:gilded_red_sand": "minecraft:red_sand"
         }],
         hide: ["minecraft:raw_gold"],
         lootReplace: {
