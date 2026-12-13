@@ -1,0 +1,28 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.fish_of_the_day_calendar.desc>"
+  ],
+  "icon": "starcatcher:fish_of_the_day_calendar",
+  "x": 21.05,
+  "y": 30.35,
+  "deps": {
+    "all": [
+      "magic_step_i/selling_bin"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:fish_of_the_day_calendar",
+      "type": "item"
+    },
+    {
+      "block": "starcatcher:fish_of_the_day_calendar",
+      "type": "observe",
+      "icon": "starcatcher:fish_of_the_day_calendar"
+    }
+  ],
+  "complete": "any",
+  "optional": true,
+  "shape": "circle"
+}

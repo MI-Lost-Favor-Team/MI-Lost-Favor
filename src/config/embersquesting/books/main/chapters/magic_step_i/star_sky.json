@@ -1,0 +1,22 @@
+{
+  "title": "<lang key=milf.quest.magic_step_i.star_sky.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.star_sky.desc>"
+  ],
+  "icon": "minecraft:spyglass",
+  "x": 19.7,
+  "y": 29.4,
+  "deps": {
+    "all": [
+      "magic_step_i/fish_of_the_day_calendar"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:spyglass",
+      "type": "item"
+    }
+  ],
+  "optional": true,
+  "shape": "circle"
+}
