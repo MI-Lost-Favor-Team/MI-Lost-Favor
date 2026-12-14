@@ -29,15 +29,15 @@
     {
       "type": "goblintraders:basic",
       "experience": 50,
-      "max_trades": 30,
+      "max_trades": 15,
       "offer_item": {
         "count": 1,
         "id": "clavis:lock_pick"
       },
       "payment_item": {
         "count": {
-          "max": 4,
-          "min": 1
+          "max": 8,
+          "min": 3
         },
         "id": "devices:silver_coin"
       }

@@ -22,9 +22,9 @@ MoreJS.wandererTrades(event => {
     event.addTrade(
         1,
         [TradeItem.of("devices:gold_coin", 5, 22)],
-        TradeItem.of("clavis:lock_pick", 4, 12)
+        TradeItem.of("clavis:lock_pick", 2, 6)
     ).transform((offer) => {
-        offer.maxUses = 20
+        offer.maxUses = 10
     })
 
     Ingredient.of("#milf:artifacts").itemIds.forEach(relicId => {

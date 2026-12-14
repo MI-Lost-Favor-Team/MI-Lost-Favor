@@ -15,8 +15,8 @@
   "rewards": [
     {
       "item": "clavis:lock_pick",
-      "count": 8,
-      "bonus": 12,
+      "count": 4,
+      "bonus": 6,
       "type": "item"
     }
   ],

@@ -46,7 +46,7 @@ startingQuality: # 0.0 - 10.0
 # Determines whether losing the minigame unlocks the lock.
 unlocksAfterLosing: false
 # Clamps the difficulty to this value.
-upperDifficultyClamp: 1.5
+upperDifficultyClamp: 3.0
 # A collection of valuable items and tags and its values. If an item isn't in the list and doesn't have any of these tags, it will use the base item value above. Item IDs are prioritized over tags.
 valuableItems:
     minecraft:saddle: 1.25
@@ -104,12 +104,12 @@ valuableItems:
     minecraft:sponge: 3.0
     minecraft:wet_sponge: 3.0
     minecraft:turtle_scute: 3.0
-    milf:rune_of_piercing: 6.0
-    milf:rune_of_armor: 6.0
-    milf:rune_of_bloodshed: 6.0
-    milf:rune_of_diversity: 6.0
-    milf:rune_of_fishing: 6.0
-    milf:rune_of_mining: 6.0
+    milf:rune_of_piercing: 0.5
+    milf:rune_of_armor: 0.5
+    milf:rune_of_bloodshed: 0.5
+    milf:rune_of_diversity: 0.5
+    milf:rune_of_fishing: 0.5
+    milf:rune_of_mining: 0.5
     milf:amber_visage: 4.0
     milf:divine_orb: 15.0
     milf:orb_of_chance: 10.0
@@ -160,3 +160,47 @@ valuableItems:
     thaumaturge:girdle_fancy: 6.0
     neovitae:upgrade_tome: 12.0
     '#endrem:eyes': 12.0
+    enigmaticlegacyplus:angel_blessing: 12.0
+    enigmaticlegacyplus:blazing_core: 12.0
+    enigmaticlegacyplus:eye_of_nebula: 12.0
+    enigmaticlegacyplus:forgotten_ice: 12.0
+    enigmaticlegacyplus:golem_heart: 12.0
+    enigmaticlegacyplus:lost_engine: 12.0
+    enigmaticlegacyplus:ocean_stone: 12.0
+    enigmaticlegacyplus:revival_leaf: 12.0
+    enigmaticlegacyplus:void_pearl: 12.0
+    enigmaticlegacyplus:darkest_scroll: 40.0
+    enigmaticlegacyplus:hell_blade_charm: 30.0
+    enigmaticlegacyplus:the_necklace: 60.0
+    enigmaticlegacyplus:enigmatic_eye: 30.0
+    enigmaticlegacyplus:spellcore: 8.0
+    enigmaticlegacyplus:spellstone_debris: 3.0
+    enigmaticlegacyplus:earth_heart: 6.0
+    enigmaticlegacyplus:earth_heart_fragment: 1.0
+    enigmaticlegacyplus:iron_ring: 2.0
+    enigmaticlegacyplus:golden_ring: 6.0
+    enigmaticlegacyplus:forger_gem: 6.0
+    enigmaticlegacyplus:void_tome: 6.0
+    enigmaticlegacyplus:unholy_grail: 6.0
+    enigmaticlegacyplus:antique_bag: 8.0
+    enigmaticlegacyplus:void_stone: 8.0
+    enigmaticlegacyplus:forbidden_fruit: 8.0
+    enigmaticlegacyplus:astral_fruit: 8.0
+    enigmaticlegacyplus:ichor_bottle: 4.0
+    enigmaticlegacyplus:ichor_curse_bottle: 6.0
+    enigmaticlegacyplus:mending_mixture: 4.0
+    enigmaticlegacyplus:etherium_ingot: 8.0
+    enigmaticlegacyplus:etherium_nugget: 1.0
+    enigmaticlegacyplus:astral_dust: 2.0
+    enigmaticlegacyplus:ender_rod: 3.0
+    enigmaticlegacyplus:infernal_cinder: 2.0
+    enigmaticlegacyplus:ichor_droplet: 2.0
+    enigmaticlegacyplus:lore_inscriber: 2.0
+    enigmaticlegacyplus:lore_fragment: 2.0
+    simplybows:upgrades/enchanted_bow_string: 6.0
+    simplybows:upgrades/reinforced_bow_frame: 6.0
+    simplybows:upgrades/rune_etching_pain: 8.0
+    simplybows:upgrades/rune_etching_grace: 8.0
+    simplybows:upgrades/rune_etching_bounty: 8.0
+    simplybows:upgrades/rune_etching_chaos: 8.0
+    simplyswords:runic_tablet: 6.0
