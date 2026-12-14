@@ -59,6 +59,7 @@ const lootRestrictions = [
         stage: 'enigmaticlegacyplus_everywhere',
         everywhere: true,
         mods: 'enigmaticlegacyplus',
+        ignoredItems: ['enigmaticlegacyplus:enigmatic_eye', 'enigmaticlegacyplus:the_necklace', 'enigmaticlegacyplus:hell_blade_charm', 'enigmaticlegacyplus:enchanted_ichor_bottle', 'enigmaticlegacyplus:void_tome', 'enigmaticlegacyplus:enchanted_astral_fruit'],
     },
     {
         stage: 'relics_everywhere',
