@@ -1,0 +1,26 @@
+{
+  "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.ritual_lunar_phase.desc>"
+  ],
+  "icon": "ars_hex:ritual_lunar_phase",
+  "x": 78.53125,
+  "y": 19.75,
+  "deps": {
+    "all": [
+      "magic_step_i/q351c8bb52e7cd0e8"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ars_hex:ritual_lunar_phase",
+      "type": "item"
+    },
+    {
+      "item": "ars_hex:moon_dial",
+      "type": "item"
+    }
+  ],
+  "shape": "heart",
+  "size": 1.73
+}

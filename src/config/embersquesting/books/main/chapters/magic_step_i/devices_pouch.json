@@ -34,5 +34,7 @@
       "auto": "claim"
     }
   ],
-  "shape": "circle"
+  "effect": "shader(embersquesting:ender, U_Color=#bb6e3c2c)",
+  "shape": "circle",
+  "size": 1.25
 }

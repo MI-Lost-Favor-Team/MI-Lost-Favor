@@ -17,5 +17,7 @@
       "title": "Any Magnum Torch"
     }
   ],
-  "shape": "circle"
+  "effect": "shader(embersquesting:ender, U_Color=#c58a1a)",
+  "shape": "circle",
+  "size": 1.25
 }

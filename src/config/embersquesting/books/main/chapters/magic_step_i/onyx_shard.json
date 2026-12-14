@@ -7,8 +7,9 @@
   "x": 81.83,
   "y": 21.54,
   "deps": {
-    "all": [
-      "magic_step_i/q351c8bb52e7cd0e8"
+    "any": [
+      "magic_step_i/q351c8bb52e7cd0e8",
+      "magic_step_i/ritual_lunar_phase"
     ]
   },
   "tasks": [

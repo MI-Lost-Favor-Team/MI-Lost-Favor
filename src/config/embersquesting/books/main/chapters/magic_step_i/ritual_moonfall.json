@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "ars_nouveau:ritual_moonfall",
-  "x": 36.58,
-  "y": 15.85,
+  "x": 38,
+  "y": 16,
   "deps": {
     "all": [
       "magic_step_i/ritual_brazier"

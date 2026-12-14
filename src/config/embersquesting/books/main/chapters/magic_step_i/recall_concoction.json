@@ -25,5 +25,7 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "effect": "shader(embersquesting:ender)",
+  "shape": "circle",
+  "size": 1.25
 }

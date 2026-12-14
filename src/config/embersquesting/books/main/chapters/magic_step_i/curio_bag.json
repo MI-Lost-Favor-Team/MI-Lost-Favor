@@ -20,8 +20,8 @@
   "rewards": [
     {
       "title": "Trinket bundle slot",
-      "icon": "curios:textures/slot/empty_curio_slot.png",
       "id": "milf:trinket/bundle_curio_bag",
+      "icon": "curios:textures/slot/empty_curio_slot.png",
       "type": "custom"
     },
     {
@@ -30,5 +30,7 @@
       "type": "custom"
     }
   ],
-  "shape": "circle"
+  "effect": "shader(embersquesting:ender, U_Color=#bd81d5)",
+  "shape": "circle",
+  "size": 1.25
 }

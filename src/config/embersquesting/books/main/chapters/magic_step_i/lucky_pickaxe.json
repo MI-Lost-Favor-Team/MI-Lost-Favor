@@ -19,5 +19,6 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "circle",
+  "size": 1.25
 }

@@ -10,8 +10,8 @@
     "<lang key=milf.quest.magic_step_i.circle_magic.desc>"
   ],
   "icon": "enchanted:circle_talisman",
-  "x": 53.89,
-  "y": 34.27,
+  "x": 56,
+  "y": 32.5,
   "deps": {
     "all": [
       "magic_step_i/altar"
@@ -23,5 +23,7 @@
       "title": "Checkmark"
     }
   ],
-  "shape": "circle"
+  "effect": "shader(embersquesting:spell_circle, U_Color=#a6ffa7, U_Color2=#4d57ff)",
+  "shape": "circle",
+  "size": 1.5
 }

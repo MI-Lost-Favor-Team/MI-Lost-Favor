@@ -18,6 +18,7 @@
       "title": "Any Brooms"
     }
   ],
+  "effect": "shader(embersquesting:leaves)",
   "shape": "star",
-  "size": 1.25
+  "size": 1.75
 }

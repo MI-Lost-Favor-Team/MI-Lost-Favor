@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.fume_filter.desc>"
   ],
   "icon": "enchanted:fume_filter",
-  "x": 57.3,
-  "y": 31.73,
+  "x": 51,
+  "y": 25.5,
   "deps": {
     "all": [
       "magic_step_i/fume_funnel"
