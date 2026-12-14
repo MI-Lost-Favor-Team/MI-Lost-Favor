@@ -1002,6 +1002,25 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
+            "ASM",
+            "ACR",
+            "BWB",
+        ],
+        key: {
+            "W": { "item": "immersiveengineering:workbench" },
+            "C": { "item": "immersiveengineering:component_electronic_adv" },
+            "S": { "item": "immersiveengineering:blueprint_shelf" },
+            "A": { "item": "modern_industrialization:aluminum_large_plate" },
+            "M": { "item": "milf:basic_motor" },
+            "R": { "item": "modern_industrialization:steel_gear" },
+            "B": { "item": "immersiveengineering:component_steel" },
+
+        },
+        outputItems: [[{ id: "milf:improved_workbench" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
             "RPH",
             "LFP",
             "PLR",

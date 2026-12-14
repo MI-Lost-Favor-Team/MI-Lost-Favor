@@ -1706,21 +1706,21 @@ ServerEvents.recipes(event => {
     event.remove({ id: "embers:alchemy/dynamic_crystal_seed" })
 
     const basicDynamicSeeds = [
-        { metal: "annealed_copper", parts: ["plate", "wire"], aspects: { copper: 4, dawnstone: 2 } },
-        { metal: "antimony", parts: [], aspects: { lead: 3, silver: 3 } },
-        { metal: "battery_alloy", parts: ["plate", "curved_plate"], aspects: { lead: 4, silver: 2 } },
-        { metal: "beryllium", parts: ["plate"], aspects: { silver: 4, iron: 2 } },
+        //{ metal: "annealed_copper", parts: ["plate", "wire"], aspects: { copper: 4, dawnstone: 2 } },
+        //{ metal: "antimony", parts: [], aspects: { lead: 3, silver: 3 } },
+        //{ metal: "battery_alloy", parts: ["plate", "curved_plate"], aspects: { lead: 4, silver: 2 } },
+        //{ metal: "beryllium", parts: ["plate"], aspects: { silver: 4, iron: 2 } },
         { metal: "brass", parts: ["plate"], aspects: { copper: 3, dawnstone: 3 } },
-        { metal: "bronze", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, silver: 3 } },
-        { metal: "chromium", parts: ["plate"], aspects: { iron: 3, silver: 3 } },
-        { metal: "constantan", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, iron: 3 } },
-        { metal: "cupronickel", parts: ["plate", "wire"], aspects: { copper: 4, iron: 2 } },
-        { metal: "electrum", parts: ["plate", "wire"], aspects: { silver: 4, dawnstone: 2 } },
-        { metal: "invar", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, silver: 1 } },
-        { metal: "kanthal", parts: ["plate", "wire"], aspects: { iron: 3, dawnstone: 3 } },
-        { metal: "silicon", parts: ["plate"], aspects: { silver: 2, copper: 2, dawnstone: 2 } },
-        { metal: "stainless_steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 4, silver: 2 } },
-        { metal: "steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, lead: 1 } },
+        //{ metal: "bronze", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, silver: 3 } },
+        //{ metal: "chromium", parts: ["plate"], aspects: { iron: 3, silver: 3 } },
+        //{ metal: "constantan", parts: ["plate", "rod", "bolt"], aspects: { copper: 3, iron: 3 } },
+        //{ metal: "cupronickel", parts: ["plate", "wire"], aspects: { copper: 4, iron: 2 } },
+        //{ metal: "electrum", parts: ["plate", "wire"], aspects: { silver: 4, dawnstone: 2 } },
+        //{ metal: "invar", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, silver: 1 } },
+        //{ metal: "kanthal", parts: ["plate", "wire"], aspects: { iron: 3, dawnstone: 3 } },
+        //{ metal: "silicon", parts: ["plate"], aspects: { silver: 2, copper: 2, dawnstone: 2 } },
+        //{ metal: "stainless_steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 4, silver: 2 } },
+        //{ metal: "steel", parts: ["plate", "rod", "bolt"], aspects: { iron: 5, lead: 1 } },
     ]
 
     const partTags = { plate: "plates", rod: "rods", bolt: "bolts", gear: "gears" }

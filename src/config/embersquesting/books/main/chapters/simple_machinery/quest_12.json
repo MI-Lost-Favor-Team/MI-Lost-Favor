@@ -1,13 +1,15 @@
 {
   "title": "",
-  "x": 16.5,
-  "y": 0.5,
+  "x": 19,
+  "y": 3,
   "deps": {
     "all": [
-      "simple_machinery/component_electronic_adv",
-      "petrochemical_party/aluminum_ingot"
+      "simple_machinery/component_electronic_adv"
     ]
   },
+  "aliases": [
+    "petrochemical_party/quest_12"
+  ],
   "tasks": [
     {
       "item": "sophisticatedbackpacks:gold_backpack",

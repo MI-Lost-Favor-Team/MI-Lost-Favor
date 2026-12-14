@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "x": 16.5,
+  "y": 0.5,
+  "deps": {
+    "all": [
+      "petrochemical_party/aluminum_ingot",
+      "simple_machinery/component_electronic_adv"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "milf:improved_workbench",
+      "type": "item"
+    }
+  ],
+  "shape": "heart",
+  "size": 2.0
+}
