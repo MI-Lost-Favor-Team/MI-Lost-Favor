@@ -1,5 +1,6 @@
 ServerEvents.tags('item', event => {
     event.add("c:experience", "minecraft:experience_bottle")
+    event.add("c:music_discs", [/^[a-z0-9_]+:music_disc_/, "#minecraft:music_discs"])
     event.add("minecraft:vanilla_music_discs", [
         'minecraft:music_disc_13',
         'minecraft:music_disc_cat',

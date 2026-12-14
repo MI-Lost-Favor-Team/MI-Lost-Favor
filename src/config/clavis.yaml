@@ -12,15 +12,15 @@ itemValueRange:
     min: 0.0
 # Multiplies the difficulty for the loot table by the value provided below (before clamping).
 lootTableMultiplier:
-    apotheosis:chests/tome_tower: 8.0
-    minecraft:chests/simple_dungeon: 5.0
-    minecraft:chests/abandoned_mineshaft: 5.0
-    minecraft:chests/desert_pyramid: 5.0
-    minecraft:chests/buried_treasure: 5.0
-    minecraft:chests/jungle_temple: 3.0
-    apotheosis:chests/spawner_brutal: 5.0
-    apotheosis:chests/spawner_swarm: 2.0
-    apotheosis:chests/spawner_valuable: 8.0
+    apotheosis:chests/tome_tower: 4.0
+    minecraft:chests/simple_dungeon: 3.0
+    minecraft:chests/abandoned_mineshaft: 2.5
+    minecraft:chests/desert_pyramid: 3.0
+    minecraft:chests/buried_treasure: 3.0
+    minecraft:chests/jungle_temple: 2.0
+    apotheosis:chests/spawner_brutal: 3.0
+    apotheosis:chests/spawner_swarm: 1.5
+    apotheosis:chests/spawner_valuable: 4.0
 # Minigame type by dimension.
 minigameType:
     minecraft:overworld: clavis:gear
@@ -28,7 +28,7 @@ minigameType:
 # Additional value multipliers. Added on top of item value
 modifiers:
     # Added to the total multiplier if the item is equippable in curios or trinkets.
-    isCuriosOrTrinkets: 32.0
+    isCuriosOrTrinkets: 2.0
     # Added to the total multiplier if the item's max stack size is less than 16.
     lowStackSize: 1.25
     # Added to the total multiplier per an enchantment level.
@@ -51,8 +51,14 @@ upperDifficultyClamp: 1.5
 valuableItems:
     minecraft:saddle: 1.25
     minecraft:name_tag: 1.0
-    devices:silver_coin: 2
-    devices:gold_coin: 10
+    devices:bronze_coin: 0.1
+    devices:silver_coin: 1.0
+    devices:gold_coin: 8.0
+    devices:orichalcum_coin: 72.0
+    devices:mithril_coin: 224.0
+    devices:platinum_coin: 224.0
+    minecraft:enchanted_book: 8.0
+    minecraft:enchanted_golden_apple: 8.0
     '#c:ingots': 5.0
     '#c:gems': 8.0
     '#c:storage_blocks': 16.0
@@ -62,7 +68,6 @@ valuableItems:
     '#c:alloys': 6.0
     '#c:circuits': 8.0
     '#c:dusts': 1.0
-    '#c:foods/golden': 16.0
     '#c:tools': 2.0
     '#c:armors': 2.0
     '#c:music_discs': 8.0
@@ -70,3 +75,88 @@ valuableItems:
     '#c:experience': 6.0
     '#simplybows:uniques': 20.0
     '#simplyswords:uniques': 20.0
+    '#milf:artifacts': 6.0
+    minecraft:nether_star: 20.0
+    minecraft:netherite_ingot: 20.0
+    minecraft:netherite_scrap: 5.0
+    minecraft:elytra: 12.0
+    minecraft:heavy_core: 8.0
+    minecraft:heart_of_the_sea: 15.0
+    minecraft:totem_of_undying: 12.0
+    minecraft:netherite_upgrade_smithing_template: 15.0
+    '#minecraft:trim_templates': 6.0
+    minecraft:ominous_trial_key: 8.0
+    minecraft:trial_key: 3.0
+    minecraft:wither_skeleton_skull: 8.0
+    minecraft:skeleton_skull: 2.0
+    minecraft:diamond_horse_armor: 8.0
+    minecraft:golden_horse_armor: 4.0
+    minecraft:iron_horse_armor: 3.0
+    minecraft:budding_amethyst: 8.0
+    minecraft:lodestone: 6.0
+    minecraft:shulker_shell: 6.0
+    minecraft:echo_shard: 5.0
+    minecraft:ender_pearl: 2.0
+    minecraft:ghast_tear: 3.0
+    minecraft:nautilus_shell: 3.0
+    minecraft:end_crystal: 4.0
+    minecraft:dragon_breath: 3.0
+    minecraft:sponge: 3.0
+    minecraft:wet_sponge: 3.0
+    minecraft:turtle_scute: 3.0
+    milf:rune_of_piercing: 6.0
+    milf:rune_of_armor: 6.0
+    milf:rune_of_bloodshed: 6.0
+    milf:rune_of_diversity: 6.0
+    milf:rune_of_fishing: 6.0
+    milf:rune_of_mining: 6.0
+    milf:amber_visage: 4.0
+    milf:divine_orb: 15.0
+    milf:orb_of_chance: 10.0
+    milf:orb_of_regret: 10.0
+    milf:orb_of_annulment: 6.0
+    milf:orb_of_corruption: 6.0
+    milf:regal_orb: 5.0
+    milf:orb_of_the_forest: 5.0
+    milf:orb_of_alchemy: 4.0
+    milf:transmutation_orb: 2.0
+    milf:recall_concoction: 3.0
+    milf:grecall_concoction_t1: 4.0
+    enchanted:creeper_heart: 6.0
+    cataclysm:black_steel_ingot: 6.0
+    cataclysm:ancient_metal_ingot: 6.0
+    cataclysm:lacrima: 8.0
+    cataclysm:sturdy_boots: 8.0
+    cataclysm:ring_of_grudged: 8.0
+    cataclysm:berserker_soul_amulet: 8.0
+    cataclysm:unbreakable_skull: 8.0
+    cataclysm:vitality_ankh: 8.0
+    legendary_monsters:enderitium_gem: 8.0
+    legendary_monsters:enderitium_upgrade_smithing_template: 15.0
+    spectrum:moonstone_core: 12.0
+    spectrum:aether_vestiges: 10.0
+    spectrum:budding_citrine: 8.0
+    spectrum:budding_topaz: 8.0
+    spectrum:upgrade_yield2: 16.0
+    spectrum:upgrade_speed3: 16.0
+    spectrum:upgrade_efficiency2: 16.0
+    spectrum:stratine_gem: 6.0
+    spectrum:paltaeria_gem: 6.0
+    spectrum:gilded_book: 12.0
+    thaumaturge:loot_bag_common: 4.0
+    thaumaturge:loot_bag_uncommon: 8.0
+    thaumaturge:loot_bag_rare: 15.0
+    thaumaturge:curio_knowledge: 12.0
+    thaumaturge:curio_ancient: 8.0
+    thaumaturge:curio_preserved: 8.0
+    thaumaturge:curio_arcane: 8.0
+    thaumaturge:ring_mundane: 6.0
+    thaumaturge:ring_apprentice: 12.0
+    thaumaturge:ring_fancy: 6.0
+    thaumaturge:amulet_mundane: 6.0
+    thaumaturge:amulet_fancy: 6.0
+    thaumaturge:amulet_vis: 6.0
+    thaumaturge:girdle_mundane: 6.0
+    thaumaturge:girdle_fancy: 6.0
+    neovitae:upgrade_tome: 12.0
+    '#endrem:eyes': 12.0
