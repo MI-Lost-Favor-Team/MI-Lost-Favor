@@ -1,7 +1,16 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.magic_step_iii.upgrade_tome.desc>"
+    "<lang key=milf.quest.magic_step_iii.upgrade_tome.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_iii.upgrade_tome.sources.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_iii.upgrade_tome.sources>"
+      ],
+      "open": false
+    },
+    "<lang key=milf.quest.magic_step_iii.upgrade_tome.usage>"
   ],
   "icon": "neovitae:upgrade_tome",
   "x": 34,

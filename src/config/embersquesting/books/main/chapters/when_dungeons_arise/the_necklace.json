@@ -1,7 +1,16 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.when_dungeons_arise.the_necklace.desc>"
+    "<lang key=milf.quest.when_dungeons_arise.the_necklace.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.when_dungeons_arise.the_necklace.abilities.title>",
+      "lines": [
+        "<lang key=milf.quest.when_dungeons_arise.the_necklace.abilities>"
+      ],
+      "open": false
+    },
+    "<lang key=milf.quest.when_dungeons_arise.the_necklace.rebirth>"
   ],
   "icon": "enigmaticlegacyplus:the_necklace",
   "x": 39.5,

@@ -28,7 +28,15 @@
       },
       "type": "scene"
     },
-    "<lang key=milf.quest.magic_step_iii.sanguine_crafter.desc2>"
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_iii.sanguine_crafter.desc2.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_iii.sanguine_crafter.desc2>"
+      ],
+      "open": false
+    },
+    "<lang key=milf.quest.magic_step_iii.sanguine_crafter.chunks>"
   ],
   "icon": "neovitae:sanguine_crafter",
   "x": 45,

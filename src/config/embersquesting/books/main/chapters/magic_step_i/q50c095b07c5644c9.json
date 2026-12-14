@@ -6,12 +6,15 @@
       "style": "page",
       "type": "divider"
     },
-    "<lang key=milf.quest.magic_step_i.q50c095b07c5644c9.desc.1>",
+    "<lang key=milf.quest.magic_step_i.q50c095b07c5644c9.desc.2>",
     {
-      "style": "page",
-      "type": "divider"
-    },
-    "<lang key=milf.quest.magic_step_i.q50c095b07c5644c9.desc.2>"
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.q50c095b07c5644c9.desc.1.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.q50c095b07c5644c9.desc.1>"
+      ],
+      "open": false
+    }
   ],
   "icon": "thaumaturge:textures/misc/node_bubble.png",
   "x": 97.97,

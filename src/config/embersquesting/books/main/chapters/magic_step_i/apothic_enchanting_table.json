@@ -1,7 +1,15 @@
 {
   "title": "",
   "description": [
-    "<lang key=milf.quest.magic_step_i.apothic_enchanting_table.desc>"
+    "<lang key=milf.quest.magic_step_i.apothic_enchanting_table.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.apothic_enchanting_table.shelves.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.apothic_enchanting_table.shelves>"
+      ],
+      "open": false
+    }
   ],
   "icon": "apothic_enchanting:apothic_enchanting_table",
   "x": 79.7,

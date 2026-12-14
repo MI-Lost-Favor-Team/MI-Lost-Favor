@@ -1,7 +1,16 @@
 {
   "title": "<lang key=milf.quest.magic_step_ii.wraith_altar.title>",
   "description": [
-    "<lang key=milf.quest.magic_step_ii.wraith_altar.desc>"
+    "<lang key=milf.quest.magic_step_ii.wraith_altar.desc>",
+    "<lang key=milf.quest.magic_step_ii.wraith_altar.note>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_ii.wraith_altar.risk.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_ii.wraith_altar.risk>"
+      ],
+      "open": false
+    }
   ],
   "icon": "ars_elemental:wraith_altar",
   "x": 148.02,

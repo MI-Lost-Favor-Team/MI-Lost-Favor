@@ -3,15 +3,21 @@
   "description": [
     "<lang key=milf.quest.magic_step_i.golem.desc>",
     {
-      "style": "page",
-      "type": "divider"
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.golem.desc.1.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.golem.desc.1>"
+      ],
+      "open": false
     },
-    "<lang key=milf.quest.magic_step_i.golem.desc.1>",
     {
-      "style": "page",
-      "type": "divider"
-    },
-    "<lang key=milf.quest.magic_step_i.golem.desc.2>"
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.golem.desc.2.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.golem.desc.2>"
+      ],
+      "open": false
+    }
   ],
   "icon": "thaumaturge:golem",
   "x": 116.05,

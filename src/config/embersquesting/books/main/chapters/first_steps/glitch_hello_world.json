@@ -15,6 +15,18 @@
           }
         }
       ]
+    },
+    {
+      "type": "divider"
+    },
+    "<lang key=milf.quest.first_steps.glitch_hello_world.navigation>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.first_steps.glitch_hello_world.spoiler.title>",
+      "lines": [
+        "<lang key=milf.quest.first_steps.glitch_hello_world.spoiler>"
+      ],
+      "open": false
     }
   ],
   "icon": "minecraft:textures/gui/sprites/icon/checkmark.png",

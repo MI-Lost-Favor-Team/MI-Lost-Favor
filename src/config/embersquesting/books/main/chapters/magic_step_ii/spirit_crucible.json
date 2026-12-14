@@ -1,7 +1,15 @@
 {
   "title": "<lang key=block.malum.spirit_crucible>",
   "description": [
-    "<lang key=milf.quest.magic_step_ii.spirit_crucible.desc>"
+    "<lang key=milf.quest.magic_step_ii.spirit_crucible.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_ii.spirit_crucible.attributes.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_ii.spirit_crucible.attributes>"
+      ],
+      "open": false
+    }
   ],
   "icon": "malum:spirit_crucible",
   "x": 107.59,

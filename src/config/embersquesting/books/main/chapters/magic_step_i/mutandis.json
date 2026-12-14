@@ -8,15 +8,21 @@
     },
     "<lang key=milf.quest.magic_step_i.mutandis.desc.1>",
     {
-      "style": "page",
-      "type": "divider"
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.mutandis.desc.2.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.mutandis.desc.2>"
+      ],
+      "open": false
     },
-    "<lang key=milf.quest.magic_step_i.mutandis.desc.2>",
     {
-      "style": "page",
-      "type": "divider"
-    },
-    "<lang key=milf.quest.magic_step_i.mutandis.desc.3>"
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.mutandis.desc.3.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.mutandis.desc.3>"
+      ],
+      "open": false
+    }
   ],
   "icon": "enchanted:mutandis",
   "x": 62.67,

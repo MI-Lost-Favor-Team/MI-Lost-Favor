@@ -1,7 +1,16 @@
 {
   "title": "<lang key=milf.quest.basic_information.nutrition.title>",
   "description": [
-    "<lang key=milf.quest.basic_information.nutrition.desc>"
+    "<lang key=milf.quest.basic_information.nutrition.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.basic_information.nutrition.details.title>",
+      "lines": [
+        "<lang key=milf.quest.basic_information.nutrition.details>"
+      ],
+      "open": false
+    },
+    "<lang key=milf.quest.basic_information.nutrition.ui>"
   ],
   "icon": "eatinganimation:textures/item/apple_eating_2.png",
   "x": 0.29000000000000004,

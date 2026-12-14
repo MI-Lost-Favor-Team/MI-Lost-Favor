@@ -1,7 +1,15 @@
 {
   "title": "<lang key=item.ars_nouveau.wixie_charm>",
   "description": [
-    "<lang key=milf.quest.magic_step_ii.wixie_charm.desc>"
+    "<lang key=milf.quest.magic_step_ii.wixie_charm.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_ii.wixie_charm.jobs.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_ii.wixie_charm.jobs>"
+      ],
+      "open": false
+    }
   ],
   "icon": "ars_nouveau:wixie_charm",
   "x": 130.92,
