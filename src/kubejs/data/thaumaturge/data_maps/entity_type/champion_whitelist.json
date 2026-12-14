@@ -1,0 +1,13 @@
+{
+    "replace": true,
+    "values": {
+        "thaumaturge:brainy_drowned": 0,
+        "thaumaturge:brainy_husk": 0,
+        "thaumaturge:brainy_zombie": 0,
+        "thaumaturge:eldritch_crab": 0,
+        "thaumaturge:giant_brainy_zombie": 0,
+        "thaumaturge:inhabited_zombie": 3,
+        "thaumaturge:taintacle": 2,
+        "thaumaturge:taintacle_small": 2
+    }
+}

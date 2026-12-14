@@ -125,3 +125,7 @@ let $DevicesPouchHandler = Java.loadClass("com.epoxidd.devices.common.attachment
 let $DevicesPouchItem = Java.loadClass("com.epoxidd.devices.common.items.PouchItem")
 
 let $DynamicMetalSeeds = Java.loadClass("com.rekindled.embers.util.DynamicMetalSeeds")
+
+let $ApothWorldTier = Java.loadClass("dev.shadowsoffire.apotheosis.tiers.WorldTier")
+let $ChampionsApi = Java.loadClass("top.theillusivec4.champions.api.ChampionsApi")
+let $FakePlayer = Java.loadClass("net.neoforged.neoforge.common.util.FakePlayer")

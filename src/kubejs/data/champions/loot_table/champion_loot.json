@@ -1,0 +1,1499 @@
+{
+    "type": "minecraft:entity",
+    "random_sequence": "champions:champion_loot",
+    "pools": [
+        {
+            "name": "tier_1_gem",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_gem",
+                    "quality": 0,
+                    "weight": 15
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 85
+                }
+            ]
+        },
+        {
+            "name": "tier_1_bronze",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:bronze_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 10,
+                                "max": 28
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_1_silver",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.5
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:silver_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 2,
+                                "max": 4
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_1_lock_pick",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.1
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "clavis:lock_pick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 3,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_1_material",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.5
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:mysterious_scrap_metal",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_1_bag",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 1,
+                        "max": 1
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.02
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "thaumaturge:loot_bag_common",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_2_affix",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_affix_item",
+                    "quality": 0,
+                    "weight": 35
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 65
+                }
+            ]
+        },
+        {
+            "name": "tier_2_gem",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_gem",
+                    "quality": 0,
+                    "weight": 25
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 75
+                }
+            ]
+        },
+        {
+            "name": "tier_2_bronze",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:bronze_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 16,
+                                "max": 40
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_2_silver",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:silver_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 6,
+                                "max": 16
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_2_lock_pick",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.2
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "clavis:lock_pick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 3,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_2_material",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.5
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:timeworn_fabric",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_2_bag",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 2,
+                        "max": 2
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.04
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "thaumaturge:loot_bag_common",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_affix",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_affix_item",
+                    "quality": 5,
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "name": "tier_3_gem",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_gem",
+                    "quality": 5,
+                    "weight": 25
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 75
+                }
+            ]
+        },
+        {
+            "name": "tier_3_bronze",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:bronze_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 20,
+                                "max": 48
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_silver",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:silver_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 12,
+                                "max": 28
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_gold",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.4
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:gold_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 2
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_lock_pick",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.35
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "clavis:lock_pick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 3,
+                                "max": 6
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_material",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.5
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:luminous_crystal_shard",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_3_bag",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 3,
+                        "max": 3
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.05
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "thaumaturge:loot_bag_uncommon",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_affix",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_affix_item",
+                    "quality": 10,
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "name": "tier_4_gem",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_gem",
+                    "quality": 10,
+                    "weight": 50
+                },
+                {
+                    "type": "minecraft:empty",
+                    "weight": 50
+                }
+            ]
+        },
+        {
+            "name": "tier_4_sigil",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.1
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:sigil_of_socketing",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_silver",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:silver_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 16,
+                                "max": 36
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_gold",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:gold_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 2,
+                                "max": 6
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_orichalcum",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.15
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:orichalcum_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_lock_pick",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.6
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "clavis:lock_pick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 3,
+                                "max": 9
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_material",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.6
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:arcane_sands",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 3
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_decree",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.03
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "bountiful:decree",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_4_bag",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 4,
+                        "max": 4
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.08
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "thaumaturge:loot_bag_uncommon",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_affix",
+            "rolls": 2,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_affix_item",
+                    "quality": 20,
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "name": "tier_5_gem",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "apotheosis:random_gem",
+                    "quality": 20,
+                    "weight": 1
+                }
+            ]
+        },
+        {
+            "name": "tier_5_sigil",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.35
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:sigil_of_socketing",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_enhancement",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.1
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:sigil_of_enhancement",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_silver",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:silver_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 24,
+                                "max": 48
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_gold",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:gold_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 5,
+                                "max": 12
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_orichalcum",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.4
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "devices:orichalcum_coin",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 2
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_lock_pick",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "clavis:lock_pick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 6,
+                                "max": 12
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_material",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:arcane_sands",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 2,
+                                "max": 4
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_pearl",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.1
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "apotheosis:godforged_pearl",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_decree",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.08
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "bountiful:decree",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "tier_5_bag",
+            "rolls": 1,
+            "bonus_rolls": 0.0,
+            "conditions": [
+                {
+                    "condition": "champions:champion_properties",
+                    "entity": "this",
+                    "tier": {
+                        "min": 5,
+                        "max": 5
+                    }
+                },
+                {
+                    "condition": "apotheosis:killed_by_real_player"
+                },
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 0.1
+                }
+            ],
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "thaumaturge:loot_bag_rare",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "min": 1,
+                                "max": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
