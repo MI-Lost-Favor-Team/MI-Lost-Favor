@@ -47,6 +47,49 @@
             ]
         },
         {
+            "pakku_id": "AXlYwfQW5jlpclsi",
+            "pakku_links": [
+                "szdWxCy1R5bRwtif",
+                "UJNWGcwzqqQBFbBs"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "ae2-traffic-monitor"
+            },
+            "name": {
+                "curseforge": "AE2 Traffic Monitor"
+            },
+            "id": {
+                "curseforge": "1769863"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ae2trafficmonitor-26.11.0-rc.4-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9639/911/ae2trafficmonitor-26.11.0-rc.4-mc1.21.1.jar",
+                    "id": "9639911",
+                    "parent_id": "1769863",
+                    "hashes": {
+                        "sha1": "9f9cbef0387d5fac99a6bae4528122f74b267c3b",
+                        "md5": "2032e7497ced7f70cbc009af0ab6ec1a"
+                    },
+                    "required_dependencies": [
+                        "1784850",
+                        "223794"
+                    ],
+                    "size": 361554,
+                    "date_published": "2026-11-16T00:04:17.407Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "9qs7EaHw0oaNTz8j",
             "type": "MOD",
             "slug": {
@@ -1561,6 +1604,86 @@
             ]
         },
         {
+            "pakku_id": "uMtNTLrKXlxH5kJ0",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "async-locator-refined"
+            },
+            "name": {
+                "curseforge": "Async Locator Refined"
+            },
+            "id": {
+                "curseforge": "1331921"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "async-locator-refined-neoforge-1.21.1-1.6.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8501/111/async-locator-refined-neoforge-1.21.1-1.6.0.jar",
+                    "id": "8501111",
+                    "parent_id": "1331921",
+                    "hashes": {
+                        "sha1": "287ec5c76bf9f7f8493e789f70759ab993784f5e",
+                        "md5": "db51a89515e8896dbb86ca9bcc6f640b"
+                    },
+                    "required_dependencies": [],
+                    "size": 299325,
+                    "date_published": "2026-07-24T16:38:54.730Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "5eyaC17r5Kq3Pd0A",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "asynclogger"
+            },
+            "name": {
+                "curseforge": "Async Logger"
+            },
+            "id": {
+                "curseforge": "1491426"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "asynclogger-2.2.3+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.8",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.1",
+                        "1.21.6",
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.2"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9173/772/asynclogger-2.2.3+1.21.1-neoforge.jar",
+                    "id": "9173772",
+                    "parent_id": "1491426",
+                    "hashes": {
+                        "sha1": "257bd7fc7feba6805eeda64349675942023fbe74",
+                        "md5": "d914c57ceb5bbdd0abf2ce6f06d3a670"
+                    },
+                    "required_dependencies": [],
+                    "size": 589640,
+                    "date_published": "2026-10-14T14:32:32.153Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "VeA2VvowcASW1v6S",
             "type": "MOD",
             "slug": {
@@ -2158,6 +2281,47 @@
             ]
         },
         {
+            "pakku_id": "iPncTUaeD0g7WCm2",
+            "pakku_links": [
+                "iDvkLmcnKm3f637i"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "block-runner"
+            },
+            "name": {
+                "curseforge": "Block Runner"
+            },
+            "id": {
+                "curseforge": "442842"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6215/39/BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
+                    "id": "6215039",
+                    "parent_id": "442842",
+                    "hashes": {
+                        "sha1": "ca0bef3916a20315f2444b4deeb976e5c7ae041d",
+                        "md5": "256856d85512339bb7c18a03f750a0f1"
+                    },
+                    "required_dependencies": [
+                        "495476"
+                    ],
+                    "size": 107012,
+                    "date_published": "2025-02-20T21:48:43.713Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "FrKfkrL2k3zhNx1I",
             "type": "MOD",
             "slug": {
@@ -2623,6 +2787,47 @@
                     "required_dependencies": [],
                     "size": 54454,
                     "date_published": "2026-12-08T22:45:11.657Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "YNIchVTn1xsvIqSd",
+            "pakku_links": [
+                "7EtvK8Vpl3xlwwjf"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "champions-unofficial"
+            },
+            "name": {
+                "curseforge": "Champions Unofficial"
+            },
+            "id": {
+                "curseforge": "1074990"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "champions-neoforge-21.1.1.7.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8809/363/champions-neoforge-21.1.1.7.jar",
+                    "id": "8809363",
+                    "parent_id": "1074990",
+                    "hashes": {
+                        "sha1": "eb7a917f0b50481ece21ec49b3640c0494546bc0",
+                        "md5": "15b01a23f7e55dfab3979a69a808e44a"
+                    },
+                    "required_dependencies": [
+                        "419699"
+                    ],
+                    "size": 589466,
+                    "date_published": "2026-09-04T20:22:45.300Z"
                 }
             ]
         },
@@ -6421,6 +6626,42 @@
                     ],
                     "size": 41565,
                     "date_published": "2026-11-14T20:01:24.203Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "szdWxCy1R5bRwtif",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "firecorelib"
+            },
+            "name": {
+                "curseforge": "FireCoreLib"
+            },
+            "id": {
+                "curseforge": "1784850"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "firecore-neoforge-26.12.1-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10281/718/firecore-neoforge-26.12.1-1.21.1.jar",
+                    "id": "10281718",
+                    "parent_id": "1784850",
+                    "hashes": {
+                        "sha1": "00e98252a3944cfad77ba144a3e9c2a5e5ca030b",
+                        "md5": "01bfb9d2d3ef8a120c42302e7669bc71"
+                    },
+                    "required_dependencies": [],
+                    "size": 962066,
+                    "date_published": "2026-12-13T16:10:28.770Z"
                 }
             ]
         },
@@ -12923,6 +13164,42 @@
                     "required_dependencies": [],
                     "size": 3405057,
                     "date_published": "2026-06-23T03:39:13.240Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "5RLVg8D07ooENeDu",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "project-vibrant-journeys"
+            },
+            "name": {
+                "curseforge": "Project: Vibrant Journeys"
+            },
+            "id": {
+                "curseforge": "300297"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "projectvibrantjourneys-1.21.1-7.0.9.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6974/75/projectvibrantjourneys-1.21.1-7.0.9.jar",
+                    "id": "6974075",
+                    "parent_id": "300297",
+                    "hashes": {
+                        "sha1": "0ff53ef70217ad1f309032ae99e57bcad2eb7e2c",
+                        "md5": "fd50595799ca8901f772717d2f3a981e"
+                    },
+                    "required_dependencies": [],
+                    "size": 762997,
+                    "date_published": "2025-09-07T19:47:43.973Z"
                 }
             ]
         },
