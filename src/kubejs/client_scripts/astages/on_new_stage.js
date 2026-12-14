@@ -12,6 +12,6 @@ NetworkEvents.dataReceived('milf_new_stage', (event) => {
     // item names, which is not as bad, but this is still a crutch and maybe the dev should do something to fix this behavior ( and, of course, 
     // I will not report this issue in my lifetime cause interacting with new people is scawy ⓛ ω ⓛ ) 
 
-    $EmiReloadManager.reload()
+    // $EmiReloadManager.reload()
     
 })
