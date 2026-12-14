@@ -374,7 +374,7 @@ ServerEvents.tags('item', event => {
             'legendary_monsters:ender_hammer', 'legendary_monsters:infected_chorus_fruit', 'malum:stellar_mechanism',
             'minecraft:chorus_fruit', 'minecraft:end_crystal', 'minecraft:popped_chorus_fruit',
             'neovitae:array_ender_sever', 'neovitae:array_night', 'netherexp:rift_armor_trim_smithing_template',
-            'relics:chorus_staff', 'relics:midnight_mantle', 'simplybows:cosmic_bow', 'simplyswords:stars_edge',
+            'relics:astral_satchel', 'relics:chorus_staff', 'relics:midnight_mantle', 'simplybows:cosmic_bow', 'simplyswords:stars_edge',
             'spectrum:aether_graced_nectar_gloves', 'spectrum:aether_vestiges', 'spectrum:ender_splice',
             'spectrum:midnight_aberration', 'spectrum:midnight_chip', 'spectrum:night_salts', 'spectrum:star_fragment',
             'spectrum:stardust', 'starbunclemania:star_balloon', 'starbunclemania:star_battery',
@@ -718,7 +718,7 @@ ServerEvents.tags('item', event => {
             'artifacts:chorus_totem', 'enigmaticlegacyplus:cosmic_heart', 'enigmaticlegacyplus:creation_heart',
             'enigmaticlegacyplus:ender_ring', 'enigmaticlegacyplus:ender_slayer', 'enigmaticlegacyplus:starlight_ring',
             'legendary_monsters:chorus_blade', 'legendary_monsters:chorus_cannon', 'legendary_monsters:chorus_mask',
-            'legendary_monsters:ender_hammer', 'minecraft:end_crystal', 'minecraft:nether_star', 'relics:chorus_staff',
+            'legendary_monsters:ender_hammer', 'minecraft:end_crystal', 'minecraft:nether_star', 'relics:astral_satchel', 'relics:chorus_staff',
             'relics:midnight_mantle', 'simplybows:cosmic_bow', 'simplyswords:caelestis', 'simplyswords:riftmane',
             'simplyswords:stars_edge'
         ],

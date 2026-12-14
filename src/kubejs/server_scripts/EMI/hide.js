@@ -122,7 +122,6 @@ RecipeViewerEvents.removeEntries('item', event => {
         'eidolon_repraised:raw_silver_block',
         'eidolon_repraised:sulfur',
         'eidolon_repraised:soul_enchanter',
-        'relics:astral_satchel',
         'ars_controle:scroll_holder',
         'ars_nouveau:stable_warp_scroll',
         'ars_additions:source_spawner',

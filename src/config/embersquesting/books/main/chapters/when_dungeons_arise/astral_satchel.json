@@ -1,0 +1,14 @@
+{
+  "title": "",
+  "icon": "relics:astral_satchel",
+  "x": 2.5,
+  "y": 23.5,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "relics:astral_satchel",
+      "type": "item"
+    }
+  ],
+  "shape": "diamond"
+}
