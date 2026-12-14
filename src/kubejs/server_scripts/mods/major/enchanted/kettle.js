@@ -40,7 +40,7 @@ ServerEvents.recipes(event => {
       { id: "embers:ember_crystal_cluster", count: 1 },
       { id: "minecraft:feather", count: 1 },
       { id: "enchanted:wool_of_bat", count: 1 },
-      { id: "enchanted:belladonna_flower", count: 1 }
+      { id: "hexerei:belladonna_flowers", count: 1 }
     ],
     result: { id: "enchanted:flying_ointment", count: 1 }
   });
@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
     power: 3000,
     removeRecipe: true,
     ingredients: [
-      { id: "enchanted:mandrake_root", count: 1 },
+      { id: "hexerei:mandrake_root", count: 1 },
       { id: "devices:gold_coin", count: 1 },
       { id: "enchanted:ritual_chalk", count: 1 }
     ],
