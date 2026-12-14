@@ -68,6 +68,20 @@ ServerEvents.generateData("after_mods", event => {
             "tungsten",
             "titanium",
             "neptunium",
+            "annealed_copper",
+            "antimony",
+            "battery_alloy",
+            "beryllium",
+            "bronze",
+            "chromium",
+            "constantan",
+            "cupronickel",
+            "electrum",
+            "invar",
+            "kanthal",
+            "silicon",
+            "stainless_steel",
+            "steel"
         ]
     })
 
