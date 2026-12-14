@@ -1027,6 +1027,23 @@ ServerEvents.recipes(event => {
     })
 
     customMixingCauldron(event, {
+        fluid: "minecraft:water",
+        fluidAmount: 1000,
+        ingredients: [
+            { "item": "cognition:primordial_assembly" },
+            { "item": "paganbless:chopped_lavender" },
+            { "item": "enchanted:attuned_stone" },
+            { "item": "minecraft:ink_sac" },
+            { "item": "minecraft:glowstone_dust" },
+            { "item": "enchanted:attuned_stone" },
+            { "item": "paganbless:chopped_lavender" },
+            { "item": "minecraft:glowstone_dust" },
+        ],
+        output: "ars_hex:moon_dial",
+        removeRecipe: true
+    })
+
+    customMixingCauldron(event, {
         fluid: "minecraft:lava",
         fluidAmount: 1000,
         ingredients: [
