@@ -23,7 +23,7 @@
 
 	[parameters.reservoir]
 		#How much fluid (in mb) fits into each Caminite Ring on a Reservoir.
-		capacity = 4000
+		capacity = 20000
 
 	[parameters.mini_boiler]
 		#How much fluid and gas (in mb) fits into a Mini Boiler.
