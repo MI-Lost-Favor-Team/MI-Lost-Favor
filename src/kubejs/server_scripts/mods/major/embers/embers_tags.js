@@ -47,6 +47,8 @@ ServerEvents.tags('block', event => {
 
     event.add("embers:reservoir_cap", "embers:reservoir")
 
+    event.add("minecraft:mineable/pickaxe", "embers:dynamic_crystal_seed")
+
 
 })
 
