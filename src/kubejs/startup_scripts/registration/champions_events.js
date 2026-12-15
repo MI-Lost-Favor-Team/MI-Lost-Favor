@@ -1,7 +1,3 @@
-let $ChampionEvents = Java.loadClass("top.theillusivec4.champions.api.event.ChampionEvents")
-let $ChampionSpawnCallback = Java.loadClass("top.theillusivec4.champions.api.event.ChampionEvents$SpawnCallback")
-let $EventResult = Java.loadClass("dev.architectury.event.EventResult")
-
 global.milfChampions = { onSpawn: null }
 
 $ChampionEvents.SPAWN.register(new $ChampionSpawnCallback({
@@ -10,3 +6,9 @@ $ChampionEvents.SPAWN.register(new $ChampionSpawnCallback({
         return onSpawn && !onSpawn(champion, tier) ? $EventResult.interruptFalse() : $EventResult.pass()
     }
 }))
+
+$NeoForge.EVENT_BUS.addListener($EventPriority.LOWEST, true, $EntityJoinLevelEvent, event => {
+    if (!event.isCanceled() || event.getLevel().isClientSide()) return
+    let entity = event.getEntity()
+    if (entity instanceof $LivingEntity) $ChampionAttachmentHolder.get().remove(entity)
+})
