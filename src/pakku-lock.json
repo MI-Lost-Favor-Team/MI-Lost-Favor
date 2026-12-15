@@ -10363,7 +10363,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.7.0.jar",
+                    "file_name": "milfcore-0.8.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10371,25 +10371,25 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10174/878/milfcore-0.7.0.jar",
-                    "id": "10174878",
+                    "url": "https://edge.forgecdn.net/files/10315/827/milfcore-0.8.0.jar",
+                    "id": "10315827",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "9cad19f4509abbd01e190ef726d725810398a564",
-                        "md5": "43d44664aa5c1aea5b1353157b110aef"
+                        "sha1": "6dff74e586b2dee02ca72ec9c35b5a30b7ec7853",
+                        "md5": "6e8924290c82930d80e93ed166637865"
                     },
                     "required_dependencies": [
-                        "309927",
-                        "694962",
-                        "1082085",
-                        "1120180",
-                        "401955",
                         "1816311",
+                        "1120180",
+                        "1082085",
+                        "401955",
+                        "694962",
+                        "309927",
                         "1579725",
                         "580555"
                     ],
-                    "size": 344366,
-                    "date_published": "2026-12-09T22:31:04.517Z"
+                    "size": 366129,
+                    "date_published": "2026-12-15T00:15:26.597Z"
                 }
             ]
         },
