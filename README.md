@@ -1,6 +1,4 @@
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/main_logo.png?raw=true)
-
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/banner_milf.png?raw=true)
+![MI:Lost Favor](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/milf_header_anim.webp?raw=true)
 
 ![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/what_is_milf.png?raw=true)
 
@@ -12,7 +10,7 @@ MI:Lost Favor is a progression-focused modpack built around ages as the main, th
 
 We have filled the quest book with quests that describe the actual steps to progress through the modpack, as well as each mod individually, so you can rely on it to beat the pack. And, of course, there are plenty of gags and references in it.
 
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/quest_chapter.png?raw=true)
+![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/quest_chapter.webp?raw=true)
 
 ***
 
@@ -20,7 +18,7 @@ We have filled the quest book with quests that describe the actual steps to prog
 
 Our main goal was to make the transition between different mods as imperceptible and believable as possible, so we made a lot of changes to achieve that, from recipe changes that link mods together to world-generation tweaks that make seemingly dissimilar mods feel like a cohesive whole.
 
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/stages_chapter.png?raw=true)
+![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/stages_chapter.webp?raw=true)
 
 ***
 
@@ -30,9 +28,9 @@ We added a bunch of content exclusive to this modpack: new progression-related i
 
 ![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/sniffer.webp?raw=true)
 
-![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/custom_chapter_1.png?raw=true)
+![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/custom_chapter_1.webp?raw=true)
 
-![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/custom_chapter_2.png?raw=true)
+![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/custom_chapter_2.webp?raw=true)
 
 ![](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/mi_upgrader.webp?raw=true)
 
@@ -42,7 +40,7 @@ We added a bunch of content exclusive to this modpack: new progression-related i
 
 The main technology-related mods are Modern Industrialization and Immersive Engineering, but «main» does not mean «the only one» and familiar names do not guarantee familiar gameplay. We do not want to spoil everything we prepared, so expect unusual changes in every nook and cranny of the pack.
 
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/tech_chapter.png?raw=true)
+![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/tech_chapter.webp?raw=true)
 
 ***
 
@@ -50,7 +48,7 @@ The main technology-related mods are Modern Industrialization and Immersive Engi
 
 Magic, like everything else, is divided into chapters. Just as Rome was not built in a day, you will not be conjuring real magic right away. You will start with simple druidic stuff and nature magic, then gradually master the system and grow into something far more powerful.
 
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/magic_chapter.png?raw=true)
+![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/magic_chapter.webp?raw=true)
 
 ***
 
@@ -58,7 +56,7 @@ Magic, like everything else, is divided into chapters. Just as Rome was not buil
 
 We also changed the way you explore this world. Beyond the usual «new structures, bosses, dungeons, yada yada» exploration has a real purpose here: defeating bosses is the only way to get new Curios slots, and dungeons often contain blueprints for powerful machines and other useful endgame automation tools.
 
-![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/boss_chapter.png?raw=true)
+![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/boss_chapter.webp?raw=true)
 
 ***
 
