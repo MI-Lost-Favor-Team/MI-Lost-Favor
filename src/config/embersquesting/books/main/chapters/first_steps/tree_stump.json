@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.tree_stump.desc>"
   ],
-  "icon": "ytech:tree_stump",
   "x": 11.5,
   "y": 7.5,
   "deps": {
@@ -15,12 +14,11 @@
   "tasks": [
     {
       "optional": true,
-      "item": "ytech:tree_stump",
+      "item": "milf:chopping_block",
       "type": "item"
     },
     {
-      "icon": "ytech:tree_stump",
-      "block": "ytech:tree_stump",
+      "block": "milf:chopping_block",
       "type": "observe"
     }
   ],

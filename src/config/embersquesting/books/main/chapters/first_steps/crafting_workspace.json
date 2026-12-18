@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.crafting_workspace.desc>"
   ],
-  "icon": "ytech:crafting_workspace",
   "x": 10,
   "y": 6,
   "deps": {
@@ -13,16 +12,11 @@
   },
   "tasks": [
     {
-      "item": "ytech:crafting_workspace",
+      "item": "milf:crafting_platform",
       "type": "item"
     }
   ],
   "rewards": [
-    {
-      "item": "ytech:crafting_workspace",
-      "count": 3,
-      "type": "item"
-    },
     {
       "item": "milf:eggnog",
       "count": 3,
