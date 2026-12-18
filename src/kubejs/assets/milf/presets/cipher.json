@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "styles": { "font": "minecraft:alt" },
+  "effects": [
+    {
+      "type": "color",
+      "params": { "color": "9BE34A" }
+    },
+    {
+      "type": "wave",
+      "params": { "amplitude": 0.6, "frequency": 0.25, "wavelength": 20 }
+    },
+    {
+      "type": "glow",
+      "params": { "color": "7FFF3A", "radius": 2, "intensity": 0.65, "softness": 1.0, "frequency": 0.5, "pulseDepth": 0.3 }
+    }
+  ]
+}
