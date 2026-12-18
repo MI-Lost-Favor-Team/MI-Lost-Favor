@@ -729,7 +729,7 @@ ServerEvents.recipes(event => {
             [{ fluid: "minecraft:water" }, 1]
         ],
         outputFluids: [
-            [{ fluid: "modern_industrialization:steam" }, 1]
+            [{ fluid: "modern_industrialization:steam" }, 8]
         ]
     })
 
