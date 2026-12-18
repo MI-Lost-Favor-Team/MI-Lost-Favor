@@ -307,4 +307,8 @@ ItemEvents.modification(event => {
         item.setAttackSpeed(-2.9)
     })
 
+    event.modify('ytech:lead_sword', item => {
+        item.setAttackDamage(4)
+    })
+
 })
