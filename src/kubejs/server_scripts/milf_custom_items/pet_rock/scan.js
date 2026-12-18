@@ -1,25 +1,25 @@
-// function getAllPossibleDeposits(name){
-//     return new $HashSet([name, name + "_vertical"])
-// }
+function getAllPossibleDeposits(name){
+    return new $HashSet([name, name + "_vertical"])
+}
 
-// const ORE_NAME_TO_DEPOSIT_NAME_MAP = {
-//     bauxite: "aluminum",
-//     ancient_debris: "nether_gold"
-// }
+const ORE_NAME_TO_DEPOSIT_NAME_MAP = {
+    bauxite: "aluminum",
+    ancient_debris: "nether_gold"
+}
 
-// function getDepositNameFor(itemName){
-//     return ORE_NAME_TO_DEPOSIT_NAME_MAP[itemName] ?? itemName
-// }
+function getDepositNameFor(itemName){
+    return ORE_NAME_TO_DEPOSIT_NAME_MAP[itemName] ?? itemName
+}
 
-// const ORE_ID_TO_DEPOSIT_NAMES = Object.fromEntries(
-//     global.oresWithSamples.map(({itemName, oreData}) => [
-//         oreData.displayItem, getAllPossibleDeposits(getDepositNameFor(itemName))
-//     ])
-// )
+const ORE_ID_TO_DEPOSIT_NAMES = Object.fromEntries(
+    global.oresWithSamples.map(({itemName, oreData}) => [
+        oreData.displayItem, getAllPossibleDeposits(getDepositNameFor(itemName))
+    ])
+)
 
-// function collectDepositNames(oreId, collector){
-//     collector.addAll(ORE_ID_TO_DEPOSIT_NAMES[oreId])
-// }
+function collectDepositNames(oreId, collector){
+    collector.addAll(ORE_ID_TO_DEPOSIT_NAMES[oreId])
+}
 
 // NetworkEvents.dataReceived("milf_pet_rock_deposits_to_scan", event => {
 //     if (event.level.isClientSide()) return false
