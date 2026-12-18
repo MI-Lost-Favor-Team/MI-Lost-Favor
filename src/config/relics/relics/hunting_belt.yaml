@@ -20,7 +20,7 @@ abilitiesData:
                     # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:additive
                     # Target value at maximum stat quality and the last level of the final rank.
-                    targetValue: 12.0
+                    targetValue: 4.0
         pack:
             # Base level contribution of this ability to the relic level cap
             levelContribution: 10
