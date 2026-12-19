@@ -10819,6 +10819,42 @@
             ]
         },
         {
+            "pakku_id": "pvK4wCqt0g4FWPnt",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "maxwell-the-placeable-cat"
+            },
+            "name": {
+                "curseforge": "Maxwell the placeable cat"
+            },
+            "id": {
+                "curseforge": "759402"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "placeablemaxwell-2.1.2+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7422/343/placeablemaxwell-2.1.2+1.21.1-neoforge.jar",
+                    "id": "7422343",
+                    "parent_id": "759402",
+                    "hashes": {
+                        "sha1": "fe7cef0c25f60c02ef9626737197ca939f621865",
+                        "md5": "006927b0e45b4a38046ad2e3d45a30b3"
+                    },
+                    "required_dependencies": [],
+                    "size": 4307500,
+                    "date_published": "2026-01-05T19:41:26.263Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "pv09yWbvtlc2s58D",
             "type": "MOD",
             "slug": {
