@@ -482,9 +482,9 @@ ServerEvents.recipes(event => {
         crushedItemsPerPointOfDamage: 1,
         experience: 0.1,
         result: { id: "apotheosis:gem_dust", count: 1 },
-        particleEffectIdentifier: "enchanted_hit",
+        particleEffectIdentifier: "explosion",
         particleCount: 10,
-        soundEventIdentifier: "block.amethyst_block.break"
+        soundEventIdentifier: "block.amethyst_cluster.hit"
     })
 
 })
