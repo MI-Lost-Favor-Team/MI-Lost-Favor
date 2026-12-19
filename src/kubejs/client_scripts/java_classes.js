@@ -64,3 +64,14 @@ let $EmiReloadManager = Java.loadClass('dev.emi.emi.runtime.EmiReloadManager')
 let $AtlasClient = Java.loadClass("dev.tysontheember.embersatlas.client.AtlasClient")
 let $AtlasMarker = Java.loadClass("dev.tysontheember.embersatlas.marker.Marker")
 let $AtlasMarker$Source = Java.loadClass("dev.tysontheember.embersatlas.marker.Marker$Source")
+
+let $InputConstants = Java.loadClass("com.mojang.blaze3d.platform.InputConstants")
+let $GLFW = Java.loadClass("org.lwjgl.glfw.GLFW")
+let $AbstractContainerScreen = Java.loadClass("net.minecraft.client.gui.screens.inventory.AbstractContainerScreen")
+let $EditBox = Java.loadClass("net.minecraft.client.gui.components.EditBox")
+let $ScreenEvent$KeyPressed$Pre = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$KeyPressed$Pre")
+
+let $CuriosApi = Java.loadClass("top.theillusivec4.curios.api.CuriosApi")
+
+let $EqClientQuests = Java.loadClass("dev.tysontheember.embersquesting.client.ClientQuests")
+let $EqQuestBookApi = Java.loadClass("dev.tysontheember.embersquesting.client.QuestBookApi")

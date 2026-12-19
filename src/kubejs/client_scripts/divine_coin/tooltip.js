@@ -7,9 +7,6 @@ ItemEvents.modifyTooltips(event => {
 
 })
 
-let $InputConstants = Java.loadClass("com.mojang.blaze3d.platform.InputConstants")
-let $GLFW = Java.loadClass("org.lwjgl.glfw.GLFW")
-
 ItemEvents.dynamicTooltips("milf:divine_coin_tooltip", event => {
 
     let { item } = event
