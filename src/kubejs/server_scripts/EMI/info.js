@@ -10,9 +10,6 @@ RecipeViewerEvents.addInformation('item', event => {
 		'devices:mithril_coin',
 		'devices:platinum_coin'
 	], ['header', 'loot', 'fishing', 'bounty', 'goblin', 'dig_spot'].map(key => Text.translate(`milf.emi_info.coins.${key}`)))
-	event.add('apotheosis:gem_dust', [
-		Text.translate('milf.emi_info.gem_dust')
-	])
 	event.add([
 		'milf:everburning_roots',
 		'milf:everburning_roots_veins',
