@@ -143,6 +143,7 @@ ClientEvents.lang('ru_ru', event => {
     event.add('milf.for_details', 'для подробной информации')
     event.add('milf.amber_visage.tooltip', 'Используется как топливо в Transmogrification Table для изменения внешнего вида предметов, не влияя на их функциональность')
     event.add('milf.unknown_artifact.tooltip', 'Оно <fade minAlpha=0.35 frequency=0.5>шепчет своё имя</fade> на языке, которого <wiggle amplitude=0.4 frequency=0.3>ты ещё не знаешь</wiggle>.')
+    event.add('item.milf.unknown_artifact', 'Неопознанный артефакт')
     event.add('item.milf.unknown_artifact.common', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Обычный]", "#8F8F8F", "#E6E6E6")}`)
     event.add('item.milf.unknown_artifact.epic', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Эпический]", "#8E44AD", "#D7A8F0")}`)
     event.add('item.milf.unknown_artifact.mythic', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Мифический]", "#FF8C00", "#FFE066")}`)

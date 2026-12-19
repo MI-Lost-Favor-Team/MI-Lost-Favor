@@ -332,7 +332,6 @@ createNewItem('cutting_card', { lang: {  "ru_ru": "Карта резки" } })
 createNewItem('blank_card', { lang: { "en_us": "Blank Card", "ru_ru": "Пустая карта" } })
 createNewItem('miasma_orb', { lang: { "ru_ru": "Сфера скверны" }, stackSize: 1, rarity: 'epic'  })
 createNewItem('artifact_dust', { lang: { "ru_ru": "Артефактная пыль" }, stackSize: 15, rarity: 'epic'  })
-createNewItem('unknown_artifact', { stackSize: 1, rarity: 'uncommon', lang: { "en_us": "Unidentified Artifact", "ru_ru": "Неопознанный артефакт" } })
 createNewItem('mixed_gem_powder', { lang: { "ru_ru": "Порошок драгоценных камней" } })
 createNewItem('soul_of_the_helpless', { lang: { "ru_ru": "Душа беспомощного" }, stackSize: 16, rarity: 'epic'  })
 
