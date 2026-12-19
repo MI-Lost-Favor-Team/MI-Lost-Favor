@@ -48,7 +48,7 @@ registerTieredMIMachine('machine_assembler', {
         {
             id: "basic_machine_assembler", name: "Basic Tier", casing: "machine_plating_block",
             shape: [['AAA', 'aBa', 'AAA'],
-                ['AAA', 'BbB', 'AAA'],
+                ['AAA', 'Cbc', 'AAA'],
                 ['AAA', 'a#a', 'AAA']],
             shapeKeys: {
                 "A": {
@@ -61,12 +61,23 @@ registerTieredMIMachine('machine_assembler', {
                 },
                 "B": {
                     "id": "xkdeco:factory_vent_fan",
-                    "hatches": null
+                    "hatches": null,
+                    "stateProperties": { facing: "north" }
+                },
+                "C": {
+                    "id": "xkdeco:factory_vent_fan",
+                    "hatches": null,
+                    "stateProperties": { facing: "west" }
+                },
+                "c": {
+                    "id": "xkdeco:factory_vent_fan",
+                    "hatches": null,
+                    "stateProperties": { facing: "east" }
                 },
                 "b": {
                     "id": "oritech:machine_extender",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\"}"
+                    "stateProperties": { addon_used: "false" }
                 }
             },
             workstationID: "oritech:machine_extender",
@@ -77,10 +88,10 @@ registerTieredMIMachine('machine_assembler', {
         {
             id: "advanced_machine_assembler", name: "Advanced Tier", casing: "machine_plating_block",
             shape: [[' AAA ', 'AaBaA', 'ABbBA', 'AaBaA', ' AAA '],
-                ['AAAAA', 'a   a', 'B   B', 'a   a', 'AACAA'],
-                ['AAcAA', 'B D B', 'b d b', 'B E B', 'ACcCA'],
-                ['AAAAA', 'a   a', 'B   B', 'a   a', 'AACAA'],
-                [' AAA ', 'AaBaA', 'AB#BA', 'AaBaA', ' AAA ']],
+                ['AAAAA', 'e   F', 'B   B', 'e   F', 'AACAA'],
+                ['AAcAA', 'B D B', 'G d g', 'B E B', 'ACcCA'],
+                ['AAAAA', 'e   F', 'B   B', 'e   F', 'AACAA'],
+                [' AAA ', 'AfBfA', 'AB#BA', 'AfBfA', ' AAA ']],
             shapeKeys: {
                 "A": {
                     "id": "oritech:machine_plating_block",
@@ -88,7 +99,23 @@ registerTieredMIMachine('machine_assembler', {
                 },
                 "a": {
                     "id": "immersiveengineering:logic_unit",
-                    "hatches": null
+                    "hatches": null,
+                    "stateProperties": { facing: "south" }
+                },
+                "F": {
+                    "id": "immersiveengineering:logic_unit",
+                    "hatches": null,
+                    "stateProperties": { facing: "west" }
+                },
+                "e": {
+                    "id": "immersiveengineering:logic_unit",
+                    "hatches": null,
+                    "stateProperties": { facing: "east" }
+                },
+                "f": {
+                    "id": "immersiveengineering:logic_unit",
+                    "hatches": null,
+                    "stateProperties": { facing: "north" }
                 },
                 "B": {
                     "id": "immersiveengineering:light_engineering",
@@ -96,11 +123,23 @@ registerTieredMIMachine('machine_assembler', {
                 },
                 "b": {
                     "id": "xkdeco:factory_vent_fan_big",
-                    "hatches": null
+                    "hatches": null,
+                    "stateProperties": { facing: "north" }
+                },
+                "G": {
+                    "id": "xkdeco:factory_vent_fan_big",
+                    "hatches": null,
+                    "stateProperties": { facing: "west" }
+                },
+                "g": {
+                    "id": "xkdeco:factory_vent_fan_big",
+                    "hatches": null,
+                    "stateProperties": { facing: "east" }
                 },
                 "C": {
                     "id": "xkdeco:factory_vent_fan",
-                    "hatches": null
+                    "hatches": null,
+                    "stateProperties": { facing: "up" }
                 },
                 "c": {
                     "id": "immersiveengineering:heavy_engineering",
@@ -109,17 +148,17 @@ registerTieredMIMachine('machine_assembler', {
                 "D": {
                     "id": "oritech:machine_ultimate_addon",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\",face:\"floor\"}"
+                    "stateProperties": { addon_used: "false", face: "floor", facing: "west" }
                 },
                 "d": {
                     "id": "oritech:machine_extender",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\"}"
+                    "stateProperties": { addon_used: "false" }
                 },
                 "E": {
                     "id": "oritech:machine_ultimate_addon",
                     "hatches": null,
-                    "stateProperties": "{addon_used:\"false\",face:\"ceiling\"}"
+                    "stateProperties": { addon_used: "false", face: "ceiling", facing: "south" }
                 }
             },
             workstationID: "oritech:machine_ultimate_addon",
