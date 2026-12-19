@@ -76,12 +76,11 @@ const PIPE_ITEMS = [
 ItemEvents.dropped(PIPE_ITEMS, event => {
     const player = event.entity;
     const server = player.server;
-    const key = "pipeDropCooldown";
+    const key = "pipeDropPlayed";
 
     if (player.persistentData[key]) return;
 
     player.persistentData.putBoolean(key, true);
-    server.scheduleInTicks(5 * 20, _ => player.persistentData.remove(key));
 
     const playerName = player.profile.name;
     server.runCommandSilent(`/playsound milf:metal_pipe ambient ${playerName} ${player.x} ${player.y} ${player.z}`);
@@ -90,7 +89,6 @@ ItemEvents.dropped(PIPE_ITEMS, event => {
 PlayerEvents.loggedOut(event => {
     if (event.player.persistentData.gnomeCooldown) event.player.persistentData.remove("gnomeCooldown");
     if (event.player.persistentData.plushCooldown) event.player.persistentData.remove("plushCooldown");
-    if (event.player.persistentData.pipeDropCooldown) event.player.persistentData.remove("pipeDropCooldown");
 })
 
 ServerEvents.recipes(event => {
