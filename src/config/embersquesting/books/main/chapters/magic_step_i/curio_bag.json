@@ -22,7 +22,8 @@
       "title": "Trinket bundle slot",
       "id": "milf:trinket/bundle_curio_bag",
       "icon": "curios:textures/slot/empty_curio_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Radial Menu Button",

@@ -26,19 +26,22 @@
       "title": "Hands Trinket slot",
       "id": "milf:trinket/hands_world_tier_summit",
       "icon": "curios:textures/slot/empty_hands_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Ring Trinket slot",
       "id": "milf:trinket/ring_world_tier_summit",
       "icon": "curios:textures/slot/empty_ring_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Feet Trinket slot",
       "id": "milf:trinket/feet_world_tier_summit",
       "icon": "artifacts:textures/slot/feet.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "New mobs",

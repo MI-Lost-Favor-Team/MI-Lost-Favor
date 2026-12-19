@@ -19,7 +19,8 @@
       "title": "Brooch Trinket Slot",
       "icon": "malum:textures/slot/empty_brooch_slot.png",
       "id": "milf:trinket/brooch_runic_brooch",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "diamond"

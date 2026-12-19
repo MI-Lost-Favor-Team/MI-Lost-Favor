@@ -20,7 +20,8 @@
       "title": "\"Adv Pattern Encoder\" Trinket Slot",
       "icon": "advanced_ae:textures/item/adv_pattern_encoder_curio.png",
       "id": "milf:trinket/adv_pattern_encoder",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "diamond"

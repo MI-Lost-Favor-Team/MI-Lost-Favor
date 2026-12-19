@@ -29,7 +29,8 @@
       "title": "Head Trinket Slot",
       "id": "milf:trinket/head_starcatcher_rod",
       "icon": "curios:textures/slot/empty_head_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "star",

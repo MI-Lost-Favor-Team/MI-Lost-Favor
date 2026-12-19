@@ -19,7 +19,8 @@
       "title": "Palette Trinket Slot",
       "icon": "spectrum:textures/slot/palette.png",
       "id": "milf:trinket/palette_pigment_palette",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "circle"

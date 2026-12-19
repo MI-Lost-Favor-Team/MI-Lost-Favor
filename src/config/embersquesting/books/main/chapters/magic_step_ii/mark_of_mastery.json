@@ -22,7 +22,8 @@
       "title": "Focus Trinket Slot",
       "icon": "curios:textures/slot/an_focus_slot.png",
       "id": "milf:trinket/focus_mark_of_mastery",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "star",

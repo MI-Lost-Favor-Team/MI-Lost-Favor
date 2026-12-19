@@ -19,7 +19,8 @@
       "title": "Shoulders Trinket Slot",
       "icon": "curios:textures/slot/empty_shoulders_slot.png",
       "id": "milf:trinket/shoulders_robot_auto_feeder",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "heart"

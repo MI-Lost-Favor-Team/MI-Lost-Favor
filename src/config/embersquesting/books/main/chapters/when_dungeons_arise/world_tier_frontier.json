@@ -27,13 +27,15 @@
       "title": "Charm Trinket slot",
       "id": "milf:trinket/charm_world_tier_frontier",
       "icon": "curios:textures/slot/empty_charm_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Ring Trinket slot",
       "id": "milf:trinket/ring_world_tier_frontier",
       "icon": "curios:textures/slot/empty_ring_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "advancement": "apotheosis:progression/frontier",

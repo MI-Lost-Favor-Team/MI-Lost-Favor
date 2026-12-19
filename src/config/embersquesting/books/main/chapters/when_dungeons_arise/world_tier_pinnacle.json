@@ -35,19 +35,22 @@
       "title": "Charm Trinket Slot",
       "id": "milf:trinket/charm_world_tier_pinnacle",
       "icon": "curios:textures/slot/empty_charm_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Hands Trinket Slot",
       "id": "milf:trinket/hands_world_tier_pinnacle",
       "icon": "curios:textures/slot/empty_hands_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Ring Trinket Slot",
       "id": "milf:trinket/ring_world_tier_pinnacle",
       "icon": "curios:textures/slot/empty_ring_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "advancement": "apotheosis:progression/pinnacle",

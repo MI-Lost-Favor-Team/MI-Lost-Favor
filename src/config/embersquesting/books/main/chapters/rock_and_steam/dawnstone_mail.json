@@ -22,7 +22,8 @@
       "title": "Body Trinket slot",
       "id": "milf:trinket/body_world_tier_frontier",
       "icon": "curios:textures/slot/empty_body_slot.png",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "circle"

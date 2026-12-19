@@ -19,13 +19,15 @@
       "title": "Pin Trinket Slot",
       "icon": "spectrum:textures/slot/pin.png",
       "id": "milf:trinket/pin_liquid_crystal_bucket",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     },
     {
       "title": "Ring Trinket Slot",
       "icon": "curios:textures/slot/empty_ring_slot.png",
       "id": "milf:trinket/ring_liquid_crystal_bucket",
-      "type": "custom"
+      "type": "custom",
+      "auto": "claim"
     }
   ],
   "shape": "star",
