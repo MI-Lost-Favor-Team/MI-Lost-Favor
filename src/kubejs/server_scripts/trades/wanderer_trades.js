@@ -1,5 +1,5 @@
 MoreJS.updateOffer(event => {
-    if (!event.isWanderer()) return
+    if (!event.isWanderer() && String(event.entity.type) !== "supplementaries:red_merchant") return
     // if (event.offer.result.id === "occultism:datura") {
     //     event.cancel()
     // }
