@@ -10,5 +10,5 @@ NativeEvents.onEvent($LivingDropsEvent, event => {
     if (Math.random() >= chance || !mobGearHasStage(killer, "relics_everywhere")) return
 
     let artifacts = mobGearTagItems("#milf:artifacts")
-    if (artifacts.length) entity.spawnAtLocation(Item.of(mobGearPick(artifacts)))
+    if (artifacts.length) entity.spawnAtLocation(toUnknownArtifact(Item.of(mobGearPick(artifacts))))
 })

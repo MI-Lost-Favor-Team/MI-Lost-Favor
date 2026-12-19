@@ -31,10 +31,10 @@ MoreJS.wandererTrades(event => {
         event.addTrade(
             2,
             [
-                TradeItem.of("devices:orichalcum_coin", 10, 50),
-                TradeItem.of("milf:artifact_dust", 1, 8),
+                TradeItem.of("devices:gold_coin", 10, 50),
+                Item.of("milf:artifact_dust", 1),
             ],
-            relicId
+            toUnknownArtifact(Item.of(relicId))
         ).transform((offer) => {
             offer.maxUses = 1
         })

@@ -36,17 +36,17 @@ abilitiesData:
                     targetValue: 10.00035
                 multicast_damage_reduction:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
-                    maxInitialValue: 0.25
+                    maxInitialValue: 0.1
                     # Upper limit of the stat after scaling
                     maxThresholdValue: 1.7976931348623157E308
                     # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
-                    minInitialValue: 0.1
+                    minInitialValue: 0.05
                     # Lower limit of the stat after scaling
                     minThresholdValue: 4.9E-324
                     # Scaling model for the stat as the relic gains levels.
                     scalingModel: relics:multiplicative_base
                     # Target value at maximum stat quality and the last level of the final rank.
-                    targetValue: 0.99996
+                    targetValue: 0.3
                 failed_multicast_bonus:
                     # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
                     maxInitialValue: 0.05

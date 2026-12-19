@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "styles": {
+    "font": "minecraft:alt"
+  },
+  "effects": [
+    {
+      "type": "gradient",
+      "params": {
+        "colors": "8E44AD,D7A8F0"
+      }
+    },
+    {
+      "type": "wave",
+      "params": {
+        "amplitude": 0.6,
+        "frequency": 0.25,
+        "wavelength": 20
+      }
+    },
+    {
+      "type": "glow",
+      "params": {
+        "color": "B467F0",
+        "radius": 2,
+        "intensity": 0.5,
+        "softness": 1.0,
+        "frequency": 0.5,
+        "pulseDepth": 0.3
+      }
+    }
+  ]
+}

@@ -29,6 +29,7 @@ ItemEvents.modifyTooltips(event => {
     simpleShiftText({ item: "milf:blaze_core", text: "milf.how_to_get_blaze_core.tooltip", color: "#645D89" })
     simpleShiftText({ item: "milf:electronic_ender_core", text: "milf.how_to_get_electronice_ender_core.tooltip", color: "#645D89" })
     simpleShiftText({ item: "milf:crimson_veil_elixir", text: "milf.crimson_veil_elixir.tooltip", color: "#A71237" })
+    event.add("milf:unknown_artifact", Text.translate("milf.unknown_artifact.tooltip").color("#9A98A8"))
     simpleShiftText({ item: "enigmaticlegacyplus:enchantment_transposer", text: "milf.buy_from_goblin_and_wanderer.tooltip", color: "#7C3B94" })
     simpleShiftText({ item: "milf:orb_of_the_forest", text: "milf.orb_of_the_forest.tooltip", color: "#1CC433" })
 

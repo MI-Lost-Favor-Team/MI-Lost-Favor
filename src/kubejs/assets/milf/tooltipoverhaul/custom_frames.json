@@ -851,6 +851,97 @@
       "tooltipAppearAnimation": "card"
     },
     {
+      "id": "milf_unknown_artifact_mythic",
+      "texture": "tooltipoverhaul:textures/overlay/king_frame.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FFE066",
+        "#FF8C00",
+        "#4A2200"
+      ],
+      "dividerLineColor": "#FFC040",
+      "specialEffect": "wisps",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "wisps": {
+          "colors": [
+            "#FFE066",
+            "#FF8C00",
+            "#FFF4C8"
+          ],
+          "density": 1.0
+        }
+      },
+      "vignettes": [
+        "(ellipse, bottom_middle, #80553000, 0.6, 0, -30)"
+      ],
+      "items": [
+        "milf:unknown_artifact"
+      ],
+      "nbt": [
+        "minecraft:custom_data.tier=mythic"
+      ],
+      "priority": 27
+    },
+    {
+      "id": "milf_unknown_artifact_epic",
+      "texture": "tooltipoverhaul:textures/overlay/amethyst_frame.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#D7A8F0",
+        "#8E44AD",
+        "#24102E"
+      ],
+      "dividerLineColor": "#B467F0",
+      "specialEffect": "nebula",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "nebula": {
+          "colors": [
+            "#2A0F3A",
+            "#8E44AD",
+            "#000000"
+          ],
+          "intensity": 0.8
+        }
+      },
+      "items": [
+        "milf:unknown_artifact"
+      ],
+      "nbt": [
+        "minecraft:custom_data.tier=epic"
+      ],
+      "priority": 26
+    },
+    {
+      "id": "milf_unknown_artifact_common",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#E6E6E6",
+        "#8F8F8F",
+        "#2E2E2E"
+      ],
+      "dividerLineColor": "#BFBFBF",
+      "specialEffect": "white_dust",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "white_dust": {
+          "colors": [
+            "#BFBFBF",
+            "#8F8F8F",
+            "#E6E6E6"
+          ]
+        }
+      },
+      "items": [
+        "milf:unknown_artifact"
+      ],
+      "priority": 25
+    },
+    {
       "id": "milf_apotheosis_mythic",
       "texture": "tooltipoverhaul:textures/overlay/king_frame.png",
       "gradientType": "custom",
