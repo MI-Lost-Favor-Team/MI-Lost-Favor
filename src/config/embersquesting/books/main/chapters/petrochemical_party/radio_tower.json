@@ -11,18 +11,17 @@
   "tasks": [
     {
       "item": "immersiveengineering:radio_tower",
-      "type": "item",
-      "optional": true
+      "type": "item"
     },
     {
       "block": "immersiveengineering:radio_tower",
-      "type": "observe",
-      "optional": true
+      "type": "observe"
     },
     {
       "item": "milf:radio_tower_placer",
       "type": "item"
     }
   ],
+  "complete": "any",
   "shape": "diamond"
 }

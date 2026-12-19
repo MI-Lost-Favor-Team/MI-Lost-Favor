@@ -15,9 +15,14 @@
       "type": "item"
     },
     {
+      "block": "modern_industrialization:radio_transcriber",
+      "type": "observe"
+    },
+    {
       "item": "milf:radio_transcriber_placer",
       "type": "item"
     }
   ],
+  "complete": "any",
   "shape": "diamond"
 }

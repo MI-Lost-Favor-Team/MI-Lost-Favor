@@ -7,8 +7,9 @@
   "x": 26,
   "y": 30.5,
   "deps": {
-    "all": [
-      "when_dungeons_arise/q4a466ebb29c36ccd"
+    "any": [
+      "when_dungeons_arise/q4a466ebb29c36ccd",
+      "when_dungeons_arise/q5fbe128c3228af27"
     ]
   },
   "aliases": [

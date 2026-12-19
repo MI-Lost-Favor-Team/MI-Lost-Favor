@@ -11,7 +11,7 @@
           "  v v "
         ],
         [
-          " L    ",
+          "      ",
           "      ",
           "      "
         ]
@@ -20,7 +20,6 @@
         "V": "embers:fluid_vessel",
         "v": "embers:fluid_vessel",
         "E": "embers:fluid_extractor",
-        "L": "minecraft:lever[face=floor,facing=north,powered=true]",
         "P": "embers:fluid_pipe",
         "T": "embers:fluid_transfer[facing=south,filter=true]"
       },
