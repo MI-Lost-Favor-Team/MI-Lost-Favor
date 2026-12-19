@@ -4,8 +4,16 @@
     "<lang key=milf.quest.when_dungeons_arise.anglers_hat_2.desc>"
   ],
   "icon": "artifacts:anglers_hat{\"relics:data\":{abilities:{abilities:{catch:{lock:{breaks:5},points:0,stats:{chance:{initialQuality:3},heal:{initialQuality:1},max_casts:{initialQuality:7},treasure_chance:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}",
-  "x": 2,
-  "y": 30,
+  "x": 27.5,
+  "y": 33.5,
+  "deps": {
+    "all": [
+      "magic_step_i/starcatcher_rod"
+    ]
+  },
+  "aliases": [
+    "when_dungeons_arise/anglers_hat_2"
+  ],
   "tasks": [
     {
       "match_components": "none",
@@ -14,5 +22,6 @@
       "type": "item"
     }
   ],
-  "shape": "diamond"
+  "progression": "flexible",
+  "shape": "heart"
 }

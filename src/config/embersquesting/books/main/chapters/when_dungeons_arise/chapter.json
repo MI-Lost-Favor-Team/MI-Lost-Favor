@@ -96,18 +96,6 @@
       "width": 2.5714285,
       "height": 2.5714285,
       "content": {
-        "color": "#FF5577",
-        "opacity": 0.54901963,
-        "texture": "legendary_monsters:textures/particle/roar.png",
-        "type": "image"
-      },
-      "x": 4.214286,
-      "y": 13.214286
-    },
-    {
-      "width": 2.5714285,
-      "height": 2.5714285,
-      "content": {
         "color": "#B04CFF",
         "opacity": 0.54901963,
         "texture": "legendary_monsters:textures/particle/roar.png",
@@ -175,16 +163,6 @@
       },
       "x": 23.471428,
       "y": 26.471428
-    },
-    {
-      "width": 1.7142857,
-      "height": 1.7142857,
-      "content": {
-        "texture": "artifacts:textures/item/crystal_heart.png",
-        "type": "image"
-      },
-      "x": 4.642857,
-      "y": 13.642858
     },
     {
       "width": 1.7142857,
