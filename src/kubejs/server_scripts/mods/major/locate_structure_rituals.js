@@ -117,6 +117,20 @@ const locate_structure_rituals = [
         ]
     },
     {
+        name: "city_below", structure: "spectrum:city_below", items: [
+            "spectrum:moonstone_shard",
+            "spectrum:polished_blackslag",
+            "spectrum:ebony_noxcap_stem",
+        ]
+    },
+    {
+        name: "undergrowth_manor", structure: "spectrum:undergrowth_manor", items: [
+            "spectrum:moonstone_core",
+            "spectrum:nephrite_blossom_bulb",
+            "spectrum:moonstone_shard",
+        ]
+    },
+    {
         name: "fortress", structure: "betterfortresses:fortress", items: [
             "minecraft:nether_brick",
             "minecraft:nether_brick",
