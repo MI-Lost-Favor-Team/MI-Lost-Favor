@@ -153,6 +153,7 @@ ClientEvents.lang('ru_ru', event => {
     event.add('item.milf.unknown_artifact.common', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Обычный]", "#8F8F8F", "#E6E6E6")}`)
     event.add('item.milf.unknown_artifact.epic', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Эпический]", "#8E44AD", "#D7A8F0")}`)
     event.add('item.milf.unknown_artifact.mythic', `${MilfEffects.GRAD.custom("Неопознанный артефакт [Мифический]", "#FF8C00", "#FFE066")}`)
+    event.add('item.milf.unknown_artifact.meowthic', `${textAnimatorString(`Неопознанный артефакт ${MilfEffects.WIGGLE("[Мурифический]")}`, "grad", { colors: "F0913A,FFE8CC,FF9EC4", frequency: 0.5 })}`)
     event.add('milf.orb_of_the_forest.tooltip', 'Для применения сферы к топору держите сферу в основной руке, а любой топор — во второй и нажмите ПКМ')
     event.add('milf.money_pouch.tooltip', `Можно открыть с помощью ${MilfEffects.UP_DOWN("радиального меню")}, находясь в слоте для безделушек.`)
     event.add('milf.mi_pipe_recolor.tooltip', `Можно поменять тип используя ${MilfEffects.UP_DOWN("Chisel")}`)

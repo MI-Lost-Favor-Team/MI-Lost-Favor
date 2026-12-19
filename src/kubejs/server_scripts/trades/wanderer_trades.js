@@ -27,6 +27,19 @@ MoreJS.wandererTrades(event => {
         offer.maxUses = 10
     })
 
+    ARTIFACT_TIERS.meowthic.forEach(cat => {
+        event.addTrade(
+            2,
+            [
+                TradeItem.of("minecraft:cod", 3, 6),
+                Item.of("devices:gold_coin", 1),
+            ],
+            toUnknownArtifact(Item.of(cat))
+        ).transform((offer) => {
+            offer.maxUses = 1
+        })
+    })
+
     Ingredient.of("#milf:artifacts").itemIds.forEach(relicId => {
         event.addTrade(
             2,
@@ -39,5 +52,6 @@ MoreJS.wandererTrades(event => {
             offer.maxUses = 1
         })
     })
+
 })
 

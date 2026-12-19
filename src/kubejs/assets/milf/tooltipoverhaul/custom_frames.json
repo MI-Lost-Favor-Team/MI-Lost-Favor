@@ -851,6 +851,39 @@
       "tooltipAppearAnimation": "card"
     },
     {
+      "id": "milf_unknown_artifact_meowthic",
+      "texture": "tooltipoverhaul:textures/overlay/gummy_bear_frame.png",
+      "gradientType": "custom",
+      "borderType": "gradient",
+      "gradientColors": [
+        "#FFE8CC",
+        "#F0913A",
+        "#3A1F14"
+      ],
+      "dividerLineColor": "#FF9EC4",
+      "specialEffect": "hearts",
+      "effectsBehindText": true,
+      "effectSettings": {
+        "hearts": {
+          "colors": [
+            "#FF9EC4",
+            "#FFE8CC",
+            "#F0913A"
+          ]
+        }
+      },
+      "vignettes": [
+        "(ellipse, bottom_middle, #80553000, 0.6, 0, -30)"
+      ],
+      "items": [
+        "milf:unknown_artifact"
+      ],
+      "nbt": [
+        "minecraft:custom_data.tier=meowthic"
+      ],
+      "priority": 28
+    },
+    {
       "id": "milf_unknown_artifact_mythic",
       "texture": "tooltipoverhaul:textures/overlay/king_frame.png",
       "gradientType": "custom",

@@ -189,6 +189,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.milf.unknown_artifact.common', `${MilfEffects.GRAD.custom("Unidentified Artifact [Common]", "#8F8F8F", "#E6E6E6")}`)
     event.add('item.milf.unknown_artifact.epic', `${MilfEffects.GRAD.custom("Unidentified Artifact [Epic]", "#8E44AD", "#D7A8F0")}`)
     event.add('item.milf.unknown_artifact.mythic', `${MilfEffects.GRAD.custom("Unidentified Artifact [Mythic]", "#FF8C00", "#FFE066")}`)
+    event.add('item.milf.unknown_artifact.meowthic', `${textAnimatorString(`Unidentified Artifact ${MilfEffects.WIGGLE("[Meowthic]")}`, "grad", { colors: "F0913A,FFE8CC,FF9EC4", frequency: 0.5 })}`)
     event.add('milf.orb_of_the_forest.tooltip', 'To apply this orb to an axe, hold the orb in your main hand and any axe in your off hand and click RMB')
     event.add('milf.money_pouch.tooltip', `Can be opened with ${MilfEffects.UP_DOWN("radial menu")} while in the curio slot`)
     event.add('milf.mi_pipe_recolor.tooltip', `You can change the type using ${MilfEffects.UP_DOWN("Chisel")}`)

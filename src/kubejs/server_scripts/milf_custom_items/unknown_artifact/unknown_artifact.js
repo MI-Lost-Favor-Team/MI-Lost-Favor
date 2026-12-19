@@ -97,6 +97,13 @@ const ARTIFACT_TIERS = {
         "reliquified_ars_nouveau:whirling_broom",
         "reliquified_ars_nouveau:whirlisprig_petals",
         "reliquified_ars_nouveau:wing_of_the_wild_stalker",
+    ],
+    meowthic: [
+        "placeablemaxwell:maxwell",
+        "placeablemaxwell:mars",
+        "placeablemaxwell:valenok",
+        "placeablemaxwell:vasilisa",
+        "placeablemaxwell:poomba",
     ]
 }
 

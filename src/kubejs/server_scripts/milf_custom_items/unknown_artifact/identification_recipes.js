@@ -28,6 +28,33 @@ ServerEvents.recipes(event => {
         //     ["#minecraft:fishes", 4],
         //     ["minecraft:glow_ink_sac", 2]
         // ]
+        "placeablemaxwell:maxwell": [
+            ["minecraft:cod", 16],
+            ["minecraft:salmon", 8],
+            ["aquaculture:catfish", 1],
+            ["minecraft:string", 2]
+        ],
+        "placeablemaxwell:mars": [
+            ["minecraft:salmon", 12],
+            ["minecraft:tropical_fish", 8],
+            ["minecraft:pufferfish", 1],
+            ["minecraft:string", 2]
+        ],
+        "placeablemaxwell:valenok": [
+            ["minecraft:cod", 24],
+            ["aquaculture:goldfish", 4],
+            ["minecraft:string", 2]
+        ],
+        "placeablemaxwell:vasilisa": [
+            ["minecraft:tropical_fish", 12],
+            ["aquaculture:pink_salmon", 8],
+            ["minecraft:string", 2]
+        ],
+        "placeablemaxwell:poomba": [
+            ["#minecraft:fishes", 32],
+            ["minecraft:cake", 1],
+            ["minecraft:string", 2]
+        ]
     }
 
     const toInputs = steps => steps.map(step => ({
