@@ -60,7 +60,7 @@ ServerEvents.recipes(event => {
     })
 
     miMachineRecipe(event, {energy:2, time:200, machine:"modern_industrialization:mi_furnace",
-        inputItems:[[{tag:"c:cobblestones"}, 1]],
+        inputItems:[[{tag:"c:cobblestones/normal"}, 1]],
         outputItems:[[{item:"minecraft:stone"}, 1]]
     })
 
