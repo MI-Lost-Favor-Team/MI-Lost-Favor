@@ -476,6 +476,17 @@ ServerEvents.recipes(event => {
         result: 'milf:moonstone_table_core'
     })
 
+    event.custom({
+        type: "spectrum:anvil_crushing",
+        ingredient: [{ item: "apotheosis:gem" }],
+        crushedItemsPerPointOfDamage: 1,
+        experience: 0.1,
+        result: { id: "apotheosis:gem_dust", count: 1 },
+        particleEffectIdentifier: "enchanted_hit",
+        particleCount: 10,
+        soundEventIdentifier: "block.amethyst_block.break"
+    })
+
 })
 
 
