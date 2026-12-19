@@ -1128,6 +1128,8 @@ ServerEvents.recipes(event => {
         removeRecipe: true
     })
 
+    event.remove({ id: "ars_additions:wayfinder" })
+
     milfShaped(event, {
         pattern: [
             " P ",
