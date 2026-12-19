@@ -1,9 +1,14 @@
 {
   "title": "<lang key=block.ytech.tree_stump>",
   "description": [
-    "<lang key=milf.quest.first_steps.tree_stump.desc>"
+    "Can help you chop stuff into less intact stuff. Primarily logs into planks, planks into slabs, and slabs into sticks. ",
+    "",
+    "Put an item on it with RMB (you can take it back with Shift+RMB), then click the Chopping Block with the appropriate tool to start chopping, each hit will cost durability, and the closer you hit to the center, the more progress this hit will add. ",
+    "",
+    "Hitting right in the center immediately chops the item down and speeds up the pointer (up to 3x the normal speed). ",
+    "",
+    "You can place choppable items in the offhand prior to maniacal hand swinging to automatically refill the stump as you go ( •̀ ω •́ )✧"
   ],
-  "icon": "ytech:tree_stump",
   "x": 11.5,
   "y": 7.5,
   "deps": {
@@ -15,12 +20,11 @@
   "tasks": [
     {
       "optional": true,
-      "item": "ytech:tree_stump",
+      "item": "milf:chopping_block",
       "type": "item"
     },
     {
-      "icon": "ytech:tree_stump",
-      "block": "ytech:tree_stump",
+      "block": "milf:chopping_block",
       "type": "observe"
     }
   ],

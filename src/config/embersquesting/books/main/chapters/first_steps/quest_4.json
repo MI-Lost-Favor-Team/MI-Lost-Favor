@@ -1,0 +1,29 @@
+{
+  "title": "",
+  "x": 11.5,
+  "y": 9,
+  "deps": {
+    "all": [
+      "first_steps/tree_stump"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:stick",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "milf:twig",
+      "count": 7,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:oak_slab",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "heart"
+}

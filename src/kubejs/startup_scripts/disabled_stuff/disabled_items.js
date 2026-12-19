@@ -5,6 +5,9 @@ global.disabledItems = [
     //#region AE
     new DisabledItemBuilder("extendedae:silicon_block"),
     new DisabledItemBuilder("ae2:sky_stone_tank"),
+    new DisabledItemBuilder("megacells:sky_osmium_block"),
+    new DisabledItemBuilder("megacells:sky_osmium_ingot"),
+
     //#endregion
 
     //#region MI

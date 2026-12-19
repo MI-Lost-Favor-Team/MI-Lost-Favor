@@ -729,7 +729,7 @@ ServerEvents.recipes(event => {
             [{ fluid: "minecraft:water" }, 1]
         ],
         outputFluids: [
-            [{ fluid: "modern_industrialization:steam" }, 1]
+            [{ fluid: "modern_industrialization:steam" }, 8]
         ]
     })
 
@@ -2606,7 +2606,7 @@ ServerEvents.recipes(event => {
 
         },
         outputItems: [[{ id: "embers:ashen_goggles" }, 1]],
-        removeRecipe: true
+        removeRecipeType: "minecraft:crafting_shaped"
     })
 
     milfShaped(event, {
@@ -2623,7 +2623,7 @@ ServerEvents.recipes(event => {
 
         },
         outputItems: [[{ id: "embers:ashen_cloak" }, 1]],
-        removeRecipe: true
+        removeRecipeType: "minecraft:crafting_shaped"
     })
 
     milfShaped(event, {
@@ -2639,7 +2639,7 @@ ServerEvents.recipes(event => {
 
         },
         outputItems: [[{ id: "embers:ashen_leggings" }, 1]],
-        removeRecipe: true
+        removeRecipeType: "minecraft:crafting_shaped"
     })
 
     milfShaped(event, {
@@ -2655,7 +2655,7 @@ ServerEvents.recipes(event => {
 
         },
         outputItems: [[{ id: "embers:ashen_boots" }, 1]],
-        removeRecipe: true
+        removeRecipeType: "minecraft:crafting_shaped"
     })
 
     milfShaped(event, {

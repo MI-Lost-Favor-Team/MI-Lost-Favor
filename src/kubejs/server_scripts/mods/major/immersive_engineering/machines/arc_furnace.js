@@ -90,9 +90,8 @@ ServerEvents.recipes(event => {
 
     ieArcFurnaceCraft(event,{
         inputItems:[
-            [{ "tag": "minecraft:smelts_to_glass"}, 6],
+            [{ "item": "ae2:quartz_glass"}, 6],
             [{"tag": "c:dusts/certus_quartz"}, 3],
-            [{"tag": "c:dusts/quartz"}, 2],
             [{"item": "spectrum:shimmerstone_gem"}, 3]
         ],
         outputItems:[

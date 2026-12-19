@@ -299,20 +299,6 @@ ServerEvents.recipes(event => {
         removeRecipe: true
     })
 
-    yTechShaped(event, {
-        pattern: [
-            ' ST',
-            ' #S',
-            '   '
-        ],
-        key: {
-            "#": { "tag": "minecraft:axes" },
-            T: { "item": "ytech:grass_twine" },
-            S: { "tag": "milf:sticks" }
-        },
-        outputItems: [[{ id: "ytech:crafting_workspace" }, 1]],
-        removeRecipe: true
-    })
 
     yTechShaped(event, {
         pattern: [
@@ -398,18 +384,6 @@ ServerEvents.recipes(event => {
     // })
 
 
-    milfShaped(event, {
-        pattern: [
-            "QQ",
-            "WW"
-        ],
-        key: {
-            Q: { item: "immersiveengineering:hemp_fiber" },
-            W: { item: "minecraft:stick" }
-        },
-        outputItems: [[{ id: "ytech:crafting_workspace" }, 2]],
-        //removeRecipeType:"minecraft:crafting_shaped"
-    })
 
     milfShaped(event, {
         pattern: [
@@ -743,20 +717,6 @@ ServerEvents.recipes(event => {
         removeRecipe: true
     })
 
-    milfShaped(event, {
-        pattern: [
-            "   ",
-            "SSS",
-            "B B"
-        ],
-        key: {
-            B: { item: "ytech:wooden_bolt" },
-            S: { item: "minecraft:stick" },
-
-        },
-        outputItems: [[{ id: "ytech:crafting_workspace" }, 1]],
-        removeRecipe: true
-    })
 
     // milfShapeless(event, {
     //     inputItems: [
@@ -801,6 +761,9 @@ milfDisableRecipesById([
     "ytech:unlit_torch",
     "ytech:unfired_brick",
     "ytech:torch",
-    "ytech:soul_torch"
+    "ytech:soul_torch",
+    "ytech:oak_tanning_rack",
+    "ytech:tree_stump",
+    "ytech:crafting_workspace"
     
 ])

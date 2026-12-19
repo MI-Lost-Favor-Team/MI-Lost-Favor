@@ -41,8 +41,16 @@ function milfShaped(event, args){
 }
 
 function queueOrRemove(event, queue, filter) {
-    if (queue) queue.push(filter)
-    else event.remove(filter)
+
+
+    // if (queue){ 
+    //     queue.push(filter)
+    // } else {
+        
+    // }
+
+
+    event.remove(filter)
 }
 
 function flushRemoveQueue(event, queue) {

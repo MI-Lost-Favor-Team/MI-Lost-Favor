@@ -851,6 +851,49 @@ ServerEvents.recipes(event => {
     //     })
     // })
 
+    // milfShaped(event, {
+    //     pattern: [
+    //         "QQ",
+    //         "WW"
+    //     ],
+    //     key: {
+    //         Q: { item: "immersiveengineering:hemp_fiber" },
+    //         W: { item: "minecraft:stick" }
+    //     },
+    //     outputItems: [[{ id: "milf:crafting_platform" }, 2]],
+    //     //removeRecipeType:"minecraft:crafting_shaped"
+    // })
+
+    yTechShaped(event, {
+        pattern: [
+            ' ST',
+            ' #S',
+            '   '
+        ],
+        key: {
+            "#": { "tag": "minecraft:axes" },
+            T: { "item": "ytech:grass_twine" },
+            S: { "tag": "milf:sticks" }
+        },
+        outputItems: [[{ id: "milf:crafting_platform" }, 1]],
+        removeRecipe: true
+    })
+
+    // milfShaped(event, {
+    //     pattern: [
+    //         "   ",
+    //         "SSS",
+    //         "B B"
+    //     ],
+    //     key: {
+    //         B: { item: "ytech:wooden_bolt" },
+    //         S: { item: "minecraft:stick" },
+
+    //     },
+    //     outputItems: [[{ id: "milf:crafting_platform" }, 1]],
+    //     removeRecipe: true
+    // })
+
     yTechShaped(event, {
         pattern: [
             "SSB",
@@ -1040,17 +1083,32 @@ ServerEvents.recipes(event => {
         pattern: [
             "  R",
             "HR ",
-            "FCB",
+            "FHB",
+        ],
+        key: {
+            "F": { "item": "milf:reality_destabilizer" },
+            "R": { "item": "modern_industrialization:silver_rod" },
+            "H": { "item": "modern_industrialization:steel_ring" },
+            "B": { "item": "extended_industrialization:silver_curved_plate" },
+
+        },
+        outputItems: [[{ id: "milf:ms_s_second_order" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "RBF",
+            "BCB",
+            "FBR",
         ],
         key: {
             "C": { "item": "modern_industrialization:digital_circuit" },
             "F": { "item": "modern_industrialization:he_mox_fuel_rod" },
             "R": { "item": "modern_industrialization:silver_rod" },
-            "H": { "item": "modern_industrialization:small_heat_exchanger" },
             "B": { "item": "modern_industrialization:stainless_steel_curved_plate" },
 
         },
-        outputItems: [[{ id: "milf:ms_s_second_order" }, 1]]
+        outputItems: [[{ id: "milf:reality_destabilizer" }, 1]]
     })
 
     milfShaped(event, {

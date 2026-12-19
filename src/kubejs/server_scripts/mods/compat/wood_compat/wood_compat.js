@@ -16,7 +16,7 @@ ServerEvents.recipes(event => {
 
         let ingredients = rJSON.ingredients
         let result = rJSON.result        
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
 
         yTechShapeless(event, {
@@ -46,7 +46,7 @@ ServerEvents.recipes(event => {
             compatOff: true
         })
 
-        ytechChoppingCraft(event,{
+        milfChoppingBlockRecipe(event,{
             inputItems:[ingredients],
             outputItems:[[{id:result.id}, 2]],
             tool: {tag : "minecraft:axes"},
@@ -60,7 +60,7 @@ ServerEvents.recipes(event => {
             inputItems: [ingredients],
             outputItems: [[{item:result.id}, 6]],
             removeQueue: woodRemoveQueue,
-            removeRecipeType:"modern_industrialization:cutting_machine",
+            //removeRecipeType:"modern_industrialization:cutting_machine",
         })
         
     })
@@ -95,7 +95,7 @@ ServerEvents.recipes(event => {
             compatOff: true
         })
 
-        ytechChoppingCraft(event, {
+        milfChoppingBlockRecipe(event, {
             inputItems: [[{ tag: logTag }]],
             outputItems: [[{ id: planks }, 2]],
             tool: { tag: "minecraft:axes" },
@@ -120,7 +120,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
@@ -134,7 +134,7 @@ ServerEvents.recipes(event => {
             compatOff:true
         })        
 
-        ytechChoppingCraft(event, {
+        milfChoppingBlockRecipe(event, {
             inputItems: [[input, 1]],
             outputItems: [[{ id: result.id }, 2]],
             tool: { tag: "minecraft:axes" }
@@ -179,7 +179,7 @@ ServerEvents.recipes(event => {
             compatOff: true
         })
 
-        ytechChoppingCraft(event, {
+        milfChoppingBlockRecipe(event, {
             inputItems: [[{ item: planksId }, 1]],
             outputItems: [[{ id: slabId }, 2]],
             tool: { tag: "minecraft:axes" },
@@ -220,7 +220,7 @@ ServerEvents.recipes(event => {
 
         
         if (!woodRemovedResults[result.id] && !addedVanillaWoodTypes.contains(input.item)){
-            ytechChoppingCraft(event, {
+            milfChoppingBlockRecipe(event, {
                 inputItems: [[input, 1]],
                 outputItems: [[{ id: result.id }, 2]],
                 tool: { tag: "minecraft:axes" },
@@ -246,7 +246,7 @@ ServerEvents.recipes(event => {
             })
 
             addedVanillaWoodTypes.add(input.item)
-            woodRemovedResults[result.id] = true
+            //woodRemovedResults[result.id] = true
         }
 
     })
@@ -298,7 +298,7 @@ ServerEvents.recipes(event => {
             })
 
             addedVanillaWoodTypes.add(input.tag)
-            woodRemovedResults[result.id] = true
+            //woodRemovedResults[result.id] = true
         }
 
     })
@@ -326,7 +326,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
@@ -366,7 +366,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         //console.log(rJSON);
         let input
@@ -409,7 +409,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
@@ -437,7 +437,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
@@ -466,7 +466,7 @@ ServerEvents.recipes(event => {
         //console.log(recipe.getOriginalRecipe().getIngredients().getFirst().getTagKey());
         let rJSON = JSON.parse(recipe.json)
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
         let input = Object.values(rJSON.key)[0]
         if(Array.isArray(input)) input = input[0]
@@ -496,7 +496,7 @@ ServerEvents.recipes(event => {
         let rJSON = JSON.parse(recipe.json)
         let ingredients = rJSON.ingredients
         let result = rJSON.result
-        if (woodRemovedResults[result.id]) return
+        //if (woodRemovedResults[result.id]) return
         woodRemovedResults[result.id] = true
                 
         yTechShapeless(event, {
@@ -588,7 +588,13 @@ ServerEvents.recipes(event => {
             }
 
             recipe.remove()
-            event.custom(originalJson)
+
+            if (type == "ytech:chopping"){
+
+            } else {
+                event.custom(originalJson)
+            }
+
         })
 
         event.forEachRecipe({
@@ -624,7 +630,17 @@ ServerEvents.recipes(event => {
             }
 
             recipe.remove()
-            event.custom(originalJson)
+            if (type == "ytech:chopping") {
+                milfChoppingBlockRecipe(event, {
+                    tool: originalJson.tool,
+                    inputItems: [[originalJson.ingredient]],
+                    outputItems: [[originalJson.result, originalJson.result.count]],
+                    compatOff:true
+                })
+            } else {
+                event.custom(originalJson)
+
+            }
         })
     })
 

@@ -22,15 +22,15 @@ ServerEvents.recipes(event => {
     /**
      * @param {WorkspaceRecipeArgs} args
      */
-    function yTechWorkspaceRecipe(event, args) {
+    function milfCraftingPlatformRecipe(event, args) {
         let recipe = {
-            type: "ytech:workspace_crafting",
+            type: "milf:crafting_platform",
             key: Object.assign({}, args.key, args.materialset?.key),
-            pattern: {
-                top: args.pattern[0],
-                middle: args.pattern[1],
-                bottom: args.pattern[2]
-            },
+            
+            top: args.pattern[0],
+            middle: args.pattern[1],
+            bottom: args.pattern[2],
+            
             result: Object.assign({}, args.outputItems[0][0], { count: args.outputItems[0][1] || 1 }),
             tool: args.tool || { tag: "c:hammers" }
         }
@@ -175,7 +175,7 @@ ServerEvents.recipes(event => {
                 this.args
             )
 
-            yTechWorkspaceRecipe(event, args)
+            milfCraftingPlatformRecipe(event, args)
 
             changedItemIds.add(outputId)
 
@@ -425,10 +425,10 @@ ServerEvents.recipes(event => {
     )
 
     builders.push(
-        new WorkspaceRecipeBuilder("ytech:tree_stump")
+        new WorkspaceRecipeBuilder("milf:chopping_block")
             .top(plane => plane.center("L").sides("T"))
             .middle(plane => plane.center("L").sides("T"))
-            .bottom(plane => plane.fill("P"))
+            .bottom(plane => plane.fill("P").corners("T"))
             .setKey({
                 P: { item: "minecraft:cobblestone" },
                 L: { tag: "minecraft:logs" },
@@ -602,7 +602,7 @@ ServerEvents.recipes(event => {
             let patternObject = rjson.pattern
             let pattern = [patternObject.top, patternObject.middle, patternObject.bottom]
 
-            yTechWorkspaceRecipe(event, {
+            milfCraftingPlatformRecipe(event, {
                 pattern: pattern,
                 key: key,
                 tool: tool,
