@@ -9,6 +9,7 @@ ServerEvents.recipes(event => {
     ]})
 
     event.forEachRecipe({ type: 'minecraft:smelting' }, kubeRecipe => {
+        if (String(kubeRecipe.id).startsWith("neovitae:materials/")) return
         let { originalRecipeResult: result, originalRecipeIngredients: ingredients } = kubeRecipe;
         const hasIngredients = Array.isArray(ingredients) ? ingredients.length > 0 : !!ingredients;
         const hasResult = result && result.item && result.item !== 'minecraft:air' && (result.count === undefined || result.count > 0);
