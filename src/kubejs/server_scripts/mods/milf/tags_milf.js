@@ -25,6 +25,26 @@ ServerEvents.tags('item', event => {
 
     event.add("milf:ropes", ['#c:ropes', 'ytech:grass_twine',])
 
+    event.add("milf:eccentrictome_books", [
+        "animusnv:guide_book",
+        "eidolon_repraised:codex",
+        "embers:ancient_codex",
+        "embersquesting:quest_book",
+        "enigmaticlegacyplus:the_acknowledgment",
+        "fdbosses:qliphothic_codex",
+        "gaze:encyclopedia_unveiled",
+        "hexerei:book_of_shadows",
+        "malum:encyclopedia_arcana",
+        "malum:encyclopedia_esoterica",
+        "modopedia:book",
+        "neovitae:guide_book",
+        "risus:researchers_notes",
+        "spectrum:guidebook",
+        "starcatcher:starcatcher_guide",
+        "tempad:knowledge_projector",
+        "yet_another_industrialization:guidebook"
+    ])
+
     event.add("c:hammers", ['milf:stone_hammer',])
 
     global.oresWithSamples.forEach(entry => {
