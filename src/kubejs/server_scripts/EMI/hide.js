@@ -163,4 +163,5 @@ RecipeViewerEvents.removeRecipes(event => {
     event.remove('enigmaticlegacyplus:recall_potion.to.twisted_potion');
     event.remove('emi:/brewing/neoforge/enigmaticlegacyplus/recall_potion/enigmaticlegacyplus/twisted_heart/enigmaticlegacyplus/twisted_potion');
     event.remove('toomanyrecipeviewers:/enigmaticlegacyplus/recall_potion.to.twisted_potion');
+    event.remove('apotheosis:/gem_dust_info');
 });
