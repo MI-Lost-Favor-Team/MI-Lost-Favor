@@ -39,6 +39,7 @@ Object.keys(atlasBlocks).forEach(blockId => {
         if (String(event.hand) != "MAIN_HAND") return
 
         let player = event.player
+        if (!player.mainHandItem.empty) return
         let block = event.block
 
         let data = {
