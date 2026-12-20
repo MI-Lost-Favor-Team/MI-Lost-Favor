@@ -49,6 +49,7 @@ let $SpawnEggItem = Java.loadClass("net.minecraft.world.item.SpawnEggItem")
 let $BlockItem = Java.loadClass("net.minecraft.world.item.BlockItem")
 let $InfestedBlock = Java.loadClass("net.minecraft.world.level.block.InfestedBlock")
 let $BasePressurePlateBlock = Java.loadClass("net.minecraft.world.level.block.BasePressurePlateBlock")
+let $IEMultiblockPartBlock = Java.loadClass("blusunrize.immersiveengineering.api.multiblocks.blocks.registry.MultiblockPartBlock")
 
 
 let $TooltipHandler = Java.loadClass("auviotre.enigmatic.legacy.handlers.TooltipHandler")

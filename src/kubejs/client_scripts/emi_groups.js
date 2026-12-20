@@ -7,12 +7,79 @@ function emixxGroupTitle(entry) {
         .join(" ")
 }
 
+let emixxDyeColors = [
+    "white",
+    "orange",
+    "magenta",
+    "light_blue",
+    "yellow",
+    "lime",
+    "pink",
+    "gray",
+    "light_gray",
+    "cyan",
+    "purple",
+    "blue",
+    "brown",
+    "green",
+    "red",
+    "black",
+]
+
+let emixxWoods = [
+    "oak",
+    "spruce",
+    "birch",
+    "jungle",
+    "acacia",
+    "dark_oak",
+    "mangrove",
+    "cherry",
+    "bamboo",
+    "crimson",
+    "warped",
+    "pale_oak",
+]
+
+function emixxVariantIds(entry) {
+    let variants = []
+    if (entry.type === "colors") variants = variants.concat(emixxDyeColors)
+    if (entry.type === "woods" || entry.woods) variants = variants.concat(emixxWoods)
+    let ids = variants.map((variant) =>
+        entry.position === "prefix" ? `${entry.namespace}:${variant}_${entry.item}` : `${entry.namespace}:${entry.item}_${variant}`
+    )
+    ids.push(`${entry.namespace}:${entry.item}`)
+    ids = ids.concat(entry.extra || []).filter((id) => Item.exists(id))
+    if (entry.tag) ids.push(`#${entry.tag}`)
+    return ids
+}
+
+function emixxItemIdsMatching(regex) {
+    let ids = []
+    for (let key of $BuiltInRegistries.ITEM.keySet()) {
+        let id = String(key)
+        if (regex.test(id)) ids.push(id)
+    }
+    return ids
+}
+
 function emixxItemIdsWhere(test) {
     let ids = []
     for (let item of $BuiltInRegistries.ITEM) {
         if (test(item)) ids.push(String($BuiltInRegistries.ITEM.getKey(item)))
     }
     return ids
+}
+
+function emixxMultitoolIds() {
+    let tools = ["#minecraft:axes", "#minecraft:pickaxes", "#minecraft:shovels", "#minecraft:hoes", "#minecraft:swords"]
+    let counts = {}
+    for (let tag of tools) {
+        for (let id of Ingredient.of(tag).itemIds) {
+            counts[id] = (counts[id] || 0) + 1
+        }
+    }
+    return Object.keys(counts).filter((id) => counts[id] >= 2)
 }
 
 let emixxClassGroups = [
@@ -32,11 +99,25 @@ let emixxClassGroups = [
         title: "Pressure Plates",
         test: (item) => item instanceof $BlockItem && item.block instanceof $BasePressurePlateBlock,
     },
+    {
+        mod: "milf",
+        name: "ie_multiblocks",
+        title: "IE Multiblocks",
+        test: (item) => item instanceof $BlockItem && item.block instanceof $IEMultiblockPartBlock,
+    },
 ]
 
 RecipeViewerEvents.groupEntries("item", (event) => {
+    event.group(emixxMultitoolIds(), "milf:multitools", "Multitools")
+
     for (let entry of global.emixxGroups) {
-        let filter = entry.type === "tag" ? `#${entry.tag}` : entry.items
+        let filter = entry.items
+        if (entry.type === "tag") filter = `#${entry.tag}`
+        if (entry.type === "colors" || entry.type === "woods") filter = emixxVariantIds(entry)
+        if (entry.type === "pattern") {
+            filter = emixxItemIdsMatching(new RegExp(entry.regex))
+            if (entry.tag) filter.push(`#${entry.tag}`)
+        }
         event.group(filter, `${entry.mod || "milf"}:${entry.name}`, emixxGroupTitle(entry))
     }
 

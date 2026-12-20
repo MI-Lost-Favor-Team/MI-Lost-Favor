@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "milf:mob_effects",
+  "name": {
+    "translate": "milf.group.mob_effects",
+    "fallback": "Mob Effects"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "emiffect",
+    "tag": "milf:mob_effects"
+  }
+}
