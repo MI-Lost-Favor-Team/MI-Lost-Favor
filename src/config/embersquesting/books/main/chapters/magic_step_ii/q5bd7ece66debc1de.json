@@ -1,5 +1,8 @@
 {
   "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.q5bd7ece66debc1de.desc>"
+  ],
   "x": 56.97,
   "y": 25.53,
   "deps": {
@@ -11,8 +14,16 @@
     {
       "advancement": "spectrum:lategame/collect_pure_resource",
       "type": "advancement"
+    },
+    {
+      "tag": "spectrum:pure_resources",
+      "type": "item",
+      "title": "Any Pure Resource Cluster"
     }
   ],
+  "complete": {
+    "min": 2
+  },
   "shape": "circle",
   "lines_out": "hover"
 }

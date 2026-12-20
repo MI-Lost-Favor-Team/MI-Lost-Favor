@@ -883,6 +883,7 @@
   "milf.quest.magic_step_ii.crude_scythe.desc": "<keyword>Scythe</keyword> has <property>unique enchantments</property> - try enchanting it!",
   "milf.quest.magic_step_ii.crystal_apothecary.desc": "<keyword>Crystal Apothecary</keyword> automatically <positive>collects gemstone clusters</positive>. Anything - §6Topaz§r, §5Amethyst§r, <property>Certus Quartz</property> etc. It doesn't even need to be loaded!§r",
   "milf.quest.magic_step_ii.crystallarieum.desc": "One of the most important blocks for further progression. Learn more about how to use it by reading the Spectrum book!",
+  "milf.quest.magic_step_ii.q5bd7ece66debc1de.desc": "This quest is an <keyword>advancement</keyword> from <magic>Spectrum</magic>: <named>Same, but Different</named>.\n\nGet any <aqua>Pure Resource Cluster</aqua> - they <pulse base=0.6 amplitude=1.2>gleam</pulse> far brighter than ordinary ore scraps.\n\nIt <warning>only counts</warning> once you have earned <named>Spectrum - Turn to Purity</named>.",
   "milf.quest.magic_step_ii.deny_scroll.desc": "The <keyword>Deny Scroll</keyword> works as a blacklist for your <keyword>Starbuncle</keyword> - opposite of the Allow Scroll, it will pick up and move any item that is NOT on the scroll's list.",
   "milf.quest.magic_step_ii.doombloom_seed.desc": "Oopsie-daisy of the Deeper Down",
   "milf.quest.magic_step_ii.dragonbone_chunk.desc": "Crack the bone!",

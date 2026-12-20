@@ -883,6 +883,7 @@
   "milf.quest.magic_step_ii.crude_scythe.desc": "<keyword>Scythe</keyword> имеет <property>уникальные зачарования</property>, попробуйте её зачаровать!",
   "milf.quest.magic_step_ii.crystal_apothecary.desc": "Лучший помощник, сборщика кристаллов!\n\nДанный блок автоматический собирает выращенные кристаллы, например выращенный кристалл §5аметиста§r в жеоде!§r\n\nДанный блок очень сильно поможет вам в будущем!",
   "milf.quest.magic_step_ii.crystallarieum.desc": "Один из важнейших блоков для дальнейшей прогрессии. Более подробные инструкции, как с ним взаимодействовать, можно прочитать в книге!",
+  "milf.quest.magic_step_ii.q5bd7ece66debc1de.desc": "Этот квест - <keyword>достижение</keyword> из <magic>Spectrum</magic>: <named>Вы не понимаете, это другое</named>.\n\nДобудьте любую <aqua>друзу чистых ресурсов</aqua> - они <pulse base=0.6 amplitude=1.2>блестят</pulse> куда ярче обычных кусков руды.\n\nЗасчитывается оно <warning>только после</warning> достижения <named>Spectrum - Возвращение веры</named>.",
   "milf.quest.magic_step_ii.deny_scroll.desc": "<keyword>Deny Scroll</keyword> работает как чёрный список для вашего <keyword>Старбанкла</keyword> - в отличие от Allow Scroll, он будет забирать и переносить любой предмет, которого НЕТ в списке свитка.",
   "milf.quest.magic_step_ii.doombloom_seed.desc": "Оплошность из Глубин",
   "milf.quest.magic_step_ii.dragonbone_chunk.desc": "Расколите кость!",
