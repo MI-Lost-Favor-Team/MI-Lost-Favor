@@ -1,0 +1,10 @@
+{
+  "default_cycle_time": {
+    "value": 9000
+  },
+  "ignored_namespaces": {
+    "value": [
+      "tipsmod"
+    ]
+  }
+}
