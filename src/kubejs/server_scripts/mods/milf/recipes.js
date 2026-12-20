@@ -787,6 +787,15 @@ ServerEvents.recipes(event => {
         maxHit: 0.9
     })
 
+    milfAnvilRecipe(event, {
+        inputItems: [
+            [{ tag: "milf:artifacts" }],
+        ],
+        outputItems: [
+            [{ id: "milf:artifact_dust" }],
+        ],
+    })
+
     //#endregion
 
     //region kiln
@@ -1305,7 +1314,7 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 2, time: 100, machine: "modern_industrialization:macerator",
         inputItems: [[{ tag: "milf:artifacts" }]],
-        outputItems: [[{ id: "milf:artifact_dust" }, 1, 0.3]],
+        outputItems: [[{ id: "milf:artifact_dust" }, 1]],
     })
 
     customWorktable(event, {
