@@ -27,6 +27,11 @@ let atlasBlocks = {
         color: 0x4FB8E0
     },
 
+    "spectrum:budding_moonstone": {
+        icon: "embersatlas:diamond",
+        color: 0xE8E4F0
+    },
+
 }
 
 
