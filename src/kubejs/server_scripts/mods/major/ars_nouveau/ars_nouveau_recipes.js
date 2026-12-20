@@ -1143,4 +1143,22 @@ ServerEvents.recipes(event => {
         outputItems: [[{ id: "ars_additions:wayfinder" }, 1]]
     })
 
+
+    milfShapeless(event, {
+        inputItems: [
+            [{ "item": "ars_nouveau:repository" }, 1],
+            [{ "item": "enchanted:whiff_of_magic" }, 1],
+        ],
+        outputItems: [[{ "id": "ars_nouveau:repository_controller" }]],
+        removeRecipe: true
+    })
+
+    milfShapeless(event, {
+        inputItems: [
+            [{ "item": "eidolon_repraised:parchment" }, 1],
+            [{ "item": "enchanted:whiff_of_magic" }, 1],
+        ],
+        outputItems: [[{ "id": "ars_nouveau:blank_parchment" }]],
+        removeRecipeType: "minecraft:crafting_shaped"
+    })
 })
