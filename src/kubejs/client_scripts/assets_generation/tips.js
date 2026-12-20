@@ -92,6 +92,16 @@ const MILF_TIPS = [
         en: "The map only works while the <keyword>Atlas</keyword> is in your inventory. Without it, new terrain isn't recorded."
     },
     {
+        id: "atlas_block_markers", kind: "hotkey",
+        ru: "<keyword>ПКМ</keyword> пустой рукой по <blood>спавнеру</blood>, <magic>цветущему аметисту, цитрину, топазу, лунокамню</magic> или <nature>образцу руды</nature> отмечает его на карте <keyword>Атласа</keyword>. На метке спавнера будет видно, какого моба он призывает. <keyword>Shift + ПКМ</keyword> <warning>убирает</warning> метку.",
+        en: "<keyword>RMB</keyword> with an empty hand on a <blood>spawner</blood>, <magic>budding amethyst, citrine, topaz, moonstone</magic> or an <nature>ore sample</nature> marks it on the <keyword>Atlas</keyword> map. A spawner's marker shows which mob it summons. <keyword>Shift + RMB</keyword> <warning>removes</warning> the marker."
+    },
+    {
+        id: "atlas_node_markers", kind: "tip",
+        ru: "Изученный <keyword>таумометром</keyword> <magic>узел ауры</magic> <wave amplitude=0.5 frequency=0.3>сам ложится на карту</wave> <keyword>Атласа</keyword>, вместе с типом и аспектами. Метка потерялась? Наденьте <property>очки откровения</property> и нажмите по узлу <keyword>ПКМ</keyword>.",
+        en: "An <magic>aura node</magic> studied with a <keyword>thaumometer</keyword> <wave amplitude=0.5 frequency=0.3>maps itself</wave> on the <keyword>Atlas</keyword>, type and aspects included. Lost the marker? Put on <property>Goggles of Revealing</property> and <keyword>RMB</keyword> the node."
+    },
+    {
         id: "little_joys", kind: "tip",
         ru: "Заметили на земле метку-крестик? Это <nature>место для раскопок</nature> - разройте его, там спрятан небольшой клад. А если при сборе урожая вокруг вдруг <wiggle amplitude=0.5 frequency=1.0 phase=1.0>рассыпалась добыча</wiggle> - успейте подобрать всё, пока не вышло время.",
         en: "See a cross mark on the ground? That's a <nature>dig spot</nature> - dig it up for a small treasure. And if your harvest suddenly <wiggle amplitude=0.5 frequency=1.0 phase=1.0>scatters loot</wiggle> all around, grab every drop before time runs out."
