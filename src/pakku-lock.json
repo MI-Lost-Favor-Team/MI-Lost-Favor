@@ -3096,7 +3096,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "chunkloaders-1.2.9-neoforge-mc1.21.jar",
+                    "file_name": "chunkloaders-1.3.0-neoforge-mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -3105,19 +3105,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6832/703/chunkloaders-1.2.9-neoforge-mc1.21.jar",
-                    "id": "6832703",
+                    "url": "https://edge.forgecdn.net/files/10457/869/chunkloaders-1.3.0-neoforge-mc1.21.jar",
+                    "id": "10457869",
                     "parent_id": "402924",
                     "hashes": {
-                        "sha1": "2023e5176f180e56a6769c7f5518ff3dd2c6ade6",
-                        "md5": "bbcf86deeeaf92a37463251051caa6d0"
+                        "sha1": "af42e0946a5f30bd792ee5009237b905cf3a47b2",
+                        "md5": "490f1dba976e1730afdf01621edaf40d"
                     },
                     "required_dependencies": [
                         "438332",
                         "454372"
                     ],
-                    "size": 146058,
-                    "date_published": "2025-07-31T15:26:48.740Z"
+                    "size": 147619,
+                    "date_published": "2026-12-20T01:22:38.090Z"
                 }
             ]
         },
@@ -10363,7 +10363,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.9.0.jar",
+                    "file_name": "milfcore-0.10.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10371,25 +10371,25 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10434/561/milfcore-0.9.0.jar",
-                    "id": "10434561",
+                    "url": "https://edge.forgecdn.net/files/10457/910/milfcore-0.10.0.jar",
+                    "id": "10457910",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "a0b3da989258fb79df1b4bc40cf4122931e0b1fd",
-                        "md5": "227d21106ecbe994a34e5c849a712032"
+                        "sha1": "e7f23e020e435c4c4fdc0a8c3e1d3fb78861e6fb",
+                        "md5": "9076cf4b023d12025c48cecd5862d238"
                     },
                     "required_dependencies": [
-                        "1120180",
-                        "694962",
                         "580555",
-                        "309927",
-                        "1579725",
+                        "1816311",
                         "401955",
-                        "1082085",
-                        "1816311"
+                        "1579725",
+                        "1120180",
+                        "309927",
+                        "694962",
+                        "1082085"
                     ],
-                    "size": 389504,
-                    "date_published": "2026-12-19T11:25:03.130Z"
+                    "size": 435340,
+                    "date_published": "2026-12-20T01:26:18.083Z"
                 }
             ]
         },
