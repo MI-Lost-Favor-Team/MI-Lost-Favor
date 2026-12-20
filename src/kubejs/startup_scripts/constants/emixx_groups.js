@@ -2,12 +2,12 @@
  * Collapsible Groups
  *
  * Tag group - creates a group from a tag, optionally merging sources into it:
- * { type: "tag", name: string, tag: string, sources?: string[] }
+ * { type: "tag", name: string, tag: string, sources?: string[], title?: string }
  *
  * Item group - a plain list of items without creating a tag:
- * { type: "group", name: string, items: string[] }
+ * { type: "group", name: string, items: string[], title?: string }
  * 
- * Override with "mod" (default is "milf")
+ * Override with "mod" (default is "milf"); "title" overrides the generated display name
  * 
  */
 global.emixxGroups = [
@@ -257,5 +257,97 @@ global.emixxGroups = [
     { type: "tag", name: "chipped_warped_fungus", tag: "chipped:warped_fungus" },
     { type: "tag", name: "chipped_warped_stem", tag: "chipped:warped_stem" },
     { type: "tag", name: "chipped_warped_wart_block", tag: "chipped:warped_wart_block" },
-]
 
+    { type: "group", mod: "minecraft", name: "suspicious_stews", title: "Suspicious Stews", items: ["minecraft:suspicious_stew"] },
+    { type: "tag", mod: "c", name: "buckets", title: "Buckets", tag: "c:buckets" },
+    { type: "tag", mod: "c", name: "concrete_powders", title: "Concrete Powder", tag: "c:concrete_powders" },
+    { type: "tag", mod: "c", name: "concretes", title: "Concrete", tag: "c:concretes" },
+    { type: "tag", mod: "c", name: "dusts", title: "Dusts", tag: "c:dusts" },
+    { type: "tag", mod: "c", name: "dyes", title: "Dyes", tag: "c:dyes" },
+    { type: "tag", mod: "c", name: "foods", title: "Food", tag: "c:foods" },
+    { type: "tag", mod: "c", name: "glass_blocks", title: "Glass Blocks", tag: "c:glass_blocks" },
+    { type: "tag", mod: "c", name: "glass_panes", title: "Glass Panes", tag: "c:glass_panes" },
+    { type: "tag", mod: "c", name: "glazed_terracottas", title: "Glazed Terracotta", tag: "c:glazed_terracottas" },
+    { type: "tag", mod: "c", name: "ingots", title: "Ingots", tag: "c:ingots" },
+    { type: "tag", mod: "c", name: "nuggets", title: "Nuggets", tag: "c:nuggets" },
+    { type: "tag", mod: "c", name: "ores", title: "Ores", tag: "c:ores" },
+    { type: "tag", mod: "c", name: "raw_materials", title: "Raw Materials", tag: "c:raw_materials" },
+    { type: "tag", mod: "c", name: "seeds", title: "Seeds", tag: "c:seeds" },
+    { type: "tag", mod: "c", name: "shulker_boxes", title: "Shulker Boxes", tag: "c:shulker_boxes" },
+    { type: "tag", mod: "minecraft", name: "axes", title: "Axes", tag: "minecraft:axes" },
+    { type: "tag", mod: "minecraft", name: "banners", title: "Banners", tag: "minecraft:banners" },
+    { type: "tag", mod: "minecraft", name: "beds", title: "Beds", tag: "minecraft:beds" },
+    { type: "tag", mod: "minecraft", name: "boats", title: "Boats", tag: "minecraft:boats" },
+    { type: "tag", mod: "minecraft", name: "buttons", title: "Buttons", tag: "minecraft:buttons" },
+    { type: "tag", mod: "minecraft", name: "candles", title: "Candles", tag: "minecraft:candles" },
+    {
+        type: "group",
+        mod: "minecraft",
+        name: "copper_blocks",
+        title: "Copper Blocks",
+        items: [
+            "minecraft:copper_block",
+            "minecraft:exposed_copper",
+            "minecraft:weathered_copper",
+            "minecraft:oxidized_copper",
+            "minecraft:waxed_copper_block",
+            "minecraft:waxed_exposed_copper",
+            "minecraft:waxed_weathered_copper",
+            "minecraft:waxed_oxidized_copper",
+            "minecraft:cut_copper",
+            "minecraft:exposed_cut_copper",
+            "minecraft:weathered_cut_copper",
+            "minecraft:oxidized_cut_copper",
+            "minecraft:waxed_cut_copper",
+            "minecraft:waxed_exposed_cut_copper",
+            "minecraft:waxed_weathered_cut_copper",
+            "minecraft:waxed_oxidized_cut_copper",
+            "minecraft:chiseled_copper",
+            "minecraft:exposed_chiseled_copper",
+            "minecraft:weathered_chiseled_copper",
+            "minecraft:oxidized_chiseled_copper",
+            "minecraft:waxed_chiseled_copper",
+            "minecraft:waxed_exposed_chiseled_copper",
+            "minecraft:waxed_weathered_chiseled_copper",
+            "minecraft:waxed_oxidized_chiseled_copper",
+            "minecraft:copper_grate",
+            "minecraft:exposed_copper_grate",
+            "minecraft:weathered_copper_grate",
+            "minecraft:oxidized_copper_grate",
+            "minecraft:waxed_copper_grate",
+            "minecraft:waxed_exposed_copper_grate",
+            "minecraft:waxed_weathered_copper_grate",
+            "minecraft:waxed_oxidized_copper_grate",
+            "minecraft:copper_bulb",
+            "minecraft:exposed_copper_bulb",
+            "minecraft:weathered_copper_bulb",
+            "minecraft:oxidized_copper_bulb",
+            "minecraft:waxed_copper_bulb",
+            "minecraft:waxed_exposed_copper_bulb",
+            "minecraft:waxed_weathered_copper_bulb",
+            "minecraft:waxed_oxidized_copper_bulb"
+        ],
+    },
+    { type: "tag", mod: "minecraft", name: "doors", title: "Doors", tag: "minecraft:doors" },
+    { type: "tag", mod: "minecraft", name: "fence_gates", title: "Fence Gates", tag: "minecraft:fence_gates" },
+    { type: "tag", mod: "minecraft", name: "fences", title: "Fences", tag: "minecraft:fences" },
+    { type: "tag", mod: "minecraft", name: "flowers", title: "Flowers", tag: "minecraft:flowers" },
+    { type: "tag", mod: "minecraft", name: "hanging_signs", title: "Hanging Signs", tag: "minecraft:hanging_signs" },
+    { type: "tag", mod: "minecraft", name: "hoes", title: "Hoes", tag: "minecraft:hoes" },
+    { type: "tag", mod: "minecraft", name: "leaves", title: "Leaves", tag: "minecraft:leaves" },
+    { type: "tag", mod: "minecraft", name: "logs", title: "Logs", tag: "minecraft:logs" },
+    { type: "tag", mod: "minecraft", name: "pickaxes", title: "Pickaxes", tag: "minecraft:pickaxes" },
+    { type: "tag", mod: "minecraft", name: "planks", title: "Planks", tag: "minecraft:planks" },
+    { type: "tag", mod: "minecraft", name: "rails", title: "Rails", tag: "minecraft:rails" },
+    { type: "tag", mod: "minecraft", name: "saplings", title: "Saplings", tag: "minecraft:saplings" },
+    { type: "tag", mod: "minecraft", name: "shovels", title: "Shovels", tag: "minecraft:shovels" },
+    { type: "tag", mod: "minecraft", name: "signs", title: "Signs", tag: "minecraft:signs" },
+    { type: "tag", mod: "minecraft", name: "slabs", title: "Slabs", tag: "minecraft:slabs" },
+    { type: "tag", mod: "minecraft", name: "stairs", title: "Stairs", tag: "minecraft:stairs" },
+    { type: "tag", mod: "minecraft", name: "swords", title: "Swords", tag: "minecraft:swords" },
+    { type: "tag", mod: "minecraft", name: "terracotta", title: "Terracotta", tag: "minecraft:terracotta" },
+    { type: "tag", mod: "minecraft", name: "trapdoors", title: "Trapdoors", tag: "minecraft:trapdoors" },
+    { type: "tag", mod: "minecraft", name: "walls", title: "Walls", tag: "minecraft:walls" },
+    { type: "tag", mod: "minecraft", name: "wool", title: "Wool", tag: "minecraft:wool" },
+    { type: "tag", mod: "minecraft", name: "wool_carpets", title: "Carpets", tag: "minecraft:wool_carpets" },
+]
