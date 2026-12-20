@@ -54,6 +54,109 @@ ServerEvents.recipes(event => {
             ["#minecraft:fishes", 32],
             ["minecraft:cake", 1],
             ["minecraft:string", 2]
+        ],
+
+        "enigmaticlegacyplus:golem_heart": [
+            ["minecraft:iron_block", 2],
+            ["minecraft:poppy", 4],
+            ["minecraft:carved_pumpkin", 1]
+        ],
+        "enigmaticlegacyplus:ocean_stone": [
+            ["minecraft:nautilus_shell", 1],
+            ["minecraft:prismarine_crystals", 8],
+        ],
+        "enigmaticlegacyplus:forgotten_ice": [
+            ["minecraft:powder_snow_bucket", 1],
+            ["minecraft:snowball", 16],
+            ["minecraft:blue_ice", 8],
+        ],
+        "enigmaticlegacyplus:revival_leaf": [
+            ["malum:earthen_spirit", 16],
+            ["minecraft:golden_apple", 2],
+            ["#minecraft:saplings", 16],
+            ["minecraft:glistering_melon_slice", 8],
+        ],
+        "enigmaticlegacyplus:blazing_core": [
+            ["minecraft:blaze_rod", 8],
+            ["minecraft:magma_cream", 8],
+            ["minecraft:fire_charge", 4]
+        ],
+        "enigmaticlegacyplus:void_stone": [
+            ["minecraft:sculk", 8],
+            ["minecraft:ender_eye", 1],
+            ["minecraft:obsidian", 8],
+        ],
+        "enigmaticlegacyplus:enigmatic_eye": [
+            ["minecraft:spyglass", 1],
+            ["minecraft:ender_eye", 8],
+            ["minecraft:spider_eye", 8],
+        ],
+
+        "enigmaticlegacyplus:lost_engine": [
+            ["modern_industrialization:large_motor", 2],
+            ["modern_industrialization:analog_circuit", 4],
+            ["minecraft:piston", 4],
+            ["minecraft:redstone_block", 8],
+        ],
+        "enigmaticlegacyplus:angel_blessing": [
+            ["malum:aerial_spirit", 16],
+            ["minecraft:feather", 32],
+            ["minecraft:phantom_membrane", 8],
+            ["minecraft:ghast_tear", 4]
+        ],
+        "enigmaticlegacyplus:eye_of_nebula": [
+            ["malum:arcane_spirit", 16],
+            ["ars_nouveau:source_gem", 16],
+            ["minecraft:chorus_fruit", 16],
+            ["minecraft:ender_eye", 4]
+        ],
+        "enigmaticlegacyplus:void_pearl": [
+            ["modern_industrialization:oblivion_alloy_ingot", 2],
+            ["malum:eldritch_spirit", 16],
+            ["minecraft:ender_pearl", 16],
+            ["minecraft:crying_obsidian", 8],
+            ["minecraft:echo_shard", 4],
+        ],
+        "enigmaticlegacyplus:hell_blade_charm": [
+            ["enigmaticlegacyplus:infernal_cinder", 8],
+            ["neovitae:hellforged_parts", 4],
+            ["minecraft:blaze_powder", 16],
+            ["minecraft:wither_skeleton_skull", 1]
+        ],
+        "enigmaticlegacyplus:the_necklace": [
+            ["thaumaturge:salis_mundus", 1],
+            ["thaumaturge:warded_glass", 4],
+            ["minecraft:experience_bottle", 32],
+            ["minecraft:gold_block", 4],
+        ],
+
+        "enigmaticlegacyplus:spellcore": [
+            ["enigmaticlegacyplus:spellstone_debris", 16],
+            ["minecraft:amethyst_shard", 16],
+            ["minecraft:diamond", 4],
+            ["spectrum:bismuth_crystal", 2],
+            ["minecraft:nether_star", 1]
+        ],
+        "enigmaticlegacyplus:enchanted_ichor_bottle": [
+            ["enigmaticlegacyplus:ichor_droplet", 16],
+            ["minecraft:honey_bottle", 8],
+            ["malum:sacred_spirit", 16],
+            ["minecraft:enchanted_golden_apple", 1],
+            ["apotheosis:godforged_pearl", 2]
+        ],
+        "enigmaticlegacyplus:enchanted_astral_fruit": [
+            ["minecraft:chorus_fruit", 32],
+            ["enigmaticlegacyplus:astral_dust", 32],
+            ["minecraft:shulker_shell", 4],
+            ["spectrum:star_fragment", 2],
+            ["apotheosis:godforged_pearl", 2]
+        ],
+        "enigmaticlegacyplus:void_tome": [
+            ["minecraft:book", 8],
+            ["minecraft:crying_obsidian", 16],
+            ["minecraft:echo_shard", 8],
+            ["enigmaticlegacyplus:evil_essence", 2],
+            ["malum:fused_consciousness", 1]
         ]
     }
 

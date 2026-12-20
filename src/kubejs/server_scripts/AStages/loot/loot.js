@@ -54,14 +54,6 @@ const lootRestrictions = [
     // },
     
 
-    // List of ideas that won't work because of GLM https://docs.neoforged.net/docs/1.21.1/resources/server/loottables/glm/
-    {
-        stage: 'enigmaticlegacyplus_everywhere',
-        everywhere: true,
-        mods: 'enigmaticlegacyplus',
-        ignoredItems: ['enigmaticlegacyplus:enigmatic_eye', 'enigmaticlegacyplus:the_necklace', 'enigmaticlegacyplus:hell_blade_charm', 'enigmaticlegacyplus:enchanted_ichor_bottle', 'enigmaticlegacyplus:void_tome', 'enigmaticlegacyplus:enchanted_astral_fruit'],
-    },
-
 ]
 
 lootRestrictions.forEach(addLootRestriction)

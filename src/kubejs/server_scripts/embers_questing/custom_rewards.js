@@ -272,7 +272,7 @@ Object.entries({
     },
 
     "milf:stage/iron_ingot_loot": {
-        stages: [ "enigmaticlegacyplus_everywhere", "relics_everywhere"],
+        stages: ["relics_everywhere"],
         silent: true
     },
 

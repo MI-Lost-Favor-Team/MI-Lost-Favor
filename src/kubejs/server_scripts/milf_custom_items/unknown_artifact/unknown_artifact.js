@@ -25,6 +25,11 @@ const ARTIFACT_TIERS = {
         "relics:springy_boot",
         "relics:cut_glass_boot",
         "relics:leafy_mantle",
+
+        "enigmaticlegacyplus:void_stone",
+        "enigmaticlegacyplus:golem_heart",
+        "enigmaticlegacyplus:ocean_stone",
+        "enigmaticlegacyplus:forgotten_ice",
     ],
     epic: [
         "artifacts:universal_attractor",
@@ -58,8 +63,23 @@ const ARTIFACT_TIERS = {
         "relics:jellyfish_necklace",
         "relics:roller_skate",
         "relics:piglin_mask",
+
+        "enigmaticlegacyplus:revival_leaf",
+        "enigmaticlegacyplus:blazing_core",
+        "enigmaticlegacyplus:lost_engine",
+        "enigmaticlegacyplus:angel_blessing",
+        "enigmaticlegacyplus:eye_of_nebula",
     ],
     mythic: [
+        "enigmaticlegacyplus:void_pearl",
+        "enigmaticlegacyplus:spellcore",
+        "enigmaticlegacyplus:enigmatic_eye",
+        "enigmaticlegacyplus:the_necklace",
+        "enigmaticlegacyplus:hell_blade_charm",
+        "enigmaticlegacyplus:enchanted_ichor_bottle",
+        "enigmaticlegacyplus:void_tome",
+        "enigmaticlegacyplus:enchanted_astral_fruit",
+
         "artifacts:crystal_heart",
         "artifacts:snorkel",
         "artifacts:night_vision_goggles",
@@ -126,4 +146,9 @@ function toUnknownArtifact(stack) {
 AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact", "always_hidden")
     .applyEverywhere()
     .restrictTags(["milf:artifacts"])
+    .replacer(stack => toUnknownArtifact(stack))
+
+AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact_enigmatic", "always_hidden")
+    .applyEverywhere()
+    .restrictItems(Object.keys(ARTIFACT_TIERS).reduce((all, tier) => all.concat(ARTIFACT_TIERS[tier]), []).filter(id => id.startsWith("enigmaticlegacyplus:")))
     .replacer(stack => toUnknownArtifact(stack))
