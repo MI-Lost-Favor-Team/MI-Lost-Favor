@@ -1,8 +1,0 @@
-{
-  "entities": [
-    "minecraft:player"
-  ],
-  "slots": [
-    "tool_belt", "backpack", "atlas", "pocket_lamp"
-  ]
-}
