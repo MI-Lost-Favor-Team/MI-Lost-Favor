@@ -216,6 +216,11 @@ const MILF_TIPS = [
         ru: "Скучно рыбачить одному? Поставьте <aqua>турнирный стенд</aqua>: задайте правила и взнос, а победитель заберёт весь банк.",
         en: "Bored of fishing alone? Set up a <aqua>tournament stand</aqua>: pick the rules and the entry fee, and the winner takes the whole pot."
     },
+    {
+        id: "glass_shard", kind: "warning",
+        ru: "<keyword>Осколок стекла</keyword> съедобен. Ни одна из пяти групп питания его не признаёт, зато хрустит он <blood>бесподобно</blood>.",
+        en: "A <keyword>Glass Shard</keyword> is edible. None of the five food groups will claim it, but the crunch is <blood>exquisite</blood>."
+    },
 ]
 
 const milfTipText = (entry, field) => entry[field] || (field === "en" ? entry.ru : null)
