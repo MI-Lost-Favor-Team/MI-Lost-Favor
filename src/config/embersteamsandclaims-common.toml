@@ -234,7 +234,7 @@
 
 		[protection.flags.enter]
 			#Enforce this flag at all
-			enabled = true
+			enabled = false
 			#Lowest access that may do this: owner, officer, member, ally or everyone
 			default = "everyone"
 			#Parties cannot change this flag
