@@ -271,11 +271,6 @@ Object.entries({
         silent: true
     },
 
-    "milf:stage/iron_ingot_loot": {
-        stages: ["relics_everywhere"],
-        silent: true
-    },
-
     "milf:stage/armor_steel": {
         quest: "bronze_age/armor_steel_helmet",
         stages: ["diamond_armor"],
