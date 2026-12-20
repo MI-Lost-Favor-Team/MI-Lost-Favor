@@ -217,6 +217,11 @@ const MILF_TIPS = [
         en: "Bored of fishing alone? Set up a <aqua>tournament stand</aqua>: pick the rules and the entry fee, and the winner takes the whole pot."
     },
     {
+        id: "money_pouch", kind: "tip",
+        ru: "Наденьте <keyword>кошелёк</keyword> в слот безделушек, и монеты из сундуков с добычей <wave amplitude=0.5 frequency=0.3>сами в него посыплются</wave>, едва вы откроете сундук. А монеты из инвентаря отправляются туда по <keyword>ПКМ</keyword>.",
+        en: "Wear a <keyword>money pouch</keyword> in a trinket slot, and coins from loot chests <wave amplitude=0.5 frequency=0.3>pour right into it</wave> the moment you open one. Coins in your inventory go in with <keyword>RMB</keyword>."
+    },
+    {
         id: "glass_shard", kind: "warning",
         ru: "<keyword>Осколок стекла</keyword> съедобен. Ни одна из пяти групп питания его не признаёт, зато хрустит он <blood>бесподобно</blood>.",
         en: "A <keyword>Glass Shard</keyword> is edible. None of the five food groups will claim it, but the crunch is <blood>exquisite</blood>."
