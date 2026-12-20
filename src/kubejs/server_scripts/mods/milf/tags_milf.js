@@ -88,6 +88,10 @@ ServerEvents.tags('item', event => {
 
     event.add("milf:artifacts", ['#artifacts:artifacts', '#relics:relic', '#relics:relics'])
 
+    Object.keys(relicLootItemSets).forEach(name => {
+        if (relicLootItemSets[name].length > 1) event.add(`milf:loot/relics/${name}`, relicLootItemSets[name])
+    })
+
     event.add('milf:press_molds', [
         'immersiveengineering:mold_plate',
         'immersiveengineering:mold_gear',
