@@ -1,7 +1,7 @@
 /**
- * rEMI  groups
+ * Collapsible Groups
  *
- * Tag group - creates an EMI group from a tag, optionally merging sources into it:
+ * Tag group - creates a group from a tag, optionally merging sources into it:
  * { type: "tag", name: string, tag: string, sources?: string[] }
  *
  * Item group - a plain list of items without creating a tag:
@@ -125,7 +125,6 @@ global.emixxGroups = [
     { type: "tag", name: "fish_templates", tag: "starcatcher:templates" },
     { type: "tag", name: "fishing_rods", tag: "c:tools/fishing_rod" },
     { type: "tag", name: "end_eyes", tag: "endrem:eyes" },
-    { type: "tag", name: "swords", tag: "c:swords" },
     { type: "tag", name: "swords", tag: "c:swords" },
     { type: "tag", name: "aviaries", tag: "animal_pen:aviaries" },
     { type: "tag", name: "animal_pens", tag: "animal_pen:animal_pens" },
