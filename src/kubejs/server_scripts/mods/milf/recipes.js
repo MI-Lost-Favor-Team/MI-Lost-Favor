@@ -1314,7 +1314,8 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 2, time: 100, machine: "modern_industrialization:macerator",
         inputItems: [[{ tag: "milf:artifacts" }]],
-        outputItems: [[{ id: "milf:artifact_dust" }, 1]],
+        outputItems: [[{ id: "milf:artifact_dust" }, 1], [{ id: "milf:artifact_dust" }, 1, 0.15]],
+        compatOff: true
     })
 
     customWorktable(event, {
