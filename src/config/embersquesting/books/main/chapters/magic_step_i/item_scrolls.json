@@ -1,0 +1,33 @@
+{
+  "title": "<lang key=milf.quest.magic_step_i.item_scrolls.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.item_scrolls.desc>",
+    {
+      "type": "spoiler",
+      "title": "<lang key=milf.quest.magic_step_i.item_scrolls.other.title>",
+      "lines": [
+        "<lang key=milf.quest.magic_step_i.item_scrolls.other.desc>"
+      ]
+    }
+  ],
+  "icon": "ars_nouveau:allow_scroll",
+  "x": 68.5,
+  "y": 32.5,
+  "deps": {
+    "all": [
+      "magic_step_i/repository_controller"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "ars_nouveau:allow_scroll",
+      "type": "item"
+    },
+    {
+      "item": "ars_nouveau:deny_scroll",
+      "type": "item"
+    }
+  ],
+  "complete": "any",
+  "shape": "circle"
+}

@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "ars_nouveau:ritual_forestation",
-  "x": 64.43,
-  "y": 33.04,
+  "x": 64.5,
+  "y": 34,
   "deps": {
     "all": [
       "magic_step_i/purple_archwood_sapling"
