@@ -187,7 +187,7 @@ Object.entries({
                     "A": {
                         "id": "xkdeco:air_duct",
                         "hatches": null,
-                        "stateProperties": "{down:\"true\",up:\"true\"}"
+                        "stateProperties": { down: "true", up: "true" }
                     },
                     "a": {
                         "id": "xkdeco:factory_vent_fan",
@@ -200,7 +200,7 @@ Object.entries({
                     "b": {
                         "id": "xkdeco:air_duct",
                         "hatches": null,
-                        "stateProperties": "{down:\"true\",up:\"false\"}"
+                        "stateProperties": { down: "true", up: "false" }
                     },
                     "C": {
                         "id": "extended_industrialization:steel_plated_bricks",
@@ -213,7 +213,7 @@ Object.entries({
                     "D": {
                         "id": "xkdeco:air_duct",
                         "hatches": null,
-                        "stateProperties": "{down:\"false\",up:\"false\"}"
+                        "stateProperties": { down: "false", up: "false" }
                     }
                 },
                 workstationID: `modern_industrialization:${daat.minTier}_${machine}`,
