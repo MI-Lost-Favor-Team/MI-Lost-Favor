@@ -69,6 +69,7 @@ const ARTIFACT_TIERS = {
         "enigmaticlegacyplus:lost_engine",
         "enigmaticlegacyplus:angel_blessing",
         "enigmaticlegacyplus:eye_of_nebula",
+        "enigmaticlegacyplus:forger_gem",
     ],
     mythic: [
         "enigmaticlegacyplus:void_pearl",
