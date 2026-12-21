@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 4, time: 100, machine: "modern_industrialization:cutting_machine",
         inputFluids: [[{ fluid: "modern_industrialization:lubricant" }, 1]],
-        inputItems: [[{ item: "ytech:raw_hide" }, 1]],
+        inputItems: [[{ item: "milf:raw_hide" }, 1]],
         outputItems: [[{ item: "minecraft:leather" }, 1]]
     })
 

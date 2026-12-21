@@ -20,6 +20,8 @@ ClientEvents.generateAssets("before_mods", event => {
         "eidolon_repraised:worktable",
         "spectrum:pedestal_crafting",
         "spectrum:fusion_shrine",
+        "milf:crafting_platform",
+
     ]
 
     categoriesBeforeDefaults.forEach((categoryId, index) => {

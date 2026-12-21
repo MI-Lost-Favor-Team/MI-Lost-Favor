@@ -178,7 +178,7 @@ global.disabledItems = [
     //#region ytech
 
     new DisabledItemBuilder(/ytech:(?!stone)(\w+)_mortar_and_pestle\b/),
-    new DisabledItemBuilder(/ytech:(?!flint|bronze|lead)(\w+)_knife\b/),
+    new DisabledItemBuilder(/ytech:(\w+)_knife\b/),
     new DisabledItemBuilder(/ytech:(?!flint)(\w+)_spear\b/),
     new DisabledItemBuilder(/ytech:(?!bronze|lead)(\w+)_hoe\b/),
     new DisabledItemBuilder(/ytech:(?!bronze|lead)(\w+)_hammer\b/),
@@ -229,6 +229,8 @@ global.disabledItems = [
 
     new DisabledItemBuilder("ytech:raw_galena").replaceWith("modern_industrialization:raw_lead"),
     new DisabledItemBuilder("ytech:raw_cassiterite").replaceWith("modern_industrialization:raw_tin"),
+
+    new DisabledItemBuilder("ytech:raw_hide").replaceWith("milf:raw_hide"),
 
     new DisabledItemBuilder("ytech:reinforced_bricks"),
     new DisabledItemBuilder("ytech:bread_dough"),
@@ -463,7 +465,7 @@ global.disabledItems = [
     new DisabledItemBuilder("modular_angelring:night_vision_module"),
     new DisabledItemBuilder("appliedthaumaturge:essentia_cell_creative"),
     new DisabledItemBuilder("farmersdelight:flint_knife")
-        .replaceWith("ytech:flint_knife").replaceIn(["LOOT_TABLES"]),
+        .replaceWith("milf:flint_knife").replaceIn(["LOOT_TABLES"]),
     new DisabledItemBuilder("embersteamsandclaims:claim_block"),
 
 ].map(builder => builder.build())

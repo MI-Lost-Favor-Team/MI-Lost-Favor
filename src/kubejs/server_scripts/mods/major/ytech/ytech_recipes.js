@@ -361,7 +361,7 @@ ServerEvents.recipes(event => {
     event.replaceInput({ input: '#c:knives' }, '#c:knives', '#milf:knives')
 
     let replaceStick = [
-        "ytech:flint_knife", 
+        //"ytech:flint_knife", 
         "ytech:flint_axe", "ytech:flint_spear", 
         "ytech:crafting_workspace",
         "ytech:divining_rod"
@@ -764,6 +764,11 @@ milfDisableRecipesById([
     "ytech:soul_torch",
     "ytech:oak_tanning_rack",
     "ytech:tree_stump",
-    "ytech:crafting_workspace"
+    "ytech:crafting_workspace",
+    "ytech:raw_hide",
+    "ytech:flint_knife",
+    "ytech:bronze_knife",
+    "ytech:lead_knife",
+    /ytech:(\w+)_tanning_rack/
     
 ])

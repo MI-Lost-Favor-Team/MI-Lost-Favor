@@ -322,6 +322,36 @@ ServerEvents.recipes(event => {
 
     yTechShaped(event, {
         pattern: [
+            "#d ",
+            " s ",
+            "   ",
+        ],
+        key: {
+            "#": { "tag": "c:files" },
+            "s": { "item": "minecraft:stick" },
+            "d": { "item": `modern_industrialization:lead_plate` },
+        },
+        outputItems: [[{ id: "milf:lead_knife" }, 1]],
+        removeRecipeType: "minecraft:crafting_shaped"
+    })
+
+    yTechShaped(event, {
+        pattern: [
+            "#d ",
+            " s ",
+            "   ",
+        ],
+        key: {
+            "#": { "tag": "c:files" },
+            "s": { "item": "minecraft:stick" },
+            "d": { "item": `modern_industrialization:bronze_plate` },
+        },
+        outputItems: [[{ id: "milf:bronze_knife" }, 1]],
+        removeRecipeType: "minecraft:crafting_shaped"
+    })
+
+    yTechShaped(event, {
+        pattern: [
             'BBB',
             'B#B',
             'BBB'
@@ -978,6 +1008,71 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
+            "  S",
+            "   ",
+            "   ",
+        ],
+        key: {
+            "S": { "item": "ytech:lead_knife" }
+
+        },
+        outputItems: [[{ id: "milf:lead_knife" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "  S",
+            "   ",
+            "   ",
+        ],
+        key: {
+            "S": { "item": "ytech:bronze_knife" }
+
+        },
+        outputItems: [[{ id: "milf:bronze_knife" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "  S",
+            "   ",
+            "   ",
+        ],
+        key: {
+            "S": { "item": "ytech:raw_hide" }
+
+        },
+        outputItems: [[{ id: "milf:raw_hide" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "  S",
+            "   ",
+            "   ",
+        ],
+        key: {
+            "S": { "item": "ytech:tree_stump" }
+
+        },
+        outputItems: [[{ id: "milf:chopping_block" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "  S",
+            "   ",
+            "   ",
+        ],
+        key: {
+            "S": { "item": "ytech:crafting_workspace" }
+
+        },
+        outputItems: [[{ id: "milf:crafting_platform" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
             "PBP",
             "PTP",
             " S ",
@@ -1249,6 +1344,15 @@ ServerEvents.recipes(event => {
         ],
         outputItems: [[{ "id": "milf:flint_chisel" }]],
         removeRecipe: true
+    })
+
+    milfShapeless(event, {
+        inputItems: [
+            [{ "item": "minecraft:stick" }, 1],
+            [{ "item": "ytech:grass_twine" }, 1],
+            [{ "item": "ytech:sharp_flint" }, 1],
+        ],
+        outputItems: [[{ "id": "milf:flint_knife" }]],
     })
 
     milfShapeless(event, {

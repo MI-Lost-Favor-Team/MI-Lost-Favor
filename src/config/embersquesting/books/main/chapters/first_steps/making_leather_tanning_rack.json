@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.making_leather_tanning_rack.desc>"
   ],
-  "icon": "ytech:oak_tanning_rack",
   "x": 12,
   "y": 6,
   "deps": {
@@ -13,15 +12,14 @@
   },
   "tasks": [
     {
-      "tag": "ytech:tanning_racks",
+      "optional": true,
+      "item": "milf:tanning_rack",
       "type": "item",
-      "title": "Any Tanning Racks",
-      "optional": true
+      "title": "Any Tanning Racks"
     },
     {
-      "block": "#ytech:tanning_racks",
-      "type": "observe",
-      "icon": "ytech:oak_tanning_rack"
+      "block": "milf:tanning_rack",
+      "type": "observe"
     }
   ],
   "shape": "diamond"

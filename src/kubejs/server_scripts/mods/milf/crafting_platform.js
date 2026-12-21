@@ -292,6 +292,20 @@ ServerEvents.recipes(event => {
     //#region misc
 
     builders.push(
+        new WorkspaceRecipeBuilder("milf:tanning_rack")
+            .top(plane => plane.set(['   ', 'LGL', '   ']))
+            .middle(plane => plane.set(['LLL', 'L L', '   ']))
+            .bottom(plane => plane.set(['L L', 'GGG', '   ']))
+            .setKey({
+                L: { tag: "minecraft:logs" },
+                G: { item: "ytech:grass_twine" }
+            })
+            .setArgs({
+                tool: { tag: "minecraft:axes" }
+            })
+    )
+
+    builders.push(
         new WorkspaceRecipeBuilder("minecraft:anvil")
             .top(plane => plane.set([' B ', ' B ', ' B ']))
             .middle(plane => plane.center("I"))
