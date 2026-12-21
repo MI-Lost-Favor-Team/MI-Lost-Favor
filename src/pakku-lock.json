@@ -3546,6 +3546,7 @@
         {
             "pakku_id": "bnGOWKHgFSyleHWo",
             "type": "MOD",
+            "side": "CLIENT",
             "slug": {
                 "curseforge": "collapsible-groups"
             },
@@ -10444,7 +10445,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milf_additions-0.6.1.jar",
+                    "file_name": "milf_additions-0.7.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10452,18 +10453,22 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10416/916/milf_additions-0.6.1.jar",
-                    "id": "10416916",
+                    "url": "https://edge.forgecdn.net/files/10495/145/milf_additions-0.7.0.jar",
+                    "id": "10495145",
                     "parent_id": "1707799",
                     "hashes": {
-                        "sha1": "1a21fa8d755841119e9ab95da5058c55e2714659",
-                        "md5": "f6c96e02af22948e479f829961a17de8"
+                        "sha1": "fcef8fcb857624bae9b33e46ffaf5cf5b7f200e2",
+                        "md5": "6182592395d8b8cd1466d5ef0e529074"
                     },
                     "required_dependencies": [
-                        "405388"
+                        "544912",
+                        "1120180",
+                        "318833",
+                        "405388",
+                        "231951"
                     ],
-                    "size": 1635389,
-                    "date_published": "2026-12-18T17:51:40.430Z"
+                    "size": 1694308,
+                    "date_published": "2026-12-21T05:59:38.130Z"
                 }
             ]
         },
