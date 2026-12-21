@@ -72,7 +72,7 @@ const MOB_GEAR_TIERS = [
             ["milf:fishnets"],
             ["mowziesmobs:umvuthana_mask_fury", "mowziesmobs:umvuthana_mask_fear", "mowziesmobs:umvuthana_mask_rage", "mowziesmobs:umvuthana_mask_bliss", "mowziesmobs:umvuthana_mask_misery", "mowziesmobs:umvuthana_mask_faith", "mowziesmobs:sol_visage"]
         ),
-        weapons: ["ytech:flint_axe", "ytech:flint_knife", "ytech:flint_spear", "milf:flint_pickaxe", "dungeonsdelight:flint_cleaver"],
+        weapons: ["ytech:flint_axe", "milf:flint_knife", "ytech:flint_spear", "milf:flint_pickaxe", "dungeonsdelight:flint_cleaver"],
     },
     {
         stage: "mob_gear_gold",

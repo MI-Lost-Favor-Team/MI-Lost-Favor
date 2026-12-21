@@ -138,7 +138,7 @@ ItemEvents.modification(event => {
                 "milf:flint_chisel", 
                 "milf:stone_hammer",
                 "ytech:flint_axe", 
-                "ytech:flint_knife", 
+                //"ytech:flint_knife", 
                 "ytech:flint_spear"
             ]
         },

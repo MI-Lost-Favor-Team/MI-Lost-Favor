@@ -5,7 +5,7 @@ const lootReplacements = [
     { item: "minecraft:iron_block", replace_item: "minecraft:raw_iron_block", skipBlockTables: true },
     { item: "minecraft:copper_ingot", replace_item: "minecraft:raw_copper" },
     { item: "minecraft:copper_block", replace_item: "minecraft:raw_copper_block", skipBlockTables: true },
-    { item: "minecraft:leather", replace_item: "ytech:raw_hide" },
+    { item: "minecraft:leather", replace_item: "milf:raw_hide" },
     { item: "ytech:crushed_gold", replace_item: "modern_industrialization:gold_dust"},
     { item: "ytech:crushed_cassiterite", replace_item: "modern_industrialization:tin_dust"}
 ]

@@ -24,7 +24,7 @@
 
         "flint_knife": {
             "type": "item",
-            "content": "ytech:flint_knife",
+            "content": "milf:flint_knife",
             "amount": {
                 "min": 2,
                 "max": 4

@@ -3,7 +3,6 @@
   "description": [
     "<lang key=milf.quest.first_steps.flint_knife.desc>"
   ],
-  "icon": "ytech:flint_knife",
   "x": 5.5,
   "y": 4,
   "deps": {
@@ -13,7 +12,7 @@
   },
   "tasks": [
     {
-      "item": "ytech:flint_knife",
+      "item": "milf:flint_knife",
       "type": "item"
     }
   ],
