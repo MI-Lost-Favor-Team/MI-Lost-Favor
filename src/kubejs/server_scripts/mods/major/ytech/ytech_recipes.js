@@ -769,6 +769,8 @@ milfDisableRecipesById([
     "ytech:flint_knife",
     "ytech:bronze_knife",
     "ytech:lead_knife",
-    /ytech:(\w+)_tanning_rack/
+    /ytech:(\w+)_tanning_rack/,
+    /ytech:(\w+)_drying_rack/
+
     
 ])
