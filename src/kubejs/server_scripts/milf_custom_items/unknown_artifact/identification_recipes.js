@@ -104,6 +104,12 @@ ServerEvents.recipes(event => {
             ["minecraft:chorus_fruit", 16],
             ["minecraft:ender_eye", 4]
         ],
+        "enigmaticlegacyplus:forger_gem": [
+            ["minecraft:anvil", 2],
+            ["minecraft:iron_block", 4],
+            ["minecraft:netherite_scrap", 2],
+            ["minecraft:lava_bucket", 1]
+        ],
         "enigmaticlegacyplus:void_pearl": [
             ["modern_industrialization:oblivion_alloy_ingot", 2],
             ["malum:eldritch_spirit", 16],
