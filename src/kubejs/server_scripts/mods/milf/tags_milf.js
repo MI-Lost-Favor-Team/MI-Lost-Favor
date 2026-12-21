@@ -133,19 +133,16 @@ ServerEvents.tags('item', event => {
 
     
 
-    const chippedExclusions = {
-        'stone':         '(?!.*end_stone)',
-        'blue_concrete': '(?!.*light_blue_concrete)',
-        'gray_concrete': '(?!.*light_gray_concrete)',
-        'sandstone':     '(?!.*red_sandstone)',
-        'granite':       '(?!.*dripstone)',
+    const chippedTagNames = {
+        'nether_brick': 'nether_bricks',
+        'purpur':       'purpur_block',
+        'quartz':       'quartz_block',
     }
 
     chiselMaterials.forEach(material => {
-        const excl = chippedExclusions[material] || ''
         event.add(`milf:chisel_${material}`, [
             new RegExp(`^rechiseled:${material}(?!.*(?:stairs?|slab))[a-z_]*$`),
-            new RegExp(`^chipped:${excl}(?!.*(?:stairs?|slab))(?:[a-z]+_)*${material}(?:_[a-z]+)*$`),
+            `#chipped:${chippedTagNames[material] || material}`,
             `#chisel:${material}`,
         ])
     })
@@ -213,4 +210,8 @@ ServerEvents.tags('block', event => {
     ])
 
 
+})
+
+ServerEvents.tags("mob_effect", event => {
+    event.add("milf:mob_effects", /.*/)
 })

@@ -3544,6 +3544,42 @@
             ]
         },
         {
+            "pakku_id": "bnGOWKHgFSyleHWo",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "collapsible-groups"
+            },
+            "name": {
+                "curseforge": "Collapsible Groups (JEI/EMI)"
+            },
+            "id": {
+                "curseforge": "1495382"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "collapsible_groups-neoforge-1.21.1-2.1.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10464/120/collapsible_groups-neoforge-1.21.1-2.1.1.jar",
+                    "id": "10464120",
+                    "parent_id": "1495382",
+                    "hashes": {
+                        "sha1": "77cc4a1eb179d165420762322b5ebf9c622e7155",
+                        "md5": "8451eaf88ab0c8a1519e41cdeffcd25c"
+                    },
+                    "required_dependencies": [],
+                    "size": 2180371,
+                    "date_published": "2026-12-20T08:59:35.703Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "5f9dNudj1nkm9UPU",
             "type": "MOD",
             "slug": {
@@ -13598,45 +13634,6 @@
                     "required_dependencies": [],
                     "size": 154731,
                     "date_published": "2026-12-14T09:53:41.980Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "8A0ab0MW5VDBvQ5M",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "reliable-emi"
-            },
-            "name": {
-                "curseforge": "Reliable EMI (REMI)"
-            },
-            "id": {
-                "curseforge": "1411826"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "remi-neoforge-1.21.1-4.10.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10287/782/remi-neoforge-1.21.1-4.10.0.jar",
-                    "id": "10287782",
-                    "parent_id": "1411826",
-                    "hashes": {
-                        "sha1": "c3f48c4cf44c78413356228a15cf1582608a0a76",
-                        "md5": "5790d2e689dbc85c36f52322c7d72a2a"
-                    },
-                    "required_dependencies": [
-                        "580555",
-                        "667299"
-                    ],
-                    "size": 326714,
-                    "date_published": "2026-12-13T21:13:09.150Z"
                 }
             ]
         },

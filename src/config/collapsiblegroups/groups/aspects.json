@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "milf:aspects",
+  "name": {
+    "translate": "milf.group.aspects",
+    "fallback": "Aspects"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "aspect",
+    "namespace": "thaumaturge"
+  }
+}

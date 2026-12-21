@@ -74,6 +74,9 @@
         },
         "probejs": {
             "export": false
+        },
+        "collapsible-groups": {
+            "side": "CLIENT"
         }
     }
 }
