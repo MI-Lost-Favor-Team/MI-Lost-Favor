@@ -22,12 +22,6 @@ ServerEvents.recipes(event => {
     }
 
     const relics = {
-        // Example
-        // "relics:ring_of_the_seven_deadly_sins": [
-        //     ["minecraft:prismarine_crystals", 6],
-        //     ["#minecraft:fishes", 4],
-        //     ["minecraft:glow_ink_sac", 2]
-        // ]
         "placeablemaxwell:maxwell": [
             ["minecraft:cod", 16],
             ["minecraft:salmon", 8],

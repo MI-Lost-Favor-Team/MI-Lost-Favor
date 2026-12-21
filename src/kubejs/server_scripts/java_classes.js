@@ -129,3 +129,5 @@ let $DynamicMetalSeeds = Java.loadClass("com.rekindled.embers.util.DynamicMetalS
 let $ApothWorldTier = Java.loadClass("dev.shadowsoffire.apotheosis.tiers.WorldTier")
 let $ChampionsApi = Java.loadClass("top.theillusivec4.champions.api.ChampionsApi")
 let $FakePlayer = Java.loadClass("net.neoforged.neoforge.common.util.FakePlayer")
+
+let $UnknownArtifacts = Java.loadClass("dev.wp.milfcore.common.items.artifact.UnknownArtifacts")

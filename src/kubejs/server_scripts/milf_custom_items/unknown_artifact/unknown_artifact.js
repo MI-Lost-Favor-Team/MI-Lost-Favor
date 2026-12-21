@@ -137,10 +137,9 @@ function toUnknownArtifact(stack) {
     let relic = String(stack.id)
     let tier = getArtifactTier(relic)
 
-    let artifact = Item.of("milf:unknown_artifact")
-    artifact.setCustomData({ relic: relic, tier: tier })
+    let artifact = $UnknownArtifacts.create(relic, tier)
     artifact.set($DataComponents.ITEM_NAME, Text.translate(`item.milf.unknown_artifact.${tier}`))
-    return artifact
+    return $UnknownArtifacts.seal(artifact)
 }
 
 AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact", "always_hidden")
@@ -148,7 +147,7 @@ AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact", "always_hid
     .restrictTags(["milf:artifacts"])
     .replacer(stack => toUnknownArtifact(stack))
 
-AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact_enigmatic", "always_hidden")
+AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact_extra", "always_hidden")
     .applyEverywhere()
-    .restrictItems(Object.keys(ARTIFACT_TIERS).reduce((all, tier) => all.concat(ARTIFACT_TIERS[tier]), []).filter(id => id.startsWith("enigmaticlegacyplus:")))
+    .restrictItems(Object.keys(ARTIFACT_TIERS).reduce((all, tier) => all.concat(ARTIFACT_TIERS[tier]), []).filter(id => ["enigmaticlegacyplus:", "morerelics:"].some(mod => id.startsWith(mod))))
     .replacer(stack => toUnknownArtifact(stack))

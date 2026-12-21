@@ -5,6 +5,11 @@ MoreJS.updateOffer(event => {
     // }
     event.offer.replaceEmeralds(Item.of("devices:gold_coin"))
 
+    let output = event.offer.getOutput()
+    if (output.hasTag("milf:artifacts") || ARTIFACT_TIERS.meowthic.includes(String(output.id))) {
+        event.offer.setOutput(toUnknownArtifact(output))
+    }
+
     
 })
 
@@ -34,7 +39,7 @@ MoreJS.wandererTrades(event => {
                 TradeItem.of("minecraft:cod", 3, 6),
                 Item.of("devices:gold_coin", 1),
             ],
-            toUnknownArtifact(Item.of(cat))
+            cat
         ).transform((offer) => {
             offer.maxUses = 1
         })
@@ -47,7 +52,7 @@ MoreJS.wandererTrades(event => {
                 TradeItem.of("devices:gold_coin", 10, 50),
                 Item.of("milf:artifact_dust", 1),
             ],
-            toUnknownArtifact(Item.of(relicId))
+            relicId
         ).transform((offer) => {
             offer.maxUses = 1
         })

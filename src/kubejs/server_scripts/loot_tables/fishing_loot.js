@@ -1,6 +1,8 @@
-LootJS.lootTables(event => {
-    const catSpheres = ARTIFACT_TIERS.meowthic.map(cat => toUnknownArtifact(Item.of(cat)))
+LootJS.modifiers(event => {
+    event.addTableModifier(LootType.FISHING).modifyLoot(ARTIFACT_TIERS.meowthic, stack => toUnknownArtifact(stack))
+})
 
+LootJS.lootTables(event => {
     event
         .create("milf:gameplay/fishing/treasure_uncommon")
         .createPool(pool => {
@@ -28,7 +30,7 @@ LootJS.lootTables(event => {
             pool.addEntry(LootEntry.of("enigmaticlegacyplus:mending_mixture").withWeight(15))
             pool.addEntry(LootEntry.of("enigmaticlegacyplus:earth_heart").withWeight(10))
             global.milfOrbs.forEach(id => pool.addEntry(LootEntry.of(id, [1, 6]).withWeight(50)))
-            catSpheres.forEach(sphere => pool.addEntry(LootEntry.of(sphere).withWeight(3)))
+            ARTIFACT_TIERS.meowthic.forEach(cat => pool.addEntry(LootEntry.of(cat).withWeight(3)))
             pool.addEntry(LootEntry.tag("milf:fishing/endrem_eyes", true).withWeight(25))
             pool.addEntry(LootEntry.tag("milf:fishing/neptunium_gear", true).withWeight(10))
         })
@@ -49,7 +51,7 @@ LootJS.lootTables(event => {
             pool.addEntry(LootEntry.tag("simplyswords:swords", true).withWeight(20))
             pool.addEntry(LootEntry.tag("simplybows:uniques", true).withWeight(4))
             pool.addEntry(LootEntry.tag("milf:artifacts", true).withWeight(4))
-            catSpheres.forEach(sphere => pool.addEntry(LootEntry.of(sphere).withWeight(3)))
+            ARTIFACT_TIERS.meowthic.forEach(cat => pool.addEntry(LootEntry.of(cat).withWeight(3)))
             global.milfOrbs.forEach(id => pool.addEntry(LootEntry.of(id, [1, 6]).withWeight(60)))
             pool.addEntry(LootEntry.tag("milf:fishing/endrem_eyes", true).withWeight(35))
             pool.addEntry(LootEntry.tag("milf:fishing/neptunium_gear", true).withWeight(20))

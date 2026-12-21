@@ -1,0 +1,16 @@
+{
+  "title": "<lang key=milf.quest.when_dungeons_arise.unknown_artifact.title>",
+  "description": [
+    "<lang key=milf.quest.when_dungeons_arise.unknown_artifact.desc>"
+  ],
+  "icon": "milf:unknown_artifact",
+  "x": 20.5,
+  "y": 12.5,
+  "tasks": [
+    {
+      "item": "milf:unknown_artifact",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}
