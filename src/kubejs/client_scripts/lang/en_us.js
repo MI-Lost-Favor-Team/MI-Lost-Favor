@@ -29,6 +29,9 @@ ClientEvents.lang('en_us', event => {
     event.add('milf.atlas.gateway', 'Gateway')
     event.add('milf.atlas.gateway.exit', 'Exit: %s')
 
+    event.add('milf.highlight_tooltip.atlas_marker', "<keyword>RMB</keyword> to <magic>mark it</magic> on your <property>Atlas</property> map.\n<keyword>Shift + RMB</keyword> <warning>removes</warning> the mark.")
+
+
     const foodCategoryNamesEn = { fruit: 'fruit', cooked_meats: 'cooked meats', bread: 'bread' }
     Object.keys(foodCategoryNamesEn).forEach(priority => {
         Object.keys(foodCategoryNamesEn).forEach(intolerance => {

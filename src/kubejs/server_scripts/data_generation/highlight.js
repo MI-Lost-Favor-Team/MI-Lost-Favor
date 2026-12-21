@@ -16,7 +16,8 @@ ServerEvents.generateData("before_mods", event => {
 
         highlightJson.values[`milf:${itemName}_ore_sample`] = {
             color: "0X" + color.toString(16),
-            stage: itemName+"_ore"
+            stage: itemName+"_ore",
+            tooltip: "milf.highlight_tooltip.atlas_marker"
         }
 
         
