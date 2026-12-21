@@ -123,12 +123,12 @@ registerMIMachine('enigma_machine', {
 registerMIMachine('radio_transcriber', {
     itemsIn: true, itemsOut: true, casing: 'treated_wood_casing',
     shape: [
-        ['BAdAB', 'BcdcB', 'BAdAB', 'BDEDB', '     '],
-        ['A   A', 'c   c', 'A   A', 'D   D', '     '],
+        ['BAdAB', 'BcdcB', 'BAdAB', 'BBEBB', '     '],
+        ['A   A', 'c   c', 'A   A', 'B   B', '     '],
         ['d   d', 'd   d', 'd   d', 'E   E', '  e  '],
-        ['A   A', 'c   c', 'A   A', 'D   D', '     '],
+        ['A   A', 'c   c', 'A   A', 'B   B', '     '],
         ['B   B', 'B   B', 'BBBBB', 'BB BB', '     '],
-        ['     ', '     ', ' A#A ', ' BbB ', '  C  ']
+        ['     ', '     ', ' A#A ', ' BbB ', '     ']
     ],
     shapeKeys: {
         "A": {
@@ -137,28 +137,17 @@ registerMIMachine('radio_transcriber', {
         },
         "B": {
             "id": "xkdeco:hollow_steel_beam",
-            "hatches": null,
-            "stateProperties": { up: "true" }
+            "hatches": null
         },
         "b": {
             "id": "immersiveengineering:tesla_coil",
             "hatches": null,
-            "stateProperties": { multiblockslave: "false" }
-        },
-        "C": {
-            "id": "immersiveengineering:tesla_coil",
-            "hatches": null,
-            "stateProperties": { multiblockslave: "true" }
+            "stateProperties": { multiblockslave: "false", facing: "up" }
         },
         "c": {
             "id": "xkdeco:air_duct",
             "hatches": null,
             "stateProperties": { down: "true", up: "true" }
-        },
-        "D": {
-            "id": "xkdeco:hollow_steel_beam",
-            "hatches": null,
-            "stateProperties": { up: "false" }
         },
         "d": {
             "id": "modern_industrialization:steel_machine_casing_pipe",
