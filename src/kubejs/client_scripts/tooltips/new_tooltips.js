@@ -56,6 +56,8 @@ ItemEvents.modifyTooltips(event => {
         tooltip.insert(2, Text.translate("milf.money_pouch.tooltip").color("#f5c25b"))
     })
 
+    event.add("@functionalstorage", Text.translate("milf.functionalstorage_removal.tooltip"))
+
     event.add("#magnumtorch:torches", Text.translate("milf.mi_pipe_recolor.tooltip").color("#8F19A2"));
 
     event.modify("enigmaticlegacyplus:cursed_ring", { shift: true }, tooltip => {

@@ -192,6 +192,7 @@ ClientEvents.lang('en_us', event => {
     event.add('milf.trinket_unlock.all_slots', '[%s] - all slots')
     event.add('milf.amber_visage.tooltip', 'Used as fuel in the transmogrification table to change the appearance of items without modifying their behavior at all')
     event.add('milf.unknown_artifact.tooltip', 'It <fade minAlpha=0.35 frequency=0.5>whispers its name</fade> in a tongue <wiggle amplitude=0.4 frequency=0.3>you do not know yet</wiggle>.')
+    event.add('milf.functionalstorage_removal.tooltip', '<warning>Functional Storage</warning> will be <shake amplitude=0.3 frequency=0.17>removed</shake> in a future update. <keyword>Move your items</keyword> out in advance!')
     event.add('item.milf.unknown_artifact', 'Unidentified Artifact')
     event.add('item.milf.unknown_artifact.common', `${MilfEffects.GRAD.custom("Unidentified Artifact [Common]", "#8F8F8F", "#E6E6E6")}`)
     event.add('item.milf.unknown_artifact.epic', `${MilfEffects.GRAD.custom("Unidentified Artifact [Epic]", "#8E44AD", "#D7A8F0")}`)
