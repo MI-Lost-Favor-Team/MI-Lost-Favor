@@ -155,7 +155,7 @@ ServerEvents.recipes(event => {
             ["minecraft:book", 8],
             ["minecraft:crying_obsidian", 16],
             ["minecraft:echo_shard", 8],
-            ["enigmaticlegacyplus:evil_essence", 2],
+            ["eidolon_edoni:stimulating_incense", 2],
             ["malum:fused_consciousness", 1]
         ]
     }
