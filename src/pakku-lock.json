@@ -679,7 +679,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "Apotheosis-1.21.1-8.9.0.jar",
+                    "file_name": "Apotheosis-1.21.1-8.9.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -687,22 +687,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8993/983/Apotheosis-1.21.1-8.9.0.jar",
-                    "id": "8993983",
+                    "url": "https://edge.forgecdn.net/files/10463/756/Apotheosis-1.21.1-8.9.1.jar",
+                    "id": "10463756",
                     "parent_id": "313970",
                     "hashes": {
-                        "sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-                        "md5": "b259b029a133c32a88daf2f6e49f1663"
+                        "sha1": "ae3e3506ab7a4de8e3e8a01c93f5a28f7aa71b88",
+                        "md5": "858c0c4c0f64fa3c61cf39ce4ac99897"
                     },
                     "required_dependencies": [
-                        "898963",
                         "986583",
-                        "306770",
                         "283644",
-                        "1063926"
+                        "1063926",
+                        "898963",
+                        "306770"
                     ],
-                    "size": 7184314,
-                    "date_published": "2026-09-27T20:12:04.903Z"
+                    "size": 7292376,
+                    "date_published": "2026-12-20T08:29:13.817Z"
                 }
             ]
         },
@@ -10363,7 +10363,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "milfcore-0.10.0.jar",
+                    "file_name": "milfcore-0.11.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10371,25 +10371,25 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10457/910/milfcore-0.10.0.jar",
-                    "id": "10457910",
+                    "url": "https://edge.forgecdn.net/files/10495/121/milfcore-0.11.0.jar",
+                    "id": "10495121",
                     "parent_id": "1837184",
                     "hashes": {
-                        "sha1": "e7f23e020e435c4c4fdc0a8c3e1d3fb78861e6fb",
-                        "md5": "9076cf4b023d12025c48cecd5862d238"
+                        "sha1": "7424b42c4d21fac90c1df8699730de3ee72cbc39",
+                        "md5": "41d9e691cab4d4b09b5aff2d577d5cd4"
                     },
                     "required_dependencies": [
-                        "580555",
-                        "1816311",
-                        "401955",
-                        "1579725",
                         "1120180",
+                        "580555",
+                        "401955",
+                        "1816311",
                         "309927",
+                        "1082085",
                         "694962",
-                        "1082085"
+                        "1579725"
                     ],
-                    "size": 435340,
-                    "date_published": "2026-12-20T01:26:18.083Z"
+                    "size": 472142,
+                    "date_published": "2026-12-21T05:56:49.187Z"
                 }
             ]
         },
@@ -10503,7 +10503,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "MoogsNetherStructures-universal-1.21-3.2.1.jar",
+                    "file_name": "MoogsNetherStructures-universal-1.21-3.2.2.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -10524,18 +10524,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10217/180/MoogsNetherStructures-universal-1.21-3.2.1.jar",
-                    "id": "10217180",
+                    "url": "https://edge.forgecdn.net/files/10471/703/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+                    "id": "10471703",
                     "parent_id": "967466",
                     "hashes": {
-                        "sha1": "32c386788f921117cd5a5683248350ed78b0384b",
-                        "md5": "0f0acdf2215a4c171073503bb02fbe2c"
+                        "sha1": "35759ad92b8536ea2bd44d38d2e54211daa3a813",
+                        "md5": "0982be17381ab045571606bfd08a9865"
                     },
                     "required_dependencies": [
                         "1337167"
                     ],
-                    "size": 5048648,
-                    "date_published": "2026-12-11T14:25:58.247Z"
+                    "size": 5048651,
+                    "date_published": "2026-12-20T15:37:30.390Z"
                 }
             ]
         },
@@ -11899,7 +11899,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "neovitae-1.21.1-1.1.60.jar",
+                    "file_name": "neovitae-1.21.1-1.1.61.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11907,19 +11907,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10431/878/neovitae-1.21.1-1.1.60.jar",
-                    "id": "10431878",
+                    "url": "https://edge.forgecdn.net/files/10480/38/neovitae-1.21.1-1.1.61.jar",
+                    "id": "10480038",
                     "parent_id": "1404763",
                     "hashes": {
-                        "sha1": "8a6baf3485d776687a1da69bd4b9a95908dbb67c",
-                        "md5": "bb88132abec4b730cfee329fbdd0120c"
+                        "sha1": "2898ff50d21b57b894e5c7077c9b808895d1f5b0",
+                        "md5": "5aa22550be030dc5e8f97fd090fa5952"
                     },
                     "required_dependencies": [
-                        "388172",
-                        "538392"
+                        "538392",
+                        "388172"
                     ],
-                    "size": 12663303,
-                    "date_published": "2026-12-19T07:42:15.527Z"
+                    "size": 12669962,
+                    "date_published": "2026-12-20T20:54:53.293Z"
                 }
             ]
         },
@@ -15034,7 +15034,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.21.1-1.5.51.2541.jar",
+                    "file_name": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15042,16 +15042,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10407/985/sophisticatedcore-1.21.1-1.5.51.2541.jar",
-                    "id": "10407985",
+                    "url": "https://edge.forgecdn.net/files/10466/963/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+                    "id": "10466963",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "4da04f1b3881aeb792eea8ce70d0a81dea8ef1a5",
-                        "md5": "4682561e71e63876b1bed1450de9b4c0"
+                        "sha1": "957a8f34d2c18b0ef74999a8c5f02ed54c081ff7",
+                        "md5": "94f6def8c3e11fd6cad4192e612995b9"
                     },
                     "required_dependencies": [],
-                    "size": 1888178,
-                    "date_published": "2026-12-18T12:29:23.967Z"
+                    "size": 1888177,
+                    "date_published": "2026-12-20T12:30:08.507Z"
                 }
             ]
         },
@@ -15070,7 +15070,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedstorage-1.21.1-1.6.30.2280.jar",
+                    "file_name": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15078,18 +15078,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10407/987/sophisticatedstorage-1.21.1-1.6.30.2280.jar",
-                    "id": "10407987",
+                    "url": "https://edge.forgecdn.net/files/10466/964/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+                    "id": "10466964",
                     "parent_id": "619320",
                     "hashes": {
-                        "sha1": "fee964e2bd5ae18b0de9daa00bff5b112b2c6eb0",
-                        "md5": "26a0db553512e6565b8c51721f62c829"
+                        "sha1": "41c74dadcb7a8d00e1f2540b225a1a36eca240b6",
+                        "md5": "dc4a7817ce2b9711edaaabf305eb3102"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 2120769,
-                    "date_published": "2026-12-18T12:29:33.620Z"
+                    "size": 2120828,
+                    "date_published": "2026-12-20T12:30:20.143Z"
                 }
             ]
         },
@@ -15788,7 +15788,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supermartijn642corelib-1.1.29-neoforge-mc1.21.jar",
+                    "file_name": "supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -15797,16 +15797,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10414/239/supermartijn642corelib-1.1.29-neoforge-mc1.21.jar",
-                    "id": "10414239",
+                    "url": "https://edge.forgecdn.net/files/10459/774/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
+                    "id": "10459774",
                     "parent_id": "454372",
                     "hashes": {
-                        "sha1": "46b9d431cb68a3f2b0de43b6be4afa37e038ab1c",
-                        "md5": "fcd4383d384b66e121d8cf374f75cda1"
+                        "sha1": "9303fe24878856589660173e2696396494ec64a2",
+                        "md5": "07f24861731f443ac526f95658f31398"
                     },
                     "required_dependencies": [],
-                    "size": 595411,
-                    "date_published": "2026-12-18T15:43:34.540Z"
+                    "size": 595500,
+                    "date_published": "2026-12-20T03:45:11.823Z"
                 }
             ]
         },
@@ -15825,7 +15825,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+                    "file_name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15833,18 +15833,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10390/193/supplementaries-1.21.1-4.1.7-neoforge.jar",
-                    "id": "10390193",
+                    "url": "https://edge.forgecdn.net/files/10462/478/supplementaries-1.21.1-4.1.8-neoforge.jar",
+                    "id": "10462478",
                     "parent_id": "412082",
                     "hashes": {
-                        "sha1": "d83da9f46b2125f6ebb9a9161db25e674b29e54c",
-                        "md5": "39906a0bfd52c06e795a629c678f90af"
+                        "sha1": "3b52d6c563c7a46ba9abb047a12153cf809e848e",
+                        "md5": "97cb83d9241c56994efb5d816bc61194"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 13947648,
-                    "date_published": "2026-12-17T19:21:07.977Z"
+                    "size": 13948218,
+                    "date_published": "2026-12-20T07:13:01.697Z"
                 }
             ]
         },
