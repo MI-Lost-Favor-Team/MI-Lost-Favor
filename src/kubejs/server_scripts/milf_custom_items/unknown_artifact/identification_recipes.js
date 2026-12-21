@@ -166,12 +166,12 @@ ServerEvents.recipes(event => {
     }))
 
     Object.keys(tiers).forEach(tier => {
-        event.custom({ type: "milfcore:artifact_identification", tier: tier, inputs: toInputs(tiers[tier]) })
+        event.custom({ type: "milf:artifact_identification", tier: tier, inputs: toInputs(tiers[tier]) })
             .id(`milf:artifact_identification/${tier}`)
     })
 
     Object.keys(relics).forEach(relic => {
-        event.custom({ type: "milfcore:artifact_identification", relic: relic, inputs: toInputs(relics[relic]) })
+        event.custom({ type: "milf:artifact_identification", relic: relic, inputs: toInputs(relics[relic]) })
             .id(`milf:artifact_identification/relic/${relic.replace(":", "/")}`)
     })
 
