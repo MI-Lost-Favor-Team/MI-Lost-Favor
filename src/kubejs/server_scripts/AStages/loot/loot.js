@@ -44,6 +44,21 @@ const lootRestrictions = [
         everywhere: true,
         items: ['minecraft:netherite_scrap', 'minecraft:ancient_debris', 'minecraft:netherite_ingot'],
     },
+    {
+        stage: 'thaumaturge_mobs',
+        mods: 'thaumaturge',
+        lootTables: [
+            'minecraft:chests/simple_dungeon',
+            'minecraft:chests/jungle_temple',
+            'minecraft:chests/desert_pyramid',
+            'minecraft:chests/abandoned_mineshaft',
+            'minecraft:chests/stronghold_corridor',
+            'minecraft:chests/stronghold_crossing',
+            'minecraft:chests/stronghold_library',
+            'minecraft:chests/village/village_toolsmith',
+            'minecraft:chests/village/village_weaponsmith',
+        ]
+    },
     // diamonds/emeralds/lapis etc
     // {
     //     stage: 'gems_everywhere',
