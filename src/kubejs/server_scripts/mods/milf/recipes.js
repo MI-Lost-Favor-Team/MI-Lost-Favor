@@ -114,8 +114,9 @@ function milfAnvilRecipe(event, args) {
         type: "milf:anvil",
         input: Object.assign({}, args.inputItems[0][0], { count: args.inputItems[0][1] }),
         output: Object.assign({}, args.outputItems[0][0], { count: args.outputItems[0][1] }),
-        maxHit: args.maxHit || 0.35,
-        tier: args.tier || "stone"
+        baseHit: args.baseHit || 0.35,
+        tier: args.tier || "stone",
+        tool: args.tool || {tag: "milf:hammers"}
     }
     if (!args.compatOff) {
 
@@ -781,7 +782,7 @@ ServerEvents.recipes(event => {
             outputItems: [
                 [{ id: plate }],
             ],
-            maxHit: 0.61,
+            baseHit: 0.2,
             tier: "bronze"
         })
     })
@@ -793,7 +794,7 @@ ServerEvents.recipes(event => {
         outputItems: [
             [{ id: "modern_industrialization:iron_double_ingot" }],
         ],
-        maxHit: 0.22,
+        baseHit: 0.15,
         tier: "bronze"
     })
 
@@ -804,7 +805,7 @@ ServerEvents.recipes(event => {
         outputItems: [
             [{ id: "milf:glass_shard" }, 4],
         ],
-        maxHit: 0.9
+        baseHit: 0.9
     })
 
     milfAnvilRecipe(event, {
@@ -814,7 +815,7 @@ ServerEvents.recipes(event => {
         outputItems: [
             [{ id: "milf:glass_shard" }],
         ],
-        maxHit: 0.9
+        baseHit: 0.9
     })
 
     milfAnvilRecipe(event, {
