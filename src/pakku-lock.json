@@ -6681,7 +6681,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "firecore-neoforge-26.12.4-1.21.1.jar",
+                    "file_name": "firecore-neoforge-26.12.3-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6689,16 +6689,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10505/89/firecore-neoforge-26.12.4-1.21.1.jar",
-                    "id": "10505089",
+                    "url": "https://edge.forgecdn.net/files/10395/929/firecore-neoforge-26.12.3-1.21.1.jar",
+                    "id": "10395929",
                     "parent_id": "1784850",
                     "hashes": {
-                        "sha1": "235ce7ab2c3ab343999dd94f038ec1e4b03caf5e",
-                        "md5": "06f2270171fdc3407d3c7690d53c14ee"
+                        "sha1": "991aae3d8f0215b1b2ec0a82d845fa4a5ade3a1a",
+                        "md5": "aa0eb683953a2e50f6efd229e7372745"
                     },
                     "required_dependencies": [],
-                    "size": 1448367,
-                    "date_published": "2026-12-21T16:58:21.973Z"
+                    "size": 963216,
+                    "date_published": "2026-12-17T23:27:22.813Z"
                 }
             ]
         },
