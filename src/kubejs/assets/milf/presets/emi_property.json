@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "effects": [
+    {
+      "type": "gradient",
+      "params": {
+        "colors": "125468,1c5c59"
+      }
+    }
+  ]
+}

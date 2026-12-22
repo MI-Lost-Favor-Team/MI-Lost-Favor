@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "effects": [
+    {
+      "type": "color",
+      "params": {
+        "color": "9c3a00"
+      }
+    }
+  ]
+}

@@ -38,7 +38,7 @@ ItemEvents.modifyTooltips(event => {
         .append(Text.of("Shift ").bold().color("#ffb319"))
         .append(Text.translate("milf.for_details").color("#f5c25b"))
     const coinLines = ["header", "loot", "fishing", "bounty", "goblin", "dig_spot"]
-        .map(key => Text.translate(`milf.emi_info.coins.${key}`).color("#f5c25b"))
+        .map(key => Text.translate(`milf.coins.${key}.tooltip`).color("#f5c25b"))
     event.add(coins, { shift: false }, coinHint)
     event.add(coins, { shift: true }, coinLines)
 

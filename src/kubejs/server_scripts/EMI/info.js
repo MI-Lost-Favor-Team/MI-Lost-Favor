@@ -78,6 +78,24 @@ RecipeViewerEvents.addInformation('item', event => {
 	], [
 		Text.translate('milf.emi_info.enchanted_tree')
 	])
+	event.add('milf:faded_tome', [
+		Text.translate('milf.emi_info.faded_tome.source'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.faded_tome.use'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.faded_tome.reopen'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.faded_tome.treasure')
+	])
+	event.add('milf:sealed_gear', [
+		Text.translate('milf.emi_info.sealed_gear.source'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.sealed_gear.use'),
+		Text.translate('milf.emi_info.sealed_gear.epic'),
+		Text.translate('milf.emi_info.sealed_gear.mythic'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.sealed_gear.salvage')
+	])
 	event.add(['enigmaticlegacyplus:evil_essence', 'enigmaticlegacyplus:abyssal_heart', 'milf:soul_of_the_helpless'], [
 		Text.translate('milf.cursed_drops')
 	])
