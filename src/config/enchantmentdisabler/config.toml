@@ -4,6 +4,7 @@ version = 2
 [disabler]
 disabledEnchantmentsV2 = [
     [ "apothic_enchanting:chainsaw", { table = false, loot = false, trade = false } ],
+    [ "apothic_enchanting:boon_of_the_earth", { table = false, loot = false, trade = false } ],
     [ "devices:coin_magnet", { table = false, loot = false, trade = false } ],
     [ "enderzoology:soulbound", { table = false, loot = false, trade = false } ],
     [ "ars_elemental:soulbound", { table = false, loot = false, trade = false } ],

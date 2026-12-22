@@ -18,7 +18,6 @@
                 "levels": {
                     "minecraft:efficiency": 5,
                     "minecraft:fortune": 4,
-                    "apothic_enchanting:boon_of_the_earth": 3,
                     "minecraft:unbreaking": 5,
                     "minecraft:mending": 1
                 }

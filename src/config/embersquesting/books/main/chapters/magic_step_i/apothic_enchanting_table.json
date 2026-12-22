@@ -40,13 +40,5 @@
       "type": "item"
     }
   ],
-  "rewards": [
-    {
-      "title": "Enchanted Book in looting chests",
-      "id": "milf:stage/apothic_enchanting_table",
-      "type": "custom",
-      "auto": "claim"
-    }
-  ],
   "shape": "diamond"
 }
