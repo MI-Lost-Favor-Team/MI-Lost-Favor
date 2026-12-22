@@ -1,7 +1,15 @@
 {
   "title": "<lang key=block.milf.stone_anvil>",
   "description": [
-    "<lang key=milf.quest.first_steps.stone_anvil.desc>"
+    "The stone anvil will be your best friend to perform such meaningful physical experiments as smashing items down with a hammer (ah, the wonders of Newton's third law, such delight).",
+    "",
+    "Works fairly similarly to the chopping block (same RMB to insert, Shift + RMB to extract, refill from the offhand and yada yada), but with a slightly different minigame.",
+    "",
+    "Each hammer hit will add the percentage specified in the recipe to the progress. If you manage to hit the anvil when the marker is right at the end of its path, the minigame speed will increase.",
+    "",
+    "Each subsequent hit will grant the base amount multiplied by the speed multiplier (but only up to 100% per hit!). The stone anvil is still quite crude and makeshift, so the best multiplier you can reach on it is a mere 3x.",
+    "",
+    "In the inevitable situation where you miss and hit your unfortunately placed thumb, you lose the rhythm (and thus all the speed accumulated) from the pain endured."
   ],
   "icon": "milf:stone_anvil",
   "x": 17,
