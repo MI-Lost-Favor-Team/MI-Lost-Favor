@@ -499,7 +499,7 @@ ServerEvents.recipes(event => {
         outputItems: [
             [{ id: "embers:ember_crystal" }],
         ],
-        maxHit: 0.52,
+        baseHit: 0.1,
         tier: "bronze",
         removeRecipe:true
     })
