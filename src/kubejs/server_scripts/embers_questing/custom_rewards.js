@@ -282,11 +282,6 @@ Object.entries({
         silent: true
     },
 
-    "milf:stage/apothic_enchanting_table": {
-        stages: ["enchanted_book_everywhere"],
-        silent: true
-    },
-
     "milf:stage/bronze_plate": {
         stages: ["gems_everywhere"],
         silent: true

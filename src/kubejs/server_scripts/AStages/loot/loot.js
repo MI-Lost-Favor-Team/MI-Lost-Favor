@@ -35,11 +35,6 @@ const lootRestrictions = [
         tags: ['simplyswords:uniques', 'simplybows:uniques']
     },
     {
-        stage: 'enchanted_book_everywhere',
-        everywhere: true,
-        items: 'minecraft:enchanted_book',
-    },
-    {
         stage: 'netherite_scrap_everywhere',
         everywhere: true,
         items: ['minecraft:netherite_scrap', 'minecraft:ancient_debris', 'minecraft:netherite_ingot'],

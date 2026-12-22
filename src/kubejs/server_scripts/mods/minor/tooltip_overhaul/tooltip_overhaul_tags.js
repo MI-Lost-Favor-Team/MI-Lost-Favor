@@ -541,7 +541,7 @@ ServerEvents.tags('item', event => {
             'malum:rune_of_spell_mastery', 'malum:rune_of_stone_ward', 'malum:rune_of_twinned_duration',
             'malum:rune_of_unnatural_stamina', 'malum:rune_of_vitality', 'malum:rune_of_volatile_distortion',
             'malum:runic_brooch', 'malum:runic_sap', 'malum:runic_sapball', 'malum:totemic_staff',
-            'minecraft:enchanted_book', 'minecraft:enchanted_golden_apple', 'minecraft:totem_of_undying',
+            'milf:faded_tome', 'minecraft:enchanted_book', 'minecraft:enchanted_golden_apple', 'minecraft:totem_of_undying',
             'minecraft:ward_armor_trim_smithing_template', 'monsterplus:ancient_scroll',
             'monsterplus:dark_scroll_crystal_circle', 'monsterplus:dark_scroll_crystal_line',
             'monsterplus:enchanted_scroll', 'mowziesmobs:sculptor_staff', 'neovitae:arcane_scribe_tool',
