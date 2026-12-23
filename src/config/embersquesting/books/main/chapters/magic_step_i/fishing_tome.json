@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:fishing_tome",
-  "x": 76.87,
-  "y": 28.65,
+  "x": 76.41000000000001,
+  "y": 25.669999999999998,
   "deps": {
     "all": [
       "magic_step_i/tomes"

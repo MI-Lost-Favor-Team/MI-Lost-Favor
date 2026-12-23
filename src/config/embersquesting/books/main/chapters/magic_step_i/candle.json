@@ -13,6 +13,7 @@
   },
   "tasks": [
     {
+      "match_components": "none",
       "item": "hexerei:candle",
       "components": "{\"minecraft:custom_data\":{effect:\"hexerei:growth_effect\",effectParticle:{particle0:\"hexerei:broom_particle_6\",particle1:\"hexerei:broom_particle_5\",particle2:\"hexerei:broom_particle_4\",particle3:\"minecraft:smoke\"},herb:{effectAmplifierMultiplier:1.0f,effectCooldownMultiplier:1.0f,effectDurationMultiplier:1.0f,layer:\"hexerei:textures/block/candle_herb_layer.png\",meltingSpeedMultiplier:1.0f,radiusMultiplier:1.0f}}}",
       "type": "item"
@@ -23,5 +24,6 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "circle",
+  "lines_out": "hover"
 }

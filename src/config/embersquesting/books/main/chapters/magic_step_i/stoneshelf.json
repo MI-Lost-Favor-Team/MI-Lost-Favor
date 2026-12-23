@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:stoneshelf",
-  "x": 81.18,
-  "y": 34.19,
+  "x": 80.72000000000001,
+  "y": 31.209999999999997,
   "deps": {
     "all": [
       "magic_step_i/bookshelf"

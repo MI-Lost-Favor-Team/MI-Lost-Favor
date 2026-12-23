@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:fluid_storage_node",
-  "x": 90.37,
-  "y": 14.14,
+  "x": 90.42875000000001,
+  "y": 11.521250000000002,
   "deps": {
     "all": [
       "magic_step_i/storage_node_2"

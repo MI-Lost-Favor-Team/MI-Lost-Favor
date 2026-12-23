@@ -1,11 +1,12 @@
 {
   "title": "",
   "icon": "apothic_enchanting:beeshelf",
-  "x": 80.92,
-  "y": 35.55,
+  "x": 80.46000000000001,
+  "y": 32.56999999999999,
   "deps": {
     "all": [
-      "magic_step_i/bookshelf"
+      "magic_step_i/bookshelf",
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [
@@ -14,5 +15,6 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "circle",
+  "lines_in": "hover"
 }

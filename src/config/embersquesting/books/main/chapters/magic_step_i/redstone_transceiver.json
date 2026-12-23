@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.redstone_transceiver.desc>"
   ],
   "icon": "spectrum:redstone_transceiver",
-  "x": 83.38,
-  "y": 26.19,
+  "x": 83,
+  "y": 23.5,
   "deps": {
     "all": [
       "magic_step_i/onyx_shard"

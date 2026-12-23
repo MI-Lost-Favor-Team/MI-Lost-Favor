@@ -5,6 +5,11 @@
   "scope": "team",
   "links": [
     {
+      "quest": "magic_step_i/pedestal_onyx",
+      "x": 9.21,
+      "y": 21.55
+    },
+    {
       "quest": "magic_step_i/magebloom_brush",
       "x": 153.0,
       "y": 23.0

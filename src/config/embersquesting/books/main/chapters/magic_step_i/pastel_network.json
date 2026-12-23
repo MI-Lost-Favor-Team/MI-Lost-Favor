@@ -3,11 +3,11 @@
   "description": [
     "<lang key=milf.quest.magic_step_i.pastel_network.desc>"
   ],
-  "x": 81.83,
-  "y": 16.25,
+  "x": 81.88875,
+  "y": 13.631250000000001,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

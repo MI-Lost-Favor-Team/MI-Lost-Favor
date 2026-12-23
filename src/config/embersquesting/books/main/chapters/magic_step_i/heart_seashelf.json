@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:heart_seashelf",
-  "x": 79.81,
-  "y": 37.76,
+  "x": 79.35000000000001,
+  "y": 34.78,
   "deps": {
     "all": [
       "magic_step_i/infused_seashelf"

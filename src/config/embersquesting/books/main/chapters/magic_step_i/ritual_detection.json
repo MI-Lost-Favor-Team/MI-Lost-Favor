@@ -1,11 +1,11 @@
 {
   "title": "",
   "icon": "ars_elemental:ritual_detection",
-  "x": 78.75,
-  "y": 25.35,
+  "x": 80.38875,
+  "y": 16.25625,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

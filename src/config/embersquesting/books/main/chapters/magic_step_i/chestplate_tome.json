@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:chestplate_tome",
-  "x": 77.66,
-  "y": 29.56,
+  "x": 77.2,
+  "y": 26.58,
   "deps": {
     "all": [
       "magic_step_i/tomes"

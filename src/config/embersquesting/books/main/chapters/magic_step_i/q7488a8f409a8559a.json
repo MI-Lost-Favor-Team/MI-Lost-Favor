@@ -5,7 +5,8 @@
   "y": 10.03,
   "deps": {
     "all": [
-      "magic_step_i/archivers_bookshelf"
+      "magic_step_i/archivers_bookshelf",
+      "magic_step_i/bibliophage"
     ]
   },
   "tasks": [

@@ -5,7 +5,7 @@
   "y": 25.06,
   "deps": {
     "all": [
-      "magic_step_ii/pedestal_onyx"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

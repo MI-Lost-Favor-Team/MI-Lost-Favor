@@ -17,6 +17,12 @@ ServerEvents.recipes(event => {
         'neovitae:tabula_rasa'
     )
 
+    event.replaceInput(
+        { id: "apothic_enchanting:seashelf" },
+        '#c:bookshelves',
+        'cognition:archivers_bookshelf'
+    )
+
 
     const tomeRecipes = [
         {
@@ -136,6 +142,9 @@ ServerEvents.recipes(event => {
 
     pedestalFromRecipe(event, {
         id: "apothic_enchanting:hellshelf",
+        replace: [
+            { from: "#c:bookshelves", to: "cognition:archivers_bookshelf" }
+        ],
         tier: "advanced",
         time: 200,
         citrine: 8,

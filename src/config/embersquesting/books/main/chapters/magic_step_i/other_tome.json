@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:other_tome",
-  "x": 77.92,
-  "y": 27.24,
+  "x": 77.46000000000001,
+  "y": 24.259999999999998,
   "deps": {
     "all": [
       "magic_step_i/tomes"

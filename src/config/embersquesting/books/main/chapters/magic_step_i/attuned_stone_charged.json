@@ -1,11 +1,16 @@
 {
   "title": "",
+  "description": [
+    "<lang key=milf.quest.magic_step_i.attuned_stone_charged.desc>"
+  ],
   "icon": "enchanted:attuned_stone_charged",
   "x": 42.03,
   "y": 27.09,
   "deps": {
     "all": [
-      "magic_step_i/attuned_stone"
+      "magic_step_i/attuned_stone",
+      "magic_step_i/circle_magic",
+      "magic_step_i/ritual_chalk"
     ]
   },
   "tasks": [
@@ -14,5 +19,8 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "star",
+  "size": 1.25,
+  "lines_in": "hover",
+  "lines_out": "hover"
 }

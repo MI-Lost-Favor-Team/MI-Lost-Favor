@@ -1,7 +1,7 @@
 {
   "title": "<lang key=block.spectrum.pedestal_onyx>",
   "description": [
-    "<lang key=milf.quest.magic_step_ii.pedestal_onyx.desc>",
+    "<lang key=milf.quest.magic_step_i.pedestal_onyx.desc>",
     {
       "world_preview": true,
       "layers": [
@@ -112,13 +112,16 @@
     }
   ],
   "icon": "spectrum:pedestal_onyx",
-  "x": 9.21,
-  "y": 21.55,
+  "x": 81.84375,
+  "y": 17.375,
   "deps": {
     "all": [
       "magic_step_i/onyx_shard"
     ]
   },
+  "aliases": [
+    "magic_step_ii/pedestal_onyx"
+  ],
   "tasks": [
     {
       "advancement": "spectrum:midgame/spectrum_midgame",

@@ -4,8 +4,8 @@
     ""
   ],
   "icon": "apothic_enchanting:glowing_hellshelf",
-  "x": 77.79,
-  "y": 39.08,
+  "x": 77.33000000000001,
+  "y": 36.099999999999994,
   "deps": {
     "all": [
       "magic_step_i/infused_hellshelf"

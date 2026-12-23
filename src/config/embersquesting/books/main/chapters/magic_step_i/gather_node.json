@@ -4,8 +4,8 @@
     ""
   ],
   "icon": "spectrum:gather_node",
-  "x": 81.83,
-  "y": 12.85,
+  "x": 81.88875,
+  "y": 10.231250000000001,
   "deps": {
     "all": [
       "magic_step_i/gather_node_2"

@@ -1,11 +1,11 @@
 {
   "title": "",
   "icon": "ars_elemental:ritual_attraction",
-  "x": 82.05,
-  "y": 26.43,
+  "x": 84.6075,
+  "y": 15.162500000000001,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

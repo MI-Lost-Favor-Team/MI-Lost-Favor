@@ -44,6 +44,19 @@ ServerEvents.recipes(event => {
         removeRecipeId: "spectrum:pedestal/tier1/pedestal_all_basic"
     })
 
+    const fusionShrineIds = [
+        "spectrum:pedestal/tier2/fusion_shrine_basalt",
+        "spectrum:pedestal/tier2/fusion_shrine_calcite"
+    ]
+    fusionShrineIds.forEach(id => {
+        event.forEachRecipe({ id: id }, recipe => {
+            const shrineJson = JSON.parse(recipe.json)
+            shrineJson.key.A = "enchanted:attuned_stone_charged"
+            recipe.remove()
+            event.custom(shrineJson).id(id)
+        })
+    })
+
     customPestleAndMortarCraft(event, {
         ingredients: [
             { item: 'spectrum:citrine_powder' },

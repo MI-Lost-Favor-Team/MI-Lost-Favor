@@ -1,11 +1,12 @@
 {
   "title": "",
   "icon": "apothic_enchanting:hellshelf",
-  "x": 78.55,
-  "y": 35.77,
+  "x": 78.09,
+  "y": 32.790000000000006,
   "deps": {
     "all": [
-      "magic_step_i/seashelf"
+      "magic_step_i/seashelf",
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [
@@ -14,5 +15,6 @@
       "type": "item"
     }
   ],
-  "shape": "diamond"
+  "shape": "diamond",
+  "lines_in": "hover"
 }

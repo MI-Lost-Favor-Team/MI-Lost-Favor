@@ -4,8 +4,8 @@
     ""
   ],
   "icon": "spectrum:provider_node",
-  "x": 84.74,
-  "y": 12.94,
+  "x": 84.79875,
+  "y": 10.321250000000001,
   "deps": {
     "all": [
       "magic_step_i/provider_node_2"

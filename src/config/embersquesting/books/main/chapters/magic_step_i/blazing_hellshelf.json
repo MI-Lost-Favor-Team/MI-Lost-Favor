@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.blazing_hellshelf.desc>"
   ],
   "icon": "apothic_enchanting:blazing_hellshelf",
-  "x": 76.79,
-  "y": 38.41,
+  "x": 76.33000000000001,
+  "y": 35.42999999999999,
   "deps": {
     "all": [
       "magic_step_i/infused_hellshelf"

@@ -1,11 +1,11 @@
 {
   "title": "",
   "icon": "ars_nouveau:ritual_cloudshaping",
-  "x": 81.04,
-  "y": 17.53,
+  "x": 79.2325,
+  "y": 16.725,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

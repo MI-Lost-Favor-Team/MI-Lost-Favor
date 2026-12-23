@@ -1,11 +1,12 @@
 {
   "title": "",
   "icon": "apothic_enchanting:seashelf",
-  "x": 78.93,
-  "y": 34.11,
+  "x": 78.47000000000001,
+  "y": 31.13,
   "deps": {
     "all": [
-      "magic_step_i/bookshelf"
+      "magic_step_i/bookshelf",
+      "magic_step_i/archivers_bookshelf"
     ]
   },
   "tasks": [

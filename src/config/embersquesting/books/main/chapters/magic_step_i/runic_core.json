@@ -30,7 +30,8 @@
   "y": 16.33,
   "deps": {
     "all": [
-      "magic_step_i/rune_slab_inert"
+      "magic_step_i/rune_slab_inert",
+      "magic_step_i/candle"
     ]
   },
   "tasks": [

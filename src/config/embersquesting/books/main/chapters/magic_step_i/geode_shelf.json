@@ -4,11 +4,12 @@
     "<lang key=milf.quest.magic_step_i.geode_shelf.desc>"
   ],
   "icon": "apothic_enchanting:geode_shelf",
-  "x": 77.46,
-  "y": 34.93,
+  "x": 77,
+  "y": 31.95,
   "deps": {
     "all": [
-      "magic_step_i/bookshelf"
+      "magic_step_i/bookshelf",
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [
@@ -17,5 +18,6 @@
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "circle",
+  "lines_in": "hover"
 }

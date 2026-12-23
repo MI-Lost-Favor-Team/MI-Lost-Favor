@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.bookshelf.desc>"
   ],
   "icon": "minecraft:bookshelf",
-  "x": 79.32,
-  "y": 32.45,
+  "x": 78.86,
+  "y": 29.470000000000002,
   "deps": {
     "all": [
       "magic_step_i/apothic_enchanting_table"

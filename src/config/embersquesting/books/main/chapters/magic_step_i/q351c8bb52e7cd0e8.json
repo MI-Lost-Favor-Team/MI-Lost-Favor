@@ -77,7 +77,8 @@
   "y": 21.54,
   "deps": {
     "all": [
-      "magic_step_i/q2cbd884256778d81"
+      "magic_step_i/q2cbd884256778d81",
+      "magic_step_i/attuned_stone_charged"
     ]
   },
   "tasks": [

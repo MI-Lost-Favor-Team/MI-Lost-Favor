@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.omni_gather_node.desc>"
   ],
   "icon": "spectrum:omni_gather_node",
-  "x": 80.71,
-  "y": 13.27,
+  "x": 80.76875,
+  "y": 10.651250000000001,
   "deps": {
     "all": [
       "magic_step_i/gather_node_2"

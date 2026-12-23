@@ -4,8 +4,8 @@
     "<lang key=milf.quest.magic_step_i.sightshelf.desc>"
   ],
   "icon": "apothic_enchanting:sightshelf",
-  "x": 78.98,
-  "y": 38.92,
+  "x": 78.52000000000001,
+  "y": 35.94,
   "deps": {
     "all": [
       "magic_step_i/infused_hellshelf"

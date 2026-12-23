@@ -1,11 +1,12 @@
 {
   "title": "",
   "icon": "ars_nouveau:ritual_animal_summon",
-  "x": 82.97,
-  "y": 17.6,
+  "x": 33.3,
+  "y": 18.5,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/ritual_brazier",
+      "rock_and_steam/lapis_lazuli"
     ]
   },
   "tasks": [

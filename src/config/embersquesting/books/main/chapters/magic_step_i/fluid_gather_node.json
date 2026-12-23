@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "spectrum:fluid_gather_node",
-  "x": 82.96,
-  "y": 13.27,
+  "x": 83.01875,
+  "y": 10.651250000000001,
   "deps": {
     "all": [
       "magic_step_i/gather_node_2"

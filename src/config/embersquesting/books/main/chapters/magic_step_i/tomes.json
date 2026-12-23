@@ -3,8 +3,8 @@
   "description": [
     "<lang key=milf.quest.magic_step_i.tomes.desc>"
   ],
-  "x": 80.46,
-  "y": 27.48,
+  "x": 80,
+  "y": 24.5,
   "deps": {
     "all": [
       "magic_step_i/onyx_shard"

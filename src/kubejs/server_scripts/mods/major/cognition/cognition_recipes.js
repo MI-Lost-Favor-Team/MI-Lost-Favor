@@ -2,6 +2,21 @@ ServerEvents.recipes(event => {
     event.replaceInput({ mod: 'cognition' }, 'minecraft:emerald', 'enchanted:attuned_stone')
     event.replaceInput({ mod: 'cognition' }, 'minecraft:copper_ingot', 'embers:dawnstone_ingot')
 
+    milfShaped(event, {
+        pattern: [
+            "PPP",
+            "BFB",
+            "PPP"
+        ],
+        key: {
+            P: { tag: "minecraft:planks" },
+            B: { item: "minecraft:book" },
+            F: { item: "cognition:cognitive_flux" }
+        },
+        outputItems: [[{ id: "cognition:archivers_bookshelf" }, 1]],
+        removeRecipe: true
+    })
+
     miMachineRecipe(event, {energy:2, time:100, machine:"modern_industrialization:mixer",
         inputItems:[
             [{tag:'milf:basic_gemstone_powders'}, 4],

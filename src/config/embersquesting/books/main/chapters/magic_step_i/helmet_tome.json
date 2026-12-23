@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:helmet_tome",
-  "x": 80.08,
-  "y": 29.14,
+  "x": 79.62,
+  "y": 26.16,
   "deps": {
     "all": [
       "magic_step_i/tomes"

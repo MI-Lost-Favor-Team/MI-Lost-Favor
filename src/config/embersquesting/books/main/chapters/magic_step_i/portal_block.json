@@ -4,11 +4,11 @@
     "<lang key=milf.quest.magic_step_i.portal_block.desc>"
   ],
   "icon": "milf:textures/gui/dimensions/void.png",
-  "x": 85.46,
-  "y": 19.65,
+  "x": 84.13875,
+  "y": 18.19375,
   "deps": {
     "all": [
-      "magic_step_i/onyx_shard"
+      "magic_step_i/pedestal_onyx"
     ]
   },
   "tasks": [

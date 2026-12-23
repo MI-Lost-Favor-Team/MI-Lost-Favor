@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:boots_tome",
-  "x": 81.01,
-  "y": 30.33,
+  "x": 80.55000000000001,
+  "y": 27.349999999999998,
   "deps": {
     "all": [
       "magic_step_i/tomes"

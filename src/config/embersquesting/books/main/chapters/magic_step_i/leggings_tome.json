@@ -1,8 +1,8 @@
 {
   "title": "",
   "icon": "apothic_enchanting:leggings_tome",
-  "x": 82.12,
-  "y": 29.87,
+  "x": 81.66000000000001,
+  "y": 26.89,
   "deps": {
     "all": [
       "magic_step_i/tomes"

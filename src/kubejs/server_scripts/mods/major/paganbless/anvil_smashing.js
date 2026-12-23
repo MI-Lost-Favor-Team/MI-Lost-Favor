@@ -44,6 +44,15 @@ ServerEvents.recipes(event => {
         [{ "id": 'hangglider:glider_framework' }, 1]
     )
 
+    anvulRecipe(
+        [
+            [{ "item": "paganbless:black_thorn_log" }, 1],
+            [{ "item": "minecraft:skeleton_skull" }, 1],
+            [{ "item": "hexerei:candle" }, 3],
+        ],
+        [{ "id": 'paganbless:runic_core' }, 1]
+    )
+
 
     //#region mi stuff
 
