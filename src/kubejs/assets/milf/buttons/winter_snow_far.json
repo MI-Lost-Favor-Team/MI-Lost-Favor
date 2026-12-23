@@ -1,0 +1,14 @@
+{
+    "x": -1920,
+    "y": -1081,
+    "width": 3840,
+    "height": 2162,
+    "anchor": "middle_center",
+    "active": false,
+    "sprites": {
+        "enabled": "milf:menu/winter/snow_far"
+    },
+    "action": {
+        "type": "packmenu:none"
+    }
+}

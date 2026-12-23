@@ -1,0 +1,21 @@
+{
+    "x": -92,
+    "y": -104,
+    "width": 184,
+    "height": 12,
+    "anchor": "middle_center",
+    "active": false,
+    "sprites": {
+        "enabled": "milf:menu/empty"
+    },
+    "action": {
+        "type": "packmenu:none"
+    },
+    "icon": {
+        "texture": "milf:menu/winter/panel_snow",
+        "width": 184,
+        "height": 12,
+        "x_offset": 0,
+        "y_offset": -10
+    }
+}

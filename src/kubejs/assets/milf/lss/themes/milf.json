@@ -2,7 +2,7 @@
   "name": "Lost Favor",
   "base": "classic",
   "sidebar": "embersquesting:original",
-  "sheets": ["milf:lss/milf_extra.lss"],
+  "sheets": ["milf:lss/milf_extra.lss", "milf:lss/milf_winter.lss"],
   "palette": {
     "bg": "#141219",
     "panel": "#24212f",
@@ -70,7 +70,8 @@
     "line_exclusive": "#ef7a85",
     "line_requires": "#7fb2ee",
     "line_required_for": "#f0c674",
-    "line_width": 1.5,
+    "line_width": 28,
+    "line_shader": "shader(milf:garland_line)",
     "line_speed": 1.0
   },
   "textures": {

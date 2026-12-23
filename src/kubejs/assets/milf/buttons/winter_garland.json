@@ -1,0 +1,14 @@
+{
+    "x": -92,
+    "y": -105,
+    "width": 184,
+    "height": 18,
+    "anchor": "middle_center",
+    "active": false,
+    "sprites": {
+        "enabled": "milf:menu/winter/garland_panel"
+    },
+    "action": {
+        "type": "packmenu:none"
+    }
+}

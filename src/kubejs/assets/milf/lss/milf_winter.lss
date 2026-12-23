@@ -1,0 +1,11 @@
+#eq_graph {
+  background: shader(milf:lost_sky_winter, U_SkyColor=#ff1b1824, U_Color=#80848dcb, U_Color2=#609ea5d6);
+}
+
+#eq_sidebar {
+  overlay: shader(milf:snow_cap, U_Right=5) translate(0, -7);
+}
+
+#eq_sidebar.eq_floating {
+  overlay: empty;
+}

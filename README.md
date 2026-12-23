@@ -1,4 +1,4 @@
-![MI:Lost Favor](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/milf_header_anim.webp?raw=true)
+![MI:Lost Favor](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/normal/milf_header_anim.webp?raw=true)
 
 ![alt text](https://github.com/MI-Lost-Favor-Team/MI-Lost-Favor/blob/main/assets/what_is_milf.png?raw=true)
 
