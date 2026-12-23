@@ -107,6 +107,8 @@ let $matcherJavaClass = Java.loadClass("java.util.regex.Matcher")
 let $LinkedHashMap = Java.loadClass("java.util.LinkedHashMap")
 
 let $EntityJoinLevelEvent = Java.loadClass("net.neoforged.neoforge.event.entity.EntityJoinLevelEvent")
+let $PlayerEvent$PlayerChangedDimensionEvent = Java.loadClass("net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerChangedDimensionEvent")
+let $PlayerEvent$PlayerLoggedInEvent = Java.loadClass("net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedInEvent")
 let $DeerEntity = Java.loadClass("com.yanny.ytech.configuration.entity.DeerEntity")
 let $AvoidEntityGoal = Java.loadClass("net.minecraft.world.entity.ai.goal.AvoidEntityGoal")
 

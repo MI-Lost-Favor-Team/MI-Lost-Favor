@@ -467,6 +467,7 @@ global.disabledItems = [
     new DisabledItemBuilder("farmersdelight:flint_knife")
         .replaceWith("milf:flint_knife").replaceIn(["LOOT_TABLES"]),
     new DisabledItemBuilder("embersteamsandclaims:claim_block"),
+    new DisabledItemBuilder("firecore:compendium"),
 
 ].map(builder => builder.build())
 
