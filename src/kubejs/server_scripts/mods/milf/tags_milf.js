@@ -1,6 +1,10 @@
 ServerEvents.tags('item', event => {
     event.add("milf:runes", global.milfRunes)
 
+    event.add("milf:ritual_knives", ["enchanted:arthana", "milf:ritual_knife"])
+    event.add("minecraft:swords", "milf:ritual_knife")
+    event.add("milf:crimson_veil_exits", "risus:guilty_apple")
+
     event.add("milf:sweet_berries", ["minecraft:sweet_berries"])
     event.add("milf:claws", ["friendsandfoes:crab_claw", "starcatcher:lava_crab_claw", "cataclysm:chitin_claw"])
 

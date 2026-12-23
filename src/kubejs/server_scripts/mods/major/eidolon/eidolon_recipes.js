@@ -70,7 +70,44 @@ ServerEvents.recipes(event => {
             'eidolon_repraised:silver_block',
             'eidolon_repraised:raw_silver_block',
             'eidolon_repraised:soul_enchanter',
+            'eidolon_repraised:athame',
         ]
+    })
+
+    customWorktable(event, {
+        pattern: [
+            "p a",
+            "ilg",
+            " k "
+        ],
+        reagents: ["fheu"],
+        key: {
+            a: { tag: "c:ingots/arcane_gold" },
+            e: { item: "minecraft:ender_pearl" },
+            f: { item: "minecraft:flint" },
+            g: { item: "eidolon_repraised:gold_inlay" },
+            h: { item: "eidolon_repraised:holy_symbol" },
+            i: { item: "eidolon_repraised:pewter_inlay" },
+            k: { item: "milf:ritual_knife" },
+            l: { item: "eidolon_repraised:lesser_soul_gem" },
+            p: { tag: "c:ingots/pewter" },
+            u: { item: "eidolon_repraised:unholy_symbol" }
+        },
+        result: "eidolon_edoni:all_rounder",
+        removeRecipe: true
+    })
+
+    Object.entries({
+        "eidolon_repraised:light": "hallowed",
+        "eidolon_repraised:dark": "defiled"
+    }).forEach(([deity, form]) => {
+        event.custom({
+            type: "eidolon_repraised:chant_conversion",
+            deity: deity,
+            min_devotion: 10.0,
+            input: { type: "neoforge:components", items: "milf:ritual_knife", components: { "milf:knife_form": "athame" } },
+            output: { id: "milf:ritual_knife", count: 1, components: { "milf:knife_form": form } }
+        })
     })
 
 

@@ -553,7 +553,7 @@ ServerEvents.tags('item', event => {
             'neovitae:sigil_suppression', 'neovitae:sigil_teleposition', 'neovitae:teleposer_focus',
             'netherman:chance_totem', 'not_enough_glyphs:spell_binder', 'not_enough_glyphs:thread_earth_focus',
             'not_enough_glyphs:thread_shaper_focus', 'not_enough_glyphs:thread_summon_focus',
-            'not_enough_glyphs:thread_wild_magic', 'paganbless:athame', 'paganbless:black_thorn_staff',
+            'not_enough_glyphs:thread_wild_magic', 'paganbless:athame', 'milf:ritual_knife', 'paganbless:black_thorn_staff',
             'paganbless:pentacle', 'paganbless:wand',
             'reliquified_ars_nouveau:architects_staff', 'reliquified_ars_nouveau:mana_ring',
             'reliquified_ars_nouveau:whirlisprig_petals', 'risus:lucky_charm', 'risus:totem_of_unyielding',

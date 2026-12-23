@@ -8,12 +8,18 @@
   "y": 21.5,
   "deps": {
     "all": [
-      "magic_step_ii/magebloom_crop"
+      "magic_step_ii/magebloom_crop",
+      "magic_step_ii/ritual_knife_path"
     ]
   },
   "tasks": [
     {
       "item": "milf:crimson_veil_elixir",
+      "type": "item"
+    },
+    {
+      "optional": true,
+      "item": "milf:crimson_veil_vial",
       "type": "item"
     }
   ],

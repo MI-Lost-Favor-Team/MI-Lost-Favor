@@ -1436,7 +1436,7 @@ ServerEvents.recipes(event => {
             "r": { "item": "ars_nouveau:magebloom_crop" },
             "u": { "tag": "eidolon_repraised:patron_symbol" },
         },
-        result: "milf:crimson_veil_elixir",
+        result: "milf:crimson_veil_vial",
         count: 8
     })
 

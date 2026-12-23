@@ -32,9 +32,10 @@ ServerEvents.recipes(event => {
             { "item": "paganbless:essence_of_the_forest" },
         ],
         heatRequirement: "heated",
-        output: "enchanted:arthana",
-        removeRecipe: true
+        output: "milf:ritual_knife"
     })
+    event.remove({ output: "enchanted:arthana" })
+    event.shapeless("milf:ritual_knife", ["enchanted:arthana"])
 
     function anvil_recipe(inputs, output) {
         paganAnvilSmashingRecipe(event, {

@@ -22,7 +22,7 @@ LootJS.modifiers(event => {
 
     creeperOverhaulCreepers.forEach(creeper => {
         event.addEntityModifier(creeper).pool(pool => {
-            pool.when(c => c.matchMainHand("enchanted:arthana").randomChanceWithEnchantment("minecraft:looting", [0.2, 0.4, 0.6, 0.8, 1.0, 1.0, 1.0, 1.0, 1.0]))
+            pool.when(c => c.matchMainHand("#milf:ritual_knives").randomChanceWithEnchantment("minecraft:looting", [0.2, 0.4, 0.6, 0.8, 1.0, 1.0, 1.0, 1.0, 1.0]))
             pool.addEntry(LootEntry.of("enchanted:creeper_heart"))
         })
     })

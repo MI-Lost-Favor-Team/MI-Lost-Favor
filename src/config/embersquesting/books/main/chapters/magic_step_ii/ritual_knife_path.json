@@ -1,0 +1,35 @@
+{
+  "title": "<lang key=milf.quest.magic_step_ii.ritual_knife_path.title>",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.ritual_knife_path.desc>"
+  ],
+  "icon": "milf:ritual_knife{\"milf:knife_form\":\"hallowed\"}",
+  "x": 80.35,
+  "y": 23.6,
+  "deps": {
+    "min": {
+      "count": 1,
+      "of": [
+        "magic_step_ii/holy_symbol",
+        "magic_step_ii/unholy_symbol"
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "match_components": "fuzzy",
+      "item": "milf:ritual_knife",
+      "components": "{\"milf:knife_form\":\"hallowed\"}",
+      "type": "item"
+    },
+    {
+      "match_components": "fuzzy",
+      "item": "milf:ritual_knife",
+      "components": "{\"milf:knife_form\":\"defiled\"}",
+      "type": "item"
+    }
+  ],
+  "complete": "any",
+  "shape": "diamond",
+  "lines_out": "hover"
+}

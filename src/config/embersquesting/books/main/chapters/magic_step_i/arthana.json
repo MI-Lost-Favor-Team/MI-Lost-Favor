@@ -3,7 +3,7 @@
   "description": [
     "<lang key=milf.quest.magic_step_i.arthana.desc>"
   ],
-  "icon": "enchanted:arthana",
+  "icon": "milf:ritual_knife",
   "x": 16.8,
   "y": 25.0,
   "deps": {
@@ -13,7 +13,8 @@
   },
   "tasks": [
     {
-      "item": "enchanted:arthana",
+      "match_components": "none",
+      "item": "milf:ritual_knife",
       "type": "item"
     }
   ],

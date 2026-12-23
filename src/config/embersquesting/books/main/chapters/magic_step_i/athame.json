@@ -3,7 +3,7 @@
   "description": [
     "<lang key=milf.quest.magic_step_i.athame.desc>"
   ],
-  "icon": "paganbless:athame",
+  "icon": "milf:ritual_knife{\"milf:knife_form\":\"athame\"}",
   "x": 21.51,
   "y": 12.56,
   "deps": {
@@ -13,9 +13,10 @@
   },
   "tasks": [
     {
-      "item": "paganbless:athame",
+      "item": "milf:ritual_knife",
+      "components": "{\"milf:knife_form\":\"athame\"}",
       "type": "item"
     }
   ],
-  "shape": "circle"
+  "shape": "heart"
 }

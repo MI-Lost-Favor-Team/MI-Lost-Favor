@@ -21,7 +21,10 @@ ServerEvents.tags('item', event => {
     removeItemTags.forEach(item => {
         event.removeAllTagsFrom(item)
     });
-    
+
+    event.add("eidolon_edoni:foraging_tools", "milf:ritual_knife")
+    event.add("farmersdelight:tools/knives", "milf:ritual_knife")
+    event.add("c:tools/knife", "milf:ritual_knife")
 })
 
 ServerEvents.tags('block', event => {

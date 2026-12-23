@@ -18,6 +18,7 @@ ServerEvents.generateData("before_mods", event => {
 
             "paganbless:boline",
             "paganbless:athame",
+            "milf:ritual_knife",
 
             "ytech:bronze_file",
             "ytech:sharp_flint",

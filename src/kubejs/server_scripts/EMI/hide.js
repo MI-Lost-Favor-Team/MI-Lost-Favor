@@ -71,6 +71,7 @@ RecipeViewerEvents.removeEntries('item', event => {
         'gag:energized_hearthstone',
         'farmersdelight:flint_knife',
         'hexerei:mahogany_woodcutter',
+        'eidolon_repraised:athame',
         'hexerei:willow_woodcutter',
         'hexerei:witch_hazel_woodcutter',
         "apothic_enchanting:scrap_tome",

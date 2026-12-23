@@ -99,4 +99,11 @@ RecipeViewerEvents.addInformation('item', event => {
 	event.add(['enigmaticlegacyplus:evil_essence', 'enigmaticlegacyplus:abyssal_heart', 'milf:soul_of_the_helpless'], [
 		Text.translate('milf.cursed_drops')
 	])
+	event.add(['milf:crimson_veil_vial', 'milf:crimson_veil_elixir'], [
+		Text.translate('milf.emi_info.crimson_veil_vial.blood'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.crimson_veil_vial.use'),
+		Text.of(' '),
+		Text.translate('milf.emi_info.crimson_veil_vial.cost')
+	])
 })

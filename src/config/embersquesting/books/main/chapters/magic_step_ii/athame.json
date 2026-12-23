@@ -1,6 +1,9 @@
 {
   "title": "",
-  "icon": "eidolon_repraised:athame",
+  "description": [
+    "<lang key=milf.quest.magic_step_ii.athame.desc>"
+  ],
+  "icon": "milf:ritual_knife{\"milf:knife_form\":\"athame\"}",
   "x": 61.7,
   "y": 26.3,
   "deps": {
@@ -10,7 +13,9 @@
   },
   "tasks": [
     {
-      "item": "eidolon_repraised:athame",
+      "match_components": "fuzzy",
+      "item": "milf:ritual_knife",
+      "components": "{\"milf:knife_form\":\"athame\"}",
       "type": "item"
     }
   ],
