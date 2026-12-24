@@ -24,7 +24,8 @@ ServerEvents.recipes(event => {
                 inputItems: inputItems,
                 outputItems: outputItems,
                 inputFluids: inputFluids,
-                outputFluids: outputFluids
+                outputFluids: outputFluids,
+                skipPrevTierCompat: true
             })
 
             function toArray(jsonEntry) {
