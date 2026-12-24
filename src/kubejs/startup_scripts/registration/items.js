@@ -139,14 +139,14 @@ createNewItem('flint_pickaxe', { stackSize: 1, itemType: "pickaxe", tool: { tier
 //     } 
 // })
 
-createNewItem('grappling_gun', {
-    stackSize: 1, lang: { "ru_ru": "Крюкомёт" }, use: {
-        animation: "bow",
-        duration: 100000,
-    }, 
-})
+// createNewItem('grappling_gun', {
+//     stackSize: 1, lang: { "ru_ru": "Крюкомёт" }, use: {
+//         animation: "bow",
+//         duration: 100000,
+//     }, 
+// })
 
-createNewItem('zipped_zipline', { stackSize: 19, lang: { "ru_ru": "Свёрнутый зиплайн" } })
+//createNewItem('zipped_zipline', { stackSize: 19, lang: { "ru_ru": "Свёрнутый зиплайн" } })
 
 //createNewItem('mi_upgrader', { stackSize: 1, lang: { "en_us": "MI Upgrader", "ru_ru": "Улучшатель MI" } })
 //createNewItem('mi_replacer', { stackSize: 1, lang: { "en_us": "MI Replacer En Masse", "ru_ru": "Массовый заменитель MI" } })

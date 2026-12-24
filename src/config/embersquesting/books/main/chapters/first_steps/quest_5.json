@@ -1,0 +1,21 @@
+{
+  "title": "",
+  "description": [
+    "Twice the fuel efficiency, twice the speed efficiency, squared the fire... fireability!"
+  ],
+  "x": 35,
+  "y": 15,
+  "deps": {
+    "all": [
+      "first_steps/caminite_brick",
+      "first_steps/fire_clay_brick"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "milf:fire_fire_pit",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

@@ -8,6 +8,8 @@ ServerEvents.recipes(event => {
         "extended_industrialization:large_electric_furnace"
     ]})
 
+    event.remove({ id: "neovitae:materials/smelting_hellforged_dust" })
+
     event.forEachRecipe({ type: 'minecraft:smelting' }, kubeRecipe => {
         let { originalRecipeResult: result, originalRecipeIngredients: ingredients } = kubeRecipe;
         const hasIngredients = Array.isArray(ingredients) ? ingredients.length > 0 : !!ingredients;
@@ -62,12 +64,6 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {energy:2, time:200, machine:"modern_industrialization:mi_furnace",
         inputItems:[[{tag:"c:cobblestones/normal"}, 1]],
         outputItems:[[{item:"minecraft:stone"}, 1]]
-    })
-
-    miMachineRecipe(event, {
-        energy: 2, time: 200, machine: "modern_industrialization:mi_furnace",
-        inputItems: [[{ item: "ytech:unfired_flower_pot" }, 1]],
-        outputItems: [[{ item: "minecraft:flower_pot" }, 1]]
     })
 
     const minecraft_metals_for_furnace = ['copper', 'gold', 'iron'];

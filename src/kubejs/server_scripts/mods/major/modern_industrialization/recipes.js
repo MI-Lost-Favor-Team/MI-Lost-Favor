@@ -221,17 +221,17 @@ function miMachineRecipe(event, args){
             .forEach(tierRecipeType => {
                 miMachineRecipe(
                     event, 
-                    Object.assign({}, args, { machine: tierRecipeType })
+                    Object.assign({}, args, { machine: tierRecipeType, skipPrevTierCompat: true })
                 )
             })
     }
 
-    if (machinesForMITweaksPrevTierCompat.contains(args.machine)) {
+    if (!args.skipPrevTierCompat && machinesForMITweaksPrevTierCompat.contains(args.machine)) {
 
         global.miTweaksPrevTierRecipesCompat[args.machine].forEach(tierMachineId => {
             miMachineRecipe(
                 event,
-                Object.assign({}, args, { machine: tierMachineId })
+                Object.assign({}, args, { machine: tierMachineId, skipPrevTierCompat: true })
             )
         })
 
