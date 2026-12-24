@@ -21,6 +21,7 @@ ClientEvents.generateAssets("before_mods", event => {
         "spectrum:pedestal_crafting",
         "spectrum:fusion_shrine",
         "milf:crafting_platform",
+        "hexerei:mixingcauldron",
 
     ]
 
