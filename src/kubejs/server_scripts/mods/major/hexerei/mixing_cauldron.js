@@ -94,6 +94,24 @@ ServerEvents.recipes(event => {
 
     customMixingCauldron(event, {
         fluid: "minecraft:lava",
+        fluidAmount: 250,
+        ingredients: [
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" },
+            { "item": "minecraft:glass" }
+        ],
+        output: "hexerei:herb_jar",
+        heat: "heated",
+        removeRecipe: true
+    })
+
+    customMixingCauldron(event, {
+        fluid: "minecraft:lava",
         fluidAmount: 1000,
         ingredients: [
             { "item": "paganbless:essence_of_the_forest" },
