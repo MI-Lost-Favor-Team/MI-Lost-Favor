@@ -31,7 +31,8 @@
   "deps": {
     "all": [
       "magic_step_i/rune_slab_inert",
-      "magic_step_i/candle"
+      "magic_step_i/candle",
+      "rock_and_steam/anvil"
     ]
   },
   "tasks": [
