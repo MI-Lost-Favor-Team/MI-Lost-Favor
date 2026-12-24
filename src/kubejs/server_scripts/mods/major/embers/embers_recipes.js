@@ -801,24 +801,6 @@ ServerEvents.recipes(event => {
 
     })
 
-    embersAlchemyRecipe(event, {
-        inputItems: [
-            [{ item: "modern_industrialization:lead_plate" }],
-            [{ item: "modern_industrialization:lead_rod" }],
-        ],
-
-        aspects: [
-            [{ item: "embers:dawnstone_aspectus" }],
-            [{ item: "embers:codebreaking_slate" }]
-        ],
-
-        outputItems: [
-            [{ id: "embers:lead_aspectus" }],
-        ],
-
-        tablet: { item: "embers:ember_crystal" }
-
-    })
 
     embersAlchemyRecipe(event, {
         inputItems: [

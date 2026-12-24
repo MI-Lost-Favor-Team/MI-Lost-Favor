@@ -137,7 +137,8 @@ ServerEvents.recipes(event => {
         milfChoppingBlockRecipe(event, {
             inputItems: [[input, 1]],
             outputItems: [[{ id: result.id }, 2]],
-            tool: { tag: "minecraft:axes" }
+            tool: { tag: "minecraft:axes" },
+            compatOff: true
         })
 
         yTechShapeless(event, {
