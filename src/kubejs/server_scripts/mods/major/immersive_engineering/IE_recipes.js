@@ -303,6 +303,67 @@ ServerEvents.recipes(event => {
         ],
         key: {
             B: { item: "milf:blank_blueprint" },
+            S: { item: "modern_industrialization:rubber_sheet" },
+            b: { item: "immersiveengineering:empty_casing" }
+        },
+        outputItems: [[MILF_BLUEPRINTS.getAsItem.commonProjectiles, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "SbS",
+            "bBb",
+            "SbS"
+        ],
+        key: {
+            B: { item: "milf:blank_blueprint" },
+            S: { item: "modern_industrialization:rubber_sheet" },
+            b: { item: "immersiveengineering:empty_shell" }
+        },
+        outputItems: [[MILF_BLUEPRINTS.getAsItem.specializedProjectiles, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "SbS",
+            "bBb",
+            "SbS"
+        ],
+        key: {
+            B: { item: "milf:blank_blueprint" },
+            S: { item: "modern_industrialization:rubber_sheet" },
+            b: { item: "minecraft:paper" }
+        },
+        outputItems: [[MILF_BLUEPRINTS.getAsItem.bannerPatterns, 1]],
+        removeRecipe: true
+    })
+
+    milfShaped(event, {
+        pattern: [
+            "SbS",
+            "bBb",
+            "SbS"
+        ],
+        key: {
+            B: { item: "milf:blank_blueprint" },
+            S: { item: "modern_industrialization:rubber_sheet" },
+            b: { item: "architects_palette:hazard_sign" }
+        },
+        outputItems: [[MILF_BLUEPRINTS.getAsItem.warningSigns, 1]],
+        removeRecipe: true
+    })
+
+
+    milfShaped(event, {
+        pattern: [
+            "SbS",
+            "bBb",
+            "SbS"
+        ],
+        key: {
+            B: { item: "milf:blank_blueprint" },
             S: { item: "modern_industrialization:copper_fine_wire" },
             b: { item: "milf:steel_machine_bit" }
         },

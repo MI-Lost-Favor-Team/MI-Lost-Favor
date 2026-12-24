@@ -2,6 +2,11 @@
 const MILF_BLUEPRINTS = {
     craftingComponents: "components",
     molds: "molds",
+    commonProjectiles: "bullet",
+    specializedProjectiles: "specialBullet",
+    warningSigns: "warning_sign",
+    bannerPatterns: "bannerpatterns",
+
 
     miSteamComponents: "MI Steam Components",
     miBasicComponents: "MI Basic Components",
@@ -26,6 +31,12 @@ const MILF_BLUEPRINTS = {
             craftingComponents: "#765A53",
             molds: "#A9B4BF",
 
+            commonProjectiles: "#F3EB09",
+            specializedProjectiles: "#A2DB1D",
+
+            warningSigns: "#EA88B7",
+            bannerPatterns: "#66547E",
+
             tier1AE: "#84b9ff",
             tier2AE: "#fff678",
             tier3AE: "#8de8ff",
@@ -40,7 +51,13 @@ const MILF_BLUEPRINTS = {
 
         let ieNames = {
             craftingComponents: "Crafting Components",
-            molds: "Metal Press Molds"
+            molds: "Metal Press Molds",
+
+            commonProjectiles: "Common Projectiles",
+            specializedProjectiles: "Specialized Projectiles",
+
+            warningSigns: "Warning Signs",
+            bannerPatterns: "Banner Patterns",
         }
 
         for (const key of Object.keys(this)) {
