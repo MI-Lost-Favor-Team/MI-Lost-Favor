@@ -1,7 +1,5 @@
 {
   "name": "weak_speed",
-  "category": "simple",
-  "item": "malum:earthen_spirit",
-  "speed_mod": -5,
-  "speed_multi": 0.8
+  "item": "spectrum:citrine_shard",
+  "transfer_duration_multiplier": 0.75
 }

@@ -1,7 +1,7 @@
 {
   "name": "book.spectrum.guidebook.pastel_upgrades.transfer.name",
   "icon": {
-    "item": "malum:aqueous_spirit"
+    "item": "minecraft:amethyst_shard"
   },
   "condition": {
     "type": "modonomicon:advancement",
@@ -17,83 +17,59 @@
   "pages": [
     {
       "type": "modonomicon:spotlight",
-      "title": "item.malum.aqueous_spirit",
+      "title": "item.spectrum.topaz_shard",
       "item": {
-        "item": "malum:aqueous_spirit"
+        "item": "spectrum:topaz_shard"
       },
       "text": "book.spectrum.guidebook.pastel_upgrades.transfer.raw_azurite.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.eidolon_repraised.quicken_incense",
+      "title": "item.enchanted.fume_filter",
       "item": {
-        "item": "eidolon_repraised:quicken_incense"
+        "item": "enchanted:fume_filter"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_azurite.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:midgame/grow_azurite_in_crystallarieum"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_azurite.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.malum.earthen_spirit",
+      "title": "item.spectrum.citrine_shard",
       "item": {
-        "item": "malum:earthen_spirit"
+        "item": "spectrum:citrine_shard"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.raw_malachite.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_malachite"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.raw_malachite.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.eidolon_repraised.death_essence",
+      "title": "block.cognition.linear_accelerator",
       "item": {
-        "item": "eidolon_repraised:death_essence"
+        "item": "cognition:linear_accelerator"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_malachite.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:unlocks/malachite/malachite_tools"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_malachite.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.malum.sacred_spirit",
+      "title": "item.minecraft.amethyst_shard",
       "item": {
-        "item": "malum:sacred_spirit"
+        "item": "minecraft:amethyst_shard"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.raw_bloodstone.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:pluck_resplendent_feather"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.raw_bloodstone.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.eidolon_repraised.magicians_wax",
+      "title": "item.cognition.cognitive_crystal",
       "item": {
-        "item": "eidolon_repraised:magicians_wax"
+        "item": "cognition:cognitive_crystal"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_bloodstone.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:unlocks/resources/bloodstone"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.pure_bloodstone.text"
     },
     {
       "type": "modonomicon:spotlight",
-      "title": "item.enchanted.attuned_stone",
+      "title": "block.spectrum.redstone_timer",
       "item": {
-        "item": "enchanted:attuned_stone"
+        "item": "spectrum:redstone_timer"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.resonance_shard.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/strike_up_hummingstone_hymn"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.transfer.resonance_shard.text"
     }
   ]
 }

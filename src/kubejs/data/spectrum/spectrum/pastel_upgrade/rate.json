@@ -1,6 +1,5 @@
 {
   "name": "rate",
-  "category": "non_compounding",
-  "item": "enchanted:attuned_stone",
-  "transfer_rate_mod": 0.5
+  "item": "spectrum:redstone_timer",
+  "transfer_cooldown_multiplier": 0.5
 }

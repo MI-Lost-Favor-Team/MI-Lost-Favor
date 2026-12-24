@@ -1,7 +1,5 @@
 {
   "name": "strong_stack",
-  "category": "simple",
-  "item": "eidolon_repraised:magicians_wax",
-  "stack_mod": 15,
-  "stack_multi": 4
+  "item": "cognition:cognitive_crystal",
+  "transfer_count_multiplier": 16.0
 }

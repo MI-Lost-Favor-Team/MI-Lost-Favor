@@ -1,6 +1,6 @@
 {
   "name": "trigger",
-  "category": "redstone",
-  "item": "malum:blazing_quartz",
+  "item": "embers:caminite_button",
+  "goes_to_redstone_ring": true,
   "trigger": true
 }

@@ -1,0 +1,10 @@
+{
+  "book.spectrum.guidebook.redstone_interaction.page2.text": "While the built-in redstone functionality of [#](bb00bb)Pastel Nodes[#]() is nice, certain situations have proven to require specialized control. A few simple parts I always have lying around turned out to be surprisingly good at it.",
+  "book.spectrum.guidebook.pastel_upgrades.transfer.raw_bloodstone.text": "Increases the [#](449900)amount of items transferred[#]() per batch.\\\n\\\n*One shard, four items. Fair trade.*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_redstone.text": "A Block of Redstone never stops giving off its signal. Applying it to a node will force it to always be on.\\\n\\\n*No Rest for the Redstone*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_coal.text": "Sometimes I just need to invert signaling but there is not enough space to flip things around. A Redstone Torch will do that without any additional space or mess.\\\n\\\n*Yes means no*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_echo.text": "A Tripwire Hook notices everyone who walks by. Attached to a node, it watches the items passing through instead, producing an ephemeral redstone pulse for each transfer.\\\n\\\n*I saw that*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_lapis.text": "There are cases where I want to have a node be just permanently disabled. A Caminite Lever stops Ember devices, and it stops nodes just as well. It is great for, well\\\nI can go ahead and\\\nWell it could be the case that\\\n\\\n*Why did I make this?*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_quartz.text": "Fine control over the flow of transmissions bears some utility. With a Caminite Button, the node will only activate when pulsed by redstone, where it will send one packet.\\\n\\\n*One Step at a Time*",
+  "book.spectrum.guidebook.pastel_upgrades.redstone.pure_glowstone.text": "Making these things glow is quite nice, but if I ever want to use one as a bedside lamp I need it to be able to turn off. An Ember Lantern achieves that, turning off when powered with redstone.\\\n\\\n*Lights out*"
+}

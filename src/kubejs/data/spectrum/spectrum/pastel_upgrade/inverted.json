@@ -1,6 +1,6 @@
 {
   "name": "inverted",
-  "category": "redstone",
-  "item": "malum:arcane_charcoal",
+  "item": "minecraft:redstone_torch",
+  "goes_to_redstone_ring": true,
   "redstone": "inverted"
 }

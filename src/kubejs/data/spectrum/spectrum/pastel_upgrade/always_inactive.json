@@ -1,6 +1,6 @@
 {
   "name": "always_inactive",
-  "category": "redstone",
-  "item": "modern_industrialization:lapis_dust",
+  "item": "embers:caminite_lever",
+  "goes_to_redstone_ring": true,
   "redstone": "always_inactive"
 }

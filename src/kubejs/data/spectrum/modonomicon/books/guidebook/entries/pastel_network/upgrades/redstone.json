@@ -1,7 +1,7 @@
 {
   "name": "book.spectrum.guidebook.pastel_upgrades.redstone.name",
   "icon": {
-    "item": "functionalstorage:redstone_upgrade"
+    "item": "minecraft:redstone_torch"
   },
   "condition": {
     "type": "modonomicon:advancement",
@@ -23,68 +23,44 @@
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "functionalstorage:redstone_upgrade"
+        "item": "minecraft:redstone_block"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_redstone.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_redstone.text"
     },
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "malum:arcane_charcoal"
+        "item": "minecraft:redstone_torch"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_coal.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_coal.text"
     },
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "dungeonsdelight:wardenzola"
+        "item": "minecraft:tripwire_hook"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_echo.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_echo.text"
     },
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "modern_industrialization:lapis_dust"
+        "item": "embers:caminite_lever"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_lapis.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_lapis.text"
     },
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "malum:blazing_quartz"
+        "item": "embers:caminite_button"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_quartz.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_quartz.text"
     },
     {
       "type": "modonomicon:spotlight",
       "item": {
-        "item": "minecraft:glow_ink_sac"
+        "item": "embers:ember_lantern"
       },
-      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_glowstone.text",
-      "condition": {
-        "type": "modonomicon:advancement",
-        "advancement_id": "spectrum:lategame/collect_pure_resource"
-      }
+      "text": "book.spectrum.guidebook.pastel_upgrades.redstone.pure_glowstone.text"
     }
   ]
 }

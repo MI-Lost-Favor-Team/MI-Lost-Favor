@@ -1,6 +1,6 @@
 {
   "name": "sensor",
-  "category": "redstone",
-  "item": "dungeonsdelight:wardenzola",
+  "item": "minecraft:tripwire_hook",
+  "goes_to_redstone_ring": true,
   "sensor": true
 }

@@ -1,6 +1,5 @@
 {
   "name": "strong_filter",
-  "category": "simple",
-  "item": "eidolon_repraised:quicken_incense",
-  "filter_row_mod": 2
+  "item": "enchanted:fume_filter",
+  "additional_filter_rows": 2
 }

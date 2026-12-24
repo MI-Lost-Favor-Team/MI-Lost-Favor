@@ -2,6 +2,14 @@ ServerEvents.recipes(event => {
     event.replaceInput({ mod: 'cognition' }, 'minecraft:emerald', 'enchanted:attuned_stone')
     event.replaceInput({ mod: 'cognition' }, 'minecraft:copper_ingot', 'embers:dawnstone_ingot')
 
+    const crystalMetamorphosisId = "cognition:metamorpher/cognitive_crystal_metamorphosis"
+    event.forEachRecipe({ id: crystalMetamorphosisId }, recipe => {
+        const crystalJson = JSON.parse(recipe.json)
+        crystalJson.ingredient1 = { item: "enchanted:attuned_stone" }
+        recipe.remove()
+        event.custom(crystalJson).id(crystalMetamorphosisId)
+    })
+
     milfShaped(event, {
         pattern: [
             "PPP",

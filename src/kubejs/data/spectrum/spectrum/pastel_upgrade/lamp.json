@@ -1,6 +1,6 @@
 {
   "name": "lamp",
-  "category": "redstone",
-  "item": "minecraft:glow_ink_sac",
+  "item": "embers:ember_lantern",
+  "goes_to_redstone_ring": true,
   "lamp": true
 }

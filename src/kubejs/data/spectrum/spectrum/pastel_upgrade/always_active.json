@@ -1,6 +1,6 @@
 {
   "name": "always_active",
-  "category": "redstone",
-  "item": "functionalstorage:redstone_upgrade",
+  "item": "minecraft:redstone_block",
+  "goes_to_redstone_ring": true,
   "redstone": "always_active"
 }

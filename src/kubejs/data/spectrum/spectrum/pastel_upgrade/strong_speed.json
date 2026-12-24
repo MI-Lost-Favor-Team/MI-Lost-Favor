@@ -1,7 +1,5 @@
 {
   "name": "strong_speed",
-  "category": "simple",
-  "item": "eidolon_repraised:death_essence",
-  "speed_mod": -10,
-  "speed_multi": 0.5
+  "item": "cognition:linear_accelerator",
+  "transfer_duration_multiplier": 0.5
 }
