@@ -226,6 +226,11 @@ const MILF_TIPS = [
         ru: "<keyword>Осколок стекла</keyword> съедобен. Ни одна из пяти групп питания его не признаёт, зато хрустит он <blood>бесподобно</blood>.",
         en: "A <keyword>Glass Shard</keyword> is edible. None of the five food groups will claim it, but the crunch is <blood>exquisite</blood>."
     },
+    {
+        id: "cauldron_dump", kind: "tip",
+        ru: "Не ломайте <keyword>Ведьминский котёл</keyword>, чтобы сменить жидкость: слева от её шкалы прячется кнопка <keyword>Dump</keyword>, она <aqua>выльет всё</aqua>.",
+        en: "Don't break your <keyword>Mixing Cauldron</keyword> to change the fluid: a <keyword>Dump</keyword> button hides left of the gauge and <aqua>drains it all</aqua>."
+    },
 ]
 
 const milfTipText = (entry, field) => entry[field] || (field === "en" ? entry.ru : null)
