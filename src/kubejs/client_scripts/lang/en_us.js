@@ -477,6 +477,9 @@ The only solution is to make them less sound.`)
     event.add('advancements.milf.needle_in_a_haystack.title', 'Needle in a Haystack')
     event.add('advancements.milf.needle_in_a_haystack.description', 'Make a Needle. Now try not to drop it')
     event.add('death.attack.milf.glass_shard', '%1$s tried to invent a seventh food group')
+
+    event.add("milf.tome.freyr.flavor", "An <magic>ancient gift</magic> of the <keyword>god of fertility</keyword>, filling the earth with <positive>vital energy</positive>")
+    event.add("milf.tome.leshy.flavor", "Even <warning>ancient giants</warning> bow before the <positive>mercy</positive> of the <keyword>forest's guardian</keyword>")
 })
 
 let MilfEffects = {

@@ -133,3 +133,8 @@ let $ChampionsApi = Java.loadClass("top.theillusivec4.champions.api.ChampionsApi
 let $FakePlayer = Java.loadClass("net.neoforged.neoforge.common.util.FakePlayer")
 
 let $UnknownArtifacts = Java.loadClass("dev.wp.milfcore.common.items.artifact.UnknownArtifacts")
+
+let $SpellCostCalcEvent = Java.loadClass("com.hollingsworth.arsnouveau.api.event.SpellCostCalcEvent")
+let $SpellCasterRegistry = Java.loadClass("com.hollingsworth.arsnouveau.api.registry.SpellCasterRegistry")
+let $GlyphRegistry = Java.loadClass("com.hollingsworth.arsnouveau.api.registry.GlyphRegistry")
+let $ArsCapabilityRegistry = Java.loadClass("com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry")
