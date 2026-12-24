@@ -11367,7 +11367,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modonomicon-1.21.1-neoforge-1.124.0.jar",
+                    "file_name": "modonomicon-1.21.1-neoforge-1.124.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11375,16 +11375,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10545/741/modonomicon-1.21.1-neoforge-1.124.0.jar",
-                    "id": "10545741",
+                    "url": "https://edge.forgecdn.net/files/10570/522/modonomicon-1.21.1-neoforge-1.124.1.jar",
+                    "id": "10570522",
                     "parent_id": "538392",
                     "hashes": {
-                        "sha1": "be8099abc5e0c30c099304f73cd23ac2e66cfee8",
-                        "md5": "f47bc79f60f9438f0391143d2b9c450a"
+                        "sha1": "fa4375ae092b761e3bc3ea3e15886abcc1d80f26",
+                        "md5": "8f5a68502ad85db0249c97d81b3358f2"
                     },
                     "required_dependencies": [],
-                    "size": 2442247,
-                    "date_published": "2026-12-23T09:01:52.470Z"
+                    "size": 2442277,
+                    "date_published": "2026-12-24T08:26:34.813Z"
                 }
             ]
         },
@@ -13693,7 +13693,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "relics-1.21.1-0.12.14.jar",
+                    "file_name": "relics-1.21.1-0.12.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13701,19 +13701,19 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10309/306/relics-1.21.1-0.12.14.jar",
-                    "id": "10309306",
+                    "url": "https://edge.forgecdn.net/files/10570/476/relics-1.21.1-0.12.15.jar",
+                    "id": "10570476",
                     "parent_id": "445274",
                     "hashes": {
-                        "sha1": "b4b48547490f3b909d5ca93ba0c7c111b82a7814",
-                        "md5": "8360657c2c7dae02f3f1c8da96615f23"
+                        "sha1": "ac3789edb7ebb1e7415367992f555b0c0ccbaf3d",
+                        "md5": "8e95eabe74d6385e9e096208f1592a6a"
                     },
                     "required_dependencies": [
-                        "309927",
-                        "916747"
+                        "916747",
+                        "309927"
                     ],
-                    "size": 5476567,
-                    "date_published": "2026-12-14T18:26:02.757Z"
+                    "size": 5796010,
+                    "date_published": "2026-12-24T08:24:45.493Z"
                 }
             ]
         },
