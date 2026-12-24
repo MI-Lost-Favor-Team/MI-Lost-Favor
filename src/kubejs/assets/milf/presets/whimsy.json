@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "effects": [
+    {
+      "type": "gradient",
+      "params": { "colors": "f2a0b5,f5c79a,f2e6a0,a8e0b0,9ccbf0,c3a8f0", "cyclic": true, "length": 60, "frequency": 0.1 }
+    }
+  ]
+}
