@@ -58,6 +58,8 @@ function yTechShapeless(/**@type {$RecipesKubeEvent_}*/ event, args) {
 
 ServerEvents.recipes(event => {
 
+    event.remove({ type: "minecraft:crafting_special_tippedarrow", mod: "minecraft", not: { id: "minecraft:tipped_arrow" } })
+
     yTechShapeless(event, {
         outputItems: [[{ "id": "ytech:bronze_hoe" }, 1]],
         inputItems: [
