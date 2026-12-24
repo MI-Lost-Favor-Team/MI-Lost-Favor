@@ -996,6 +996,22 @@ ServerEvents.recipes(event => {
 
     milfShaped(event, {
         pattern: [
+            "FbF",
+            "bPb",
+            "CCC",
+        ],
+        key: {
+            "P": { "item": "milf:fire_pit" },
+            "C": { "item": "milf:fire_clay_ball" },
+            "F": { "item": "modern_industrialization:fire_clay_brick" },
+            "b": { "item": "embers:caminite_brick" }
+
+        },
+        outputItems: [[{ id: "milf:fire_fire_pit" }, 1]]
+    })
+
+    milfShaped(event, {
+        pattern: [
             "  S",
             "   ",
             "   ",
