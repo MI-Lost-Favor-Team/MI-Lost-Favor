@@ -239,7 +239,7 @@ ServerEvents.recipes(event => {
     miMachineRecipe(event, {
         energy: 12, time: 100, machine: "modern_industrialization:packer",
         inputItems: [
-            [{ item: "ae2:logic_processor_press" }, 1, 0],
+            [{ item: "ae2:engineering_processor_press" }, 1, 0],
             [{ item: "modern_industrialization:diamond_large_plate" }, 1],
             [{ item: "modern_industrialization:biosteel_rod" }, 3]
         ],
