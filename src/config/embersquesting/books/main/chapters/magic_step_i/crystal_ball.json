@@ -8,8 +8,7 @@
   "y": 24.69,
   "deps": {
     "all": [
-      "magic_step_i/mixing_cauldron",
-      "bronze_age/quest_4"
+      "magic_step_i/mixing_cauldron"
     ]
   },
   "tasks": [
