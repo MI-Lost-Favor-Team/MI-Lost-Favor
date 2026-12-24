@@ -91,6 +91,9 @@ ServerEvents.tags('item', event => {
     event.add("more_sounds:equipment", "#milf:knives")
 
     event.add("milf:artifacts", ['#artifacts:artifacts', '#relics:relic', '#relics:relics'])
+    Object.keys(ARTIFACT_TIER_WEIGHTS).forEach(tier => {
+        event.add(`milf:artifacts/${tier}`, ARTIFACT_TIERS[tier].filter(id => !id.startsWith("enigmaticlegacyplus:")))
+    })
 
     event.add('milf:press_molds', [
         'immersiveengineering:mold_plate',

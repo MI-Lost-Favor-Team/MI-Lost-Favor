@@ -145,9 +145,8 @@
       ],
       "entries": [
         {
-          "type": "minecraft:tag",
-          "name": "milf:artifacts",
-          "expand": true
+          "type": "minecraft:loot_table",
+          "value": "milf:artifacts"
         }
       ]
     },

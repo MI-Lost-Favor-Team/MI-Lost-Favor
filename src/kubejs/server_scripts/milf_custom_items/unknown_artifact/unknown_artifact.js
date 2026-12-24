@@ -128,6 +128,29 @@ const ARTIFACT_TIERS = {
     ]
 }
 
+const ARTIFACT_TIER_WEIGHTS = { common: 60, epic: 30, mythic: 10 }
+
+function randomArtifact() {
+    let roll = Math.random() * 100
+    for (let tier in ARTIFACT_TIER_WEIGHTS) {
+        roll -= ARTIFACT_TIER_WEIGHTS[tier]
+        if (roll < 0) return mobGearPick(mobGearTagItems(`#milf:artifacts/${tier}`))
+    }
+}
+
+LootJS.lootTables(event => {
+    Object.keys(ARTIFACT_TIER_WEIGHTS).forEach(tier => {
+        event.create(`milf:artifacts/${tier}`).createPool(pool => {
+            pool.addEntry(LootEntry.tag(`milf:artifacts/${tier}`, true))
+        })
+    })
+    event.create("milf:artifacts").createPool(pool => {
+        Object.keys(ARTIFACT_TIER_WEIGHTS).forEach(tier => {
+            pool.addEntry(LootEntry.reference(`milf:artifacts/${tier}`).withWeight(ARTIFACT_TIER_WEIGHTS[tier]))
+        })
+    })
+})
+
 function getArtifactTier(relic) {
     let tier = Object.keys(ARTIFACT_TIERS).find(name => ARTIFACT_TIERS[name].indexOf(relic) != -1)
     if (!tier) console.warn(`no tier for ${relic}, using common!!!!!!!!`)
@@ -140,7 +163,7 @@ function toUnknownArtifact(stack) {
 
     let artifact = $UnknownArtifacts.create(relic, tier)
     artifact.set($DataComponents.ITEM_NAME, Text.translate(`item.milf.unknown_artifact.${tier}`))
-    return $UnknownArtifacts.seal(artifact)
+    return artifact
 }
 
 AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact", "always_hidden")
@@ -150,5 +173,5 @@ AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact", "always_hid
 
 AStages.addRestrictionForLoot("always_hidden/loot/unknown_artifact_extra", "always_hidden")
     .applyEverywhere()
-    .restrictItems(Object.keys(ARTIFACT_TIERS).reduce((all, tier) => all.concat(ARTIFACT_TIERS[tier]), []).filter(id => ["enigmaticlegacyplus:", "morerelics:"].some(mod => id.startsWith(mod))))
+    .restrictItems(Object.keys(ARTIFACT_TIERS).reduce((all, tier) => all.concat(ARTIFACT_TIERS[tier]), []).filter(id => id.startsWith("enigmaticlegacyplus:")))
     .replacer(stack => toUnknownArtifact(stack))

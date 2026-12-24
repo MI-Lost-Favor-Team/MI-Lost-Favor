@@ -9,6 +9,5 @@ NativeEvents.onEvent($LivingDropsEvent, event => {
     let chance = CHAMPION_ARTIFACT_CHANCE[champion.tier().level()] || 0
     if (Math.random() >= chance) return
 
-    let artifacts = mobGearTagItems("#milf:artifacts")
-    if (artifacts.length) entity.spawnAtLocation(toUnknownArtifact(Item.of(mobGearPick(artifacts))))
+    entity.spawnAtLocation(toUnknownArtifact(Item.of(randomArtifact())))
 })

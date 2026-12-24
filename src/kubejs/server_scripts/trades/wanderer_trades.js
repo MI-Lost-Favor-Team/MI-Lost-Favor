@@ -45,11 +45,14 @@ MoreJS.wandererTrades(event => {
         })
     })
 
+    const relicPrices = { common: [5, 15], epic: [20, 35], mythic: [35, 55] }
+
     Ingredient.of("#milf:artifacts").itemIds.forEach(relicId => {
+        let price = relicPrices[getArtifactTier(String(relicId))]
         event.addTrade(
             2,
             [
-                TradeItem.of("devices:gold_coin", 10, 50),
+                TradeItem.of("devices:gold_coin", price[0], price[1]),
                 Item.of("milf:artifact_dust", 1),
             ],
             relicId

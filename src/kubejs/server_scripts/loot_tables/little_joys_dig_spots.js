@@ -7,9 +7,6 @@ LootJS.lootTables(event => {
         pool.addEntry(LootEntry.of("milf:recall_concoction"))
         pool.addEntry(LootEntry.of("milf:grecall_concoction_t1"))
     })
-    event.create("milf:dig_spot/artifacts").createPool(pool => {
-        pool.addEntry(LootEntry.tag("milf:artifacts", true))
-    })
 
     const coinBundle = {
         function: "minecraft:set_contents",
@@ -42,7 +39,7 @@ LootJS.lootTables(event => {
         table.firstPool(pool => {
             pool.addEntry(LootEntry.reference("milf:dig_spot/orbs").withWeight(6))
             pool.addEntry(LootEntry.reference("milf:dig_spot/recall").withWeight(1))
-            pool.addEntry(LootEntry.reference("milf:dig_spot/artifacts").withWeight(1))
+            pool.addEntry(LootEntry.reference("milf:artifacts").withWeight(1))
         })
 
         if (soilTables.includes(id.substring("littlejoys:dig_spot/".length))) {

@@ -5,9 +5,10 @@ ItemEvents.modifyTooltips(event => {
 
 ItemEvents.dynamicTooltips("milf:unknown_artifact", event => {
     let data = event.item.customData
-    let runes = String(data.getString("runes"))
-    if (!runes) return
-
-    let tier = String(data.getString("tier")) || "common"
-    event.add(Text.of(`<rune_${tier}>${runes.split("").join(" ")}</rune_${tier}>`))
+    let relic = String(data.getString("relic"))
+    if (relic) {
+        let tier = String(data.getString("tier")) || "common"
+        event.add(Text.of(`<relic_${tier}>${Item.of(relic).hoverName.string}</relic_${tier}>`))
+    }
+    event.add(Text.translate("milf.unknown_artifact.tooltip").color("#9A98A8"))
 })

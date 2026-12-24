@@ -8,16 +8,14 @@ ServerEvents.recipes(event => {
             ["spectrum:vegetal", 8]
         ],
         epic: [
-            ["apotheosis:arcane_sands", 2],
-            ["thaumaturge:ingot_thaumium", 4],
-            ["modern_industrialization:oblivion_alloy_ingot", 2],
-            ["spectrum:bismuth_crystal", 1],
-            ["minecraft:echo_shard", 2],
+            ["milf:artifact_dust", 1],
+            ["apotheosis:luminous_crystal_shard", 3],
+            ["thaumaturge:ingot_thaumium", 2]
         ],
         mythic: [
-            ["apotheosis:godforged_pearl", 2],
-            ["neovitae:hellforged_parts", 4],
-            ["malum:fused_consciousness", 1]
+            ["milf:artifact_dust", 2],
+            ["apotheosis:arcane_sands", 3],
+            ["modern_industrialization:oblivion_alloy_ingot", 2]
         ]
     }
 
@@ -168,6 +166,22 @@ ServerEvents.recipes(event => {
     Object.keys(tiers).forEach(tier => {
         event.custom({ type: "milf:artifact_identification", tier: tier, inputs: toInputs(tiers[tier]) })
             .id(`milf:artifact_identification/${tier}`)
+
+        let sphere = neoComponents("milf:unknown_artifact", {
+            "minecraft:item_name": JSON.stringify({ translate: `item.milf.unknown_artifact.${tier}` })
+        })
+
+        milfAnvilRecipe(event, {
+            inputItems: [[sphere]],
+            outputItems: [[{ id: "milf:artifact_dust" }]]
+        })
+
+        miMachineRecipe(event, {
+            energy: 2, time: 100, machine: "modern_industrialization:macerator",
+            inputItems: [[sphere]],
+            outputItems: [[{ id: "milf:artifact_dust" }, 1], [{ id: "milf:artifact_dust" }, 1, 0.15]],
+            compatOff: true
+        })
     })
 
     Object.keys(relics).forEach(relic => {
