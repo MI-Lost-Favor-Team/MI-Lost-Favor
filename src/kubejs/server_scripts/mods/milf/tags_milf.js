@@ -95,6 +95,10 @@ ServerEvents.tags('item', event => {
         event.add(`milf:artifacts/${tier}`, ARTIFACT_TIERS[tier].filter(id => !id.startsWith("enigmaticlegacyplus:")))
     })
 
+    Object.keys(relicLootItemSets).forEach(name => {
+        if (relicLootItemSets[name].length > 1) event.add(`milf:loot/relics/${name}`, relicLootItemSets[name])
+    })
+
     event.add('milf:press_molds', [
         'immersiveengineering:mold_plate',
         'immersiveengineering:mold_gear',
