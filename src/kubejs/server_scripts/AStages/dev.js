@@ -7,7 +7,7 @@ ItemEvents.firstRightClicked("milf:nbt_pen", event => {
     let stages = $MiscStorage.ALL_STAGES
 
     stages.forEach(stage => {
-        if(AStages.playerHasStage(stage, player)) return
+        if (String(stage) == "always_hidden" || AStages.playerHasStage(stage, player)) return
         AStages.addStageToPlayer(stage, player)
     })
 
